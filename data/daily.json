@@ -1,59 +1,57 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T08:44:15.609052+00:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T16:17:20.911943+00:00",
   "economist": {
-    "headline": "The fall of China’s most trusted wealth manager",
-    "teaser": "A hard landing for CreditEase",
-    "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+    "headline": "Meat is getting more expensive—except pork",
+    "teaser": "Pigs no longer bring home the bacon",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
     "vocab": [
       {
-        "word": "trusted",
-        "phonetic": "/ˈtɹʌstɪd/",
-        "def": "To place confidence in; to rely on, to confide, or have faith, in."
+        "word": "getting",
+        "phonetic": "[ˈɡɛɾɪŋ]",
+        "def": "(ditransitive) To obtain; to acquire."
       },
       {
-        "word": "manager",
-        "phonetic": "/ˈmæn.ɪ.dʒə/",
-        "def": "A person whose job is to manage something, such as a business, a restaurant, or a sports team."
+        "word": "expensive",
+        "phonetic": "/ɛkˈspɛnsɪv/",
+        "def": "Given to expending a lot of money; profligate, lavish."
       }
     ]
   },
   "st": {
-    "headline": "OCBC to raise 360 Account interest rate to up to 5.25% per annum from Dec 1",
-    "teaser": "Customers can earn up to 5.25% per annum on the first $100,000, up from 4.45% previously.",
-    "url": "https://www.straitstimes.com/business/ocbc-to-raise-360-account-interest-rate-to-up-to-5-25-per-annum-from-dec-1",
+    "headline": "SIA to pump another $1.21 billion into Air India as losses mount",
+    "teaser": "The latest investment is part of Air India’s plan to raise up to $4.16 billion from its two shareholders, SIA and Tata Sons.",
+    "url": "https://www.straitstimes.com/business/sia-to-pump-another-1-21-billion-into-air-india-as-losses-mount",
     "fullText": [
-      "SINGAPORE - OCBC 360 Account holders will earn higher interest from Dec 1 as the bank revises its rates in response to rising US interest rates and current market conditions.",
-      "Customers who credit their salary, spend, save, insure, and invest can earn interest of up to 5.25% per annum on the first $100,000, up from 4.45% previously, the bank said on Nov 30.",
-      "To earn the maximum interest rate of 5.25%, customers must credit a salary of at least $1,800 to their account, save at least $500 more than the previous month, spend at least $500 on an eligible OCBC credit card, and buy an eligible investment and insurance product.",
-      "For customers who maintain an average daily balance of $250,000 in their accounts, the enhanced bonus interest rate of 2% per annum - up from 1.2% per annum - will enable them to earn $800 more a year in bonus interest.",
-      "Under the revised rates, bonus interest for salary crediting will rise from 1.25% to 1.5%, while bonus interest for saving will rise from 0.4% to 0.85%, and for credit card spending from 0.25% to 0.35%.",
-      "The bonus interest rates for purchasing eligible insurance and investment products will remain unchanged at 1.25% each.",
-      "Customers will still earn a base interest of 0.05% per annum on their entire account balance regardless of whether they fulfil the above categories.",
-      "It comes after OCBC cut the account’s maximum interest rate from 5.45% to 4.45% per annum in May 2026, following two cuts in 2025.",
-      "The bank said that salary crediting, save and spend are the three most popular bonus interest categories among customers, with 3 in 5 account holders meeting at least one of these criteria monthly.",
-      "Additionally, for the more than 1 in 4 OCBC 365 Credit Card holders with an OCBC 360 Account, the card’s recently enhanced cashback rates of up to 6% on dining, groceries, land transport and petrol make it enticing for them to meet the ‘Spend’ bonus interest category criteria, the bank added.",
-      "OCBC head of group wealth management Tan Siew Lee said the bank enhanced its rates in line with the rise in US interest rates and current market conditions .",
-      "Customers increasingly seek deposit products that help them maximise returns while retaining easy access to their funds, she said."
+      "SINGAPORE – Singapore Airlines (SIA) has approved an investment of up to 87 billion rupees (S$1.21 billion) in loss-making Air India to keep its 25.1% stake and help fund the Indian carrier’s turnaround.",
+      "The latest investment is part of Air India’s plan to raise up to 300 billion rupees, or $4.16 billion, from its two shareholders, SIA and Tata Sons, SIA said in a stock exchange filing late on Dec 1.",
+      "The funds may be injected in one or more tranches, depending on regulatory approvals, progress on Air India’s business plan, and whether it can secure other funding.",
+      "SIA’s share of the planned fundraising is about $1.04 billion, according to the announcement.",
+      "It has also set aside another $162 million to cover potential extra costs, and to buy more shares if Air India employees exercise share options that would dilute its stake.",
+      "SIA acquired its stake in Air India in November 2024 when Vistara, its joint venture with Tata Sons, merged into Air India. The stake was valued at $799.9 million on SIA’s books as at Sept 30.",
+      "SIA has since put $988.9 million in cash into Air India.",
+      "It paid $322.1 million for newly issued shares when Vistara merged with Air India, injected another $499.9 million under the merger agreement, and added $166.9 million in March 2025, according to its annual report.",
+      "SIA said it plans to use its own cash to fund the investment, which is subject to regulatory approvals, including from India’s authorities for the foreign investment.",
+      "Explaining its rationale for the additional injection of capital, SIA noted that its investment in Air India is central to its multi-hub strategy as it secures SIA’s foothold in India, the world’s third-largest aviation market by passenger traffic.",
+      "The investment will enable deeper commercial cooperation between SIA and Air India and enhance connectivity between the two countries, including through Singapore’s Changi Airport.",
+      "Still, Air India’s operating losses have worsened.",
+      "Air India posted a net loss of $3.77 billion for the financial year ended March 31. SIA recorded $945.2 million as its share of that loss.",
+      "In the six months ended Sept 30, 2026, SIA recorded a further S$361.7 million as its share of Air India’s losses.",
+      "SIA cited the closure of Pakistani airspace to Indian carriers, the impact of the June 2025 crash of Flight AI171, a weaker rupee and persistently high jet fuel prices as reasons for the losses. The Middle East conflict also cost Air India a key market.",
+      "SIA said its board assessed Air India’s business plan and leadership and concluded that the investment announced on Dec 1 would support the carrier’s turnaround and meet its current equity funding needs.",
+      "Air India’s turnaround plan includes improving safety and operational reliability, upgrading older aircraft cabins by 2029 and building a third hub in Bengaluru.",
+      "The carrier also plans to expand its cargo business and reduce duplication between its full-service airline and budget carrier Air India Express.",
+      "It has also recruited new leadership talent. Tewolde Gebremariam, the former chief executive of Ethiopian Airlines, officially joined Air India as CEO on Oct 1.",
+      "SIA said that even if it makes the full investment by the end of its financial year on March 31, 2027, it expects no material impact on earnings per share or net tangible assets per share for that year."
     ]
   },
   "cna": {
-    "headline": "From injury setbacks to Davis Cup hero, Musetti ends year on a high",
-    "teaser": "From injury setbacks to Davis Cup hero, Musetti ends year on a high",
-    "url": "https://www.channelnewsasia.com/sport/injury-setbacks-davis-cup-hero-musetti-ends-year-high-6592286",
+    "headline": "Man United director of football Wilcox leaves role amid club in relegation zone",
+    "teaser": "Man United director of football Wilcox leaves role amid club in relegation zone",
+    "url": "https://www.channelnewsasia.com/sport/man-united-director-football-wilcox-leaves-role-amid-club-in-relegation-zone-6596871",
     "fullText": [
-      "Nov 30 : Ten months after being cut down by injury in the Australian Open quarter-finals, Lorenzo Musetti ended a bruising season as the toast of Italy, mobbed by his teammates after spearheading their triumphant Davis Cup defence in Bologna on Sunday.",
-      "With five-times Grand Slam champion Jannik Sinner absent following knee surgery, Musetti won all five of his matches across singles and doubles to lead the hosts to their fourth successive title.",
-      "Musetti's resilience was on full display in Italy's 2-1 win over Spain in the final, the 24-year-old beating Rafael Jodar 6-7(4) 6-2 6-1 before partnering Andrea Vavassori to a 6-2 7-5 victory over Carlos Alcaraz and Marcel Granollers in the doubles decider.",
-      "\"I managed to raise the level even though my opponent was playing really great, really solid,\" Musetti said after beating world number 10 Jodar.",
-      "\"They wanted a reaction. That's what I've done. From there I didn't stop.\"",
-      "The right leg injury sustained at Melbourne Park in January sparked a tough run for Musetti, who had risen to a career-high world number five that month.",
-      "A thigh issue then ruled him out of the French Open and the European grasscourt swing, and by the time the ATP Tour's run of tournaments in Asia came along he had slid to 25th in the world.",
-      "Musetti then missed a tournament in Tokyo due to a fractured finger as his injury problems continued, but the clouds began to part in October when he beat Taylor Fritz in Lyon to claim his first ATP title since 2022.",
-      "That win over American Fritz snapped a run of seven straight defeats in finals and Musetti carried the momentum into Bologna, where he claimed his first singles victory at the Davis Cup Final 8 after going winless during title runs in 2023 and 2024.",
-      "\"It's really satisfying,\" the world number 27 said.",
-      "\"I never expected a week like that ... I always felt the frustration that I didn't take any points for my team. But this week has been incredible.",
-      "\"I think today I also broke my limits physically. It's not easy to find the energy.\"",
+      "Dec 1 : Manchester United director of football Jason Wilcox has left the club, the Premier League side said on Tuesday, as pressure continues to mount at Old Trafford following a dismal start to the season that has left United in the relegation zone.",
+      "\"Jason joined the club as technical director in April 2024 and has always approached his role with the highest degree of integrity, dedication and professionalism,\" the club said. \"We wish Jason well for the future and are appreciative of all his work with the club.\"",
       "A single handpicked story that we think you shouldn't miss. Just one a day."
     ]
   },
@@ -61,267 +59,5 @@
     "headline": "Strengthening Connections Among Local and Migrant Workers Through Inaugural Harmony Futsal Cup",
     "teaser": "Employers can strengthen workplace connections through shared experiences",
     "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/2911-strengthening-connections-among-local-and-migrant-workers-through-inaugural-harmony-futsal-cup"
-  },
-  "lifeVocab": [
-    {
-      "en": "polyclinic",
-      "cn": "综合诊所",
-      "def": "a government-subsidised primary healthcare clinic in Singapore",
-      "ex": "I booked an appointment at the polyclinic for my annual health check-up.",
-      "emoji": "🏥"
-    },
-    {
-      "en": "triage",
-      "cn": "分诊",
-      "def": "the process of determining the priority of patients' treatments based on severity",
-      "ex": "The nurse at triage assessed my fever before directing me to room three.",
-      "emoji": "🩺"
-    },
-    {
-      "en": "subsidised rate",
-      "cn": "津贴费用",
-      "def": "a reduced cost supported by government financial assistance",
-      "ex": "Singapore citizens enjoy a subsidised rate when consulting doctors at public clinics.",
-      "emoji": "💳"
-    },
-    {
-      "en": "referral letter",
-      "cn": "转诊信",
-      "def": "an official document from a doctor recommending a specialist consult",
-      "ex": "The GP issued a referral letter for me to see a dermatologist at the hospital.",
-      "emoji": "📄"
-    },
-    {
-      "en": "dispensary",
-      "cn": "配药处",
-      "def": "a place in a clinic where medications are prepared and distributed",
-      "ex": "Please wait near the dispensary for your queue number to be called.",
-      "emoji": "💊"
-    },
-    {
-      "en": "medical certificate",
-      "cn": "病假条",
-      "def": "an official note signed by a physician stating a patient is unfit for work",
-      "ex": "I submitted my medical certificate to HR after taking a sick day.",
-      "emoji": "📝"
-    },
-    {
-      "en": "follow-up consultation",
-      "cn": "复诊",
-      "def": "a subsequent medical appointment to review ongoing recovery or treatment",
-      "ex": "The doctor scheduled a follow-up consultation in two weeks to review my blood test results.",
-      "emoji": "🗓️"
-    },
-    {
-      "en": "over-the-counter",
-      "cn": "非处方药",
-      "def": "medicines sold directly to consumers without requiring a prescription",
-      "ex": "You can buy simple cough syrup over-the-counter at the pharmacy.",
-      "emoji": "🧴"
-    },
-    {
-      "en": "chronic condition",
-      "cn": "慢性病",
-      "def": "a long-term medical condition that requires ongoing medical attention",
-      "ex": "Regular monitoring helps patients manage chronic conditions like hypertension.",
-      "emoji": "🫀"
-    },
-    {
-      "en": "co-payment",
-      "cn": "共同承担费用/自付额",
-      "def": "a fixed portion of a medical bill paid directly by the patient",
-      "ex": "Insurance covers most of the hospital bill, leaving a modest co-payment for the patient.",
-      "emoji": "💵"
-    }
-  ],
-  "levelVocab": [
-    {
-      "w": "delineate",
-      "ipa": "/dɪˈlɪni.eɪt/",
-      "pos": "v.",
-      "cn": "勾勒/明确界定",
-      "def": "to describe or portray something precisely",
-      "ex": "The project proposal clearly delineates the scope of work and team responsibilities."
-    },
-    {
-      "w": "preempt",
-      "ipa": "/priːˈempt/",
-      "pos": "v.",
-      "cn": "抢先防范/先发制人",
-      "def": "to take action in order to prevent an anticipated event from happening",
-      "ex": "Management decided to preempt customer complaints by upgrading server infrastructure."
-    },
-    {
-      "w": "salient",
-      "ipa": "/ˈseɪliənt/",
-      "pos": "adj.",
-      "cn": "显著的/主要的",
-      "def": "most noticeable or important",
-      "ex": "The report highlights the salient features of the proposed economic reform."
-    },
-    {
-      "w": "coalesce",
-      "ipa": "/ˌkəʊ.əˈles/",
-      "pos": "v.",
-      "cn": "联合/融合",
-      "def": "to come together to form one mass or whole",
-      "ex": "The two departments coalesced to streamline regional distribution."
-    },
-    {
-      "w": "equanimity",
-      "ipa": "/ˌekwəˈnɪmɪti/",
-      "pos": "n.",
-      "cn": "镇定/沉着",
-      "def": "calmness and composure, especially in a difficult situation",
-      "ex": "She handled the unexpected regulatory review with admirable equanimity."
-    },
-    {
-      "w": "tangential",
-      "ipa": "/tænˈdʒenʃl/",
-      "pos": "adj.",
-      "cn": "附带的/偏离正题的",
-      "def": "diverging from a main line or topic; peripheral",
-      "ex": "The speaker spent too much time discussing tangential issues during the executive briefing."
-    },
-    {
-      "w": "concurrence",
-      "ipa": "/kənˈkʌrəns/",
-      "pos": "n.",
-      "cn": "赞同/一致",
-      "def": "agreement or consistency in opinion or action",
-      "ex": "The strategic change requires the concurrence of all principal stakeholders."
-    },
-    {
-      "w": "strident",
-      "ipa": "/ˈstraɪdnt/",
-      "pos": "adj.",
-      "cn": "强硬的/激烈的",
-      "def": "presenting a point of view in an excessively forceful manner",
-      "ex": "The board expressed strident opposition to the aggressive acquisition offer."
-    },
-    {
-      "w": "subsume",
-      "ipa": "/səbˈsjuːm/",
-      "pos": "v.",
-      "cn": "归入/纳入",
-      "def": "to include or absorb something into a larger group or system",
-      "ex": "The existing legacy software will be subsumed under the new enterprise cloud platform."
-    },
-    {
-      "w": "juxtapose",
-      "ipa": "/ˌdʒʌkstəˈpəʊz/,",
-      "pos": "v.",
-      "cn": "并列对比",
-      "def": "to place different things close together to highlight contrasts",
-      "ex": "The quarterly report juxtaposed past revenues against projected market growth."
-    }
-  ],
-  "listening": {
-    "source": "CNA Style · Intermediate",
-    "title": "Singapore Expands Green Mobility Network",
-    "transcript": "Singapore has unveiled expanded plans to install electric vehicle charging points across public housing estates islandwide. Officials emphasized that the initiative aims to accelerate the nation's <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/trænˈzɪʃn/ (n.) process of changing from one state to another — 过渡\">transition</span> toward <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/səˈsteɪnəbl/ (adj.) causing little or no damage to the environment — 可持续的\">sustainable</span> urban mobility. Residents can expect over two thousand new charging stations by year-end, alongside upgraded power grids to handle peak demand."
-  },
-  "economistArticle": {
-    "title": "The fall of China’s most trusted wealth manager",
-    "paras": [
-      "For over a decade, CreditEase stood as a titan of China's <span class=\"voc\">burgeoning</span> shadow-banking sector, promising double-digit yields to <span class=\"voc\">affluent</span> retail investors seeking higher returns than state banks could offer. Founded during an era of unprecedented liquidity and real estate expansion, the firm capitalized on the appetite for high-yielding wealth management products. For middle-class households, it appeared to be an indispensable bridge to financial independence.",
-      "However, structural <span class=\"voc\">vulnerabilities</span> within China's property market quickly began to erode this lucrative business model. As housing developers defaulted on their debts and real estate values plummeted nationwide, CreditEase found itself heavily exposed to non-performing assets. The continuous stream of interest payments owed to retail investors became increasingly <span class=\"voc\">untenable</span> as underlying investments soured.",
-      "Regulators in Beijing, determined to curb systemic financial risk, subsequently tightened control over non-bank financial institutions. <span class=\"gem\">The aggressive push to de-risk the economy exposed the underlying <span class=\"voc\">opacity</span> of wealth management conglomerates.</span> Denied the <span class=\"voc\">leeway</span> to roll over maturing debt through new product launches, CreditEase faced a <span class=\"voc\">catastrophic</span> liquidity crunch.",
-      "The <span class=\"voc\">fallout</span> from CreditEase's collapse extends far beyond its immediate investor base, casting a long shadow over consumer confidence across the nation. Millions of individual investors now face steep write-downs, triggering rare public protests and highlighting the fragility of alternative investment channels in China. Wealthy individuals are increasingly reallocating capital into safer, government-backed instruments or offshore assets.",
-      "<span class=\"gem\">The hard landing of CreditEase serves as a sobering cautionary tale for global markets observing China's economic readjustment.</span> It marks the end of an era where light-touch regulation and rapid debt accumulation could fuel unchecked corporate expansion. As China recalibrates its financial system, regaining public trust in private asset management will require far greater transparency and institutional discipline."
-    ],
-    "cn": "十多年来，宜信（CreditEase）曾是中国蓬勃发展的影子银行领域的巨头，向寻求高于国有银行收益率的富裕零售投资者承诺两位数的收益。该公司成立于流动性空前和房地产扩张的时代，利用了对高收益理财产品的渴望。对于中产阶级家庭来说，它似乎是通往财务独立不可或缺的桥梁。\n然而，中国房地产市场内部的结构性脆弱性迅速开始侵蚀这种盈利丰厚的业务模式。随着房地产开发商违约和全国房地产价值暴跌，宜信发现自己严重暴露于不良资产之中。随着底层投资恶化，欠零售投资者的持续利息支付变得越来越难以维持。\n北京的监管机构决心遏制系统性金融风险，随后收紧了对非银行金融机构的控制。去风险化经济的积极推进揭示了理财财团潜在的不透明性。宜信被剥夺了通过推出新产品来展期到期债务的余地，面临着毁灭性的流动性危机。\n宜信倒闭的后果远远超出了其直接投资者群体，给全国的消费者信心蒙上了阴影。数以百万计的个体投资者现在面临大幅注销，引发了罕见的公开抗议，并突出了中国替代投资渠道的脆弱性。富裕人士越来越多地将资金重新分配到更安全的政府支持工具或境外资产中。\n宜信的硬着陆为观察中国经济调整的全球市场提供了一个令人警醒的戒诫故事。它标志着一个时代的结束，在那个时代，宽松的监管和快速的债务积累可以促进不受约束的企业扩张。随着中国重新调整其金融体系，重塑公众对私人资产管理的信任将需要高得多的透明度和制度纪律。",
-    "vocab": [
-      {
-        "w": "burgeoning",
-        "ipa": "/ˈbɜːdʒənɪŋ/",
-        "pos": "adj.",
-        "mean": "蓬勃发展的",
-        "def": "beginning to grow or increase rapidly; flourishing",
-        "ex": "The burgeoning fintech sector attracted substantial foreign investment."
-      },
-      {
-        "w": "affluent",
-        "ipa": "/ˈæfluənt/",
-        "pos": "adj.",
-        "mean": "富裕的",
-        "def": "having a great deal of money; wealthy",
-        "ex": "Affluent investors often diversify into non-traditional private equity funds."
-      },
-      {
-        "w": "vulnerabilities",
-        "ipa": "/ˌvʌlnərəˈbɪlətiz/",
-        "pos": "n.",
-        "mean": "脆弱性/隐患",
-        "def": "weaknesses or qualities of being susceptible to damage",
-        "ex": "The crisis exposed serious financial vulnerabilities in the real estate sector."
-      },
-      {
-        "w": "untenable",
-        "ipa": "/ʌnˈtenəbl/",
-        "pos": "adj.",
-        "mean": "难以维持的",
-        "def": "not able to be maintained or defended against difficulty",
-        "ex": "The firm's heavy reliance on short-term borrowing became completely untenable."
-      },
-      {
-        "w": "opacity",
-        "ipa": "/əʊˈpæsəti/",
-        "pos": "n.",
-        "mean": "不透明度/隐秘性",
-        "def": "the state or quality of lacking transparency",
-        "ex": "Regulators expressed concern over the corporate opacity of shadow banks."
-      },
-      {
-        "w": "leeway",
-        "ipa": "/ˈliːweɪ/",
-        "pos": "n.",
-        "mean": "余地/自主空间",
-        "def": "the amount of freedom to move or act that is available",
-        "ex": "The company was granted limited leeway to restructure its debt payments."
-      },
-      {
-        "w": "catastrophic",
-        "ipa": "/ˌkætəˈstrɒfɪk/",
-        "pos": "adj.",
-        "mean": "灾难性的",
-        "def": "involving or causing sudden great damage or trouble",
-        "ex": "Failure to address non-performing loans could trigger a catastrophic default."
-      },
-      {
-        "w": "fallout",
-        "ipa": "/ˈfɔːlaʊt/",
-        "pos": "n.",
-        "mean": "不良后果/余波",
-        "def": "the adverse results or effects of a major negative event",
-        "ex": "The market fallout from the firm's collapse dampened broad consumer spending."
-      },
-      {
-        "w": "reallocate",
-        "ipa": "/ˌriːˈæləkeɪt/",
-        "pos": "v.",
-        "mean": "重新配置",
-        "def": "to allocate something again or in a different way",
-        "ex": "Institutional investors moved quickly to reallocate capital into sovereign bonds."
-      },
-      {
-        "w": "recalibrate",
-        "ipa": "/ˌriːˈkælɪbreɪt/",
-        "pos": "v.",
-        "mean": "重新调整",
-        "def": "to alter or adjust something to make it more appropriate",
-        "ex": "Policymakers must recalibrate monetary regulations to prevent systemic distress."
-      }
-    ],
-    "gems": [
-      {
-        "s": "The aggressive push to de-risk the economy exposed the underlying opacity of wealth management conglomerates.",
-        "why": "This sentence efficiently pairs an active cause-and-effect structure with robust business terminology like de-risk, opacity, and conglomerates to explain regulatory impact. 本句通过动因-结果的结构，精炼地结合de-risk、opacity与conglomerates等商业词汇，阐明了监管政策的深远影响。"
-      },
-      {
-        "s": "The hard landing of CreditEase serves as a sobering cautionary tale for global markets observing China's economic readjustment.",
-        "why": "The writer blends the vivid idiom hard landing with the evocative phrase sobering cautionary tale to create an authoritative analytical conclusion. 作者将生动的成语hard landing与富有感染力的sobering cautionary tale融合，给出了极具说服力的分析性结论。"
-      }
-    ]
   }
 }
