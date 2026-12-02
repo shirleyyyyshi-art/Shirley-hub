@@ -1,58 +1,55 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T16:17:20.911943+00:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:44:39.646900+00:00",
   "economist": {
-    "headline": "Meat is getting more expensive—except pork",
-    "teaser": "Pigs no longer bring home the bacon",
-    "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+    "headline": "China’s communists have too much faith in the stock market",
+    "teaser": "They see share prices as a test of their “performance legitimacy”",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
     "vocab": [
       {
-        "word": "getting",
-        "phonetic": "[ˈɡɛɾɪŋ]",
-        "def": "(ditransitive) To obtain; to acquire."
+        "word": "communists",
+        "phonetic": "",
+        "def": "An advocate of a society based on the common ownership of property; a proponent of communism."
       },
       {
-        "word": "expensive",
-        "phonetic": "/ɛkˈspɛnsɪv/",
-        "def": "Given to expending a lot of money; profligate, lavish."
+        "word": "performance",
+        "phonetic": "[pə.ˈfɔː.məns]",
+        "def": "The act of performing; carrying into execution or action; execution; achievement; accomplishment; representation by action."
       }
     ]
   },
   "st": {
-    "headline": "SIA to pump another $1.21 billion into Air India as losses mount",
-    "teaser": "The latest investment is part of Air India’s plan to raise up to $4.16 billion from its two shareholders, SIA and Tata Sons.",
-    "url": "https://www.straitstimes.com/business/sia-to-pump-another-1-21-billion-into-air-india-as-losses-mount",
+    "headline": "Business Insider to cut around 25% of staff as AI upends web traffic",
+    "teaser": "It will shift to a “franchise” model centred on prominent journalists and specialised topics.",
+    "url": "https://www.straitstimes.com/business/business-insider-to-cut-25-of-staff-as-ai-reshapes-web-traffic",
     "fullText": [
-      "SINGAPORE – Singapore Airlines (SIA) has approved an investment of up to 87 billion rupees (S$1.21 billion) in loss-making Air India to keep its 25.1% stake and help fund the Indian carrier’s turnaround.",
-      "The latest investment is part of Air India’s plan to raise up to 300 billion rupees, or $4.16 billion, from its two shareholders, SIA and Tata Sons, SIA said in a stock exchange filing late on Dec 1.",
-      "The funds may be injected in one or more tranches, depending on regulatory approvals, progress on Air India’s business plan, and whether it can secure other funding.",
-      "SIA’s share of the planned fundraising is about $1.04 billion, according to the announcement.",
-      "It has also set aside another $162 million to cover potential extra costs, and to buy more shares if Air India employees exercise share options that would dilute its stake.",
-      "SIA acquired its stake in Air India in November 2024 when Vistara, its joint venture with Tata Sons, merged into Air India. The stake was valued at $799.9 million on SIA’s books as at Sept 30.",
-      "SIA has since put $988.9 million in cash into Air India.",
-      "It paid $322.1 million for newly issued shares when Vistara merged with Air India, injected another $499.9 million under the merger agreement, and added $166.9 million in March 2025, according to its annual report.",
-      "SIA said it plans to use its own cash to fund the investment, which is subject to regulatory approvals, including from India’s authorities for the foreign investment.",
-      "Explaining its rationale for the additional injection of capital, SIA noted that its investment in Air India is central to its multi-hub strategy as it secures SIA’s foothold in India, the world’s third-largest aviation market by passenger traffic.",
-      "The investment will enable deeper commercial cooperation between SIA and Air India and enhance connectivity between the two countries, including through Singapore’s Changi Airport.",
-      "Still, Air India’s operating losses have worsened.",
-      "Air India posted a net loss of $3.77 billion for the financial year ended March 31. SIA recorded $945.2 million as its share of that loss.",
-      "In the six months ended Sept 30, 2026, SIA recorded a further S$361.7 million as its share of Air India’s losses.",
-      "SIA cited the closure of Pakistani airspace to Indian carriers, the impact of the June 2025 crash of Flight AI171, a weaker rupee and persistently high jet fuel prices as reasons for the losses. The Middle East conflict also cost Air India a key market.",
-      "SIA said its board assessed Air India’s business plan and leadership and concluded that the investment announced on Dec 1 would support the carrier’s turnaround and meet its current equity funding needs.",
-      "Air India’s turnaround plan includes improving safety and operational reliability, upgrading older aircraft cabins by 2029 and building a third hub in Bengaluru.",
-      "The carrier also plans to expand its cargo business and reduce duplication between its full-service airline and budget carrier Air India Express.",
-      "It has also recruited new leadership talent. Tewolde Gebremariam, the former chief executive of Ethiopian Airlines, officially joined Air India as CEO on Oct 1.",
-      "SIA said that even if it makes the full investment by the end of its financial year on March 31, 2027, it expects no material impact on earnings per share or net tangible assets per share for that year."
+      "Business Insider said on Dec 2 it would cut about 25% of its staff in a significant restructuring, as the digital publisher grapples with declining audience traffic amid the rise of AI, a technology that continues to threaten all publishers.",
+      "The company, owned by German media group Axel Springer, would shift to a “franchise” model centered on prominent journalists and specialised topics, according to an internal memo by CEO Christian Baesler, who joined the company in June.",
+      "Publishers have faced declining traffic from search engines as AI-generated answers from services such as Google increasingly display information above traditional website links.",
+      "Business Insider has carried out several rounds of job cuts in 2026. In May, the publisher cut 5% of the workforce in a newsroom of 250.",
+      "Axel Springer, led by Mathias Dopfner, acquired a majority stake in Business Insider in 2015 as part of its push to expand in the United States, but the publisher has since struggled to turn that ambition into sustained growth.",
+      "Baesler told employees the publisher would become a “smaller company” as it carries out the new strategic plan, adding that affected US staff had already been notified and a separate process was underway for its UK team. In a separate memo, Baesler said the reorganisation was a response to a shifting media landscape. “Search and social platforms send less reliable traffic, and AI answers more and more questions directly,” he said in the memo.",
+      "“The successful model of the past was built on reach alone. But it is no longer enough by itself. Going forward, we also need to be essential for specific audiences.” Business Insider plans to launch a new premium subscription tier in the first quarter, Baesler said.",
+      "It also plans to introduce a model in 2027 that would allow leading journalists to share in the value generated by their specific franchises. The restructuring also includes several senior leadership appointments. Johanna Mayer-Jones, who built advertising businesses at The Washington Post and The Atlantic, will join Business Insider as president in January to oversee advertising and events. David Dopfner, son of Mathias Döpfner, will join as senior vice president of subscriptions, strategy and operations, replacing Lars Kahl, who is moving to a new role within the Axel Springer network.",
+      "Ken Blom, a former BuzzFeed executive, has been named head of growth. REUTERS"
     ]
   },
   "cna": {
-    "headline": "Man United director of football Wilcox leaves role amid club in relegation zone",
-    "teaser": "Man United director of football Wilcox leaves role amid club in relegation zone",
-    "url": "https://www.channelnewsasia.com/sport/man-united-director-football-wilcox-leaves-role-amid-club-in-relegation-zone-6596871",
+    "headline": "From taking selfies to collecting seashells: 6 surprising travel rules that could get you fined",
+    "teaser": "Some destinations have laws governing what you can bring in, take out and put on. Here are a few not-widely-known rules that could catch you off guard.",
+    "url": "https://www.channelnewsasia.com/luxury/experiences/travel-rules-international-tourism-monuments-fines-6581276",
     "fullText": [
-      "Dec 1 : Manchester United director of football Jason Wilcox has left the club, the Premier League side said on Tuesday, as pressure continues to mount at Old Trafford following a dismal start to the season that has left United in the relegation zone.",
-      "\"Jason joined the club as technical director in April 2024 and has always approached his role with the highest degree of integrity, dedication and professionalism,\" the club said. \"We wish Jason well for the future and are appreciative of all his work with the club.\"",
-      "A single handpicked story that we think you shouldn't miss. Just one a day."
+      "In a viral TikTok video with more than one million likes, a traveller recorded herself on a flight to Japan, flushing her prescription Adderall down the airplane toilet after learning about the country’s strict rules against bringing in certain medications. She was right: Being in possession of amphetamines in Japan can be punishable by up to 10 years in prison.",
+      "That Japanese rule is just one example of regulations around the world that can catch travellers by surprise.",
+      "Last year, Mexico adopted some of the world’s toughest anti-vaping laws, strengthening restrictions on electronic cigarettes and vaping products and banning the importation and sale of many vaping devices and products, including nicotine-free and CBD products. Travellers could face fines and even prison terms for certain violations. (India, the Maldives and Singapore also ban the importation of e-cigarettes.)",
+      "Other destinations restrict what you can wear, threaten severe punishments for disrespecting monuments or limit how long you can linger at scenic spots. Before you travel, check the government or consular websites of your destination, and always err on the side of caution.",
+      "Some countries in Africa, the Caribbean and the Middle East ban camouflage clothing to prevent civilians from impersonating members of the military (think of it like wearing a police uniform). Versions of this law exist in Antigua and Barbuda, Barbados, Ghana, Grenada, Jamaica, Nigeria, Oman, St Lucia, Saudi Arabia, Trinidad and Tobago, Uganda and Zimbabwe. The punishment varies but can lead to the confiscation of the items, a fine of up to US$2,000 (S$2,578) or jail time. In some online cruise forums , passengers report being sent back to their ships by the local police to change out of their camo. Cruise lines often include a warning about wearing camouflage in their travel tips for passengers. The bans often include accessories like hats and bags — no matter how stylish.",
+      "Since 2009, Greece has prohibited wearing high heels at famous ancient sites like the Acropolis and the Theater of Epidaurus because they can damage stone surfaces. Guards stop offenders at the gates, and ignoring the rule can mean a fine of up to €900, or nearly US$1,000. The Greek authorities can also ask visitors to stop posing in ways that mock or disrespect monuments and artifacts. (Poland and Thailand, among other countries, also have laws protecting memorials and monuments from disrespectful treatment.)",
+      "Popular destinations like Aruba, Costa Rica, New Zealand, Sardinia and Turks and Caicos prohibit travellers from removing shells or other natural elements, and the authorities may scan or check the bags of departing travellers. The consequences can be confiscation, a fine or prosecution. Sardinia , for example, fines offenders from €500 to €3,000. Similarly, the Dominican Republic, Egypt, Greece and Hawaii are among the places that restrict taking shells or corals from certain protected areas. If you’re looking to legally hang on to your beachy souvenirs, Sanibel Island , on Florida’s Gulf Coast, claims to offer “the world’s best shelling,” but visitors are discouraged from taking “live shells” — those with a critter still living inside.",
+      "It is illegal to run out of gas on the autobahn , Germany’s high-speed highway network, where vehicles may travel at speeds of up to 130 miles per hour. German law permits stopping on these highways only for genuine emergencies, like an unexpected breakdown or a collision, and it treats running out of fuel as an avoidable hazard that carries an on-the-spot fine of up to €120.",
+      "To prevent tourists from blocking traffic while snapping selfies, Portofino, a picturesque town on the Italian Riviera, in 2023 created “no waiting” zones in which visitors seeking the perfect shot may be fined €275 for lingering too long. In the Gion district of Kyoto, Japan, the authorities have restricted photography on some private streets after years of tourists crowding the area’s traditional geisha and maiko for pictures. And selfie sticks are not welcome at attractions like Disney resorts and the Palace of Versailles in France, which banned them for being disruptive and potentially damaging to the surroundings.",
+      "Japan has strict rules when it comes to bringing medicine into the country. Medications containing pseudoephedrine, such as Sudafed, or amphetamines, such as Adderall, are strictly prohibited , while ADHD medications like lisdexamfetamine (also known as Vyvanse) may require advance authorisation from the Japanese government. The punishment can be steep . Those found in possession of amphetamines, for example, could face up to 10 years in prison. Travellers should carry prescriptions for any medications they bring.",
+      "This article originally appeared in The New York Times."
     ]
   },
   "mom": {
