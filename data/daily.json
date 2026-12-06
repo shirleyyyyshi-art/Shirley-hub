@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:05:12.266992+00:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:51:45.499588+00:00",
   "economist": {
     "headline": "Is AI to blame for the graduate recession?",
     "teaser": "Trouble may have started with Zoom, not ChatGPT",
@@ -19,33 +19,55 @@
     ]
   },
   "st": {
-    "headline": "Honda set to name Mahito Shikama, 49, as president, Nikkei reports",
-    "teaser": "The move will mark the first change in Honda’s top leadership in six years.",
-    "url": "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports",
+    "headline": "US Federal Reserve expected to raise rates as inflation bites",
+    "teaser": "The central bank’s Federal Open Market Committee will begin a two-day meeting on Dec 8.",
+    "url": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
     "fullText": [
-      "Japanese automaker Honda Motor has finalised a plan to appoint director 49-year-old Mahito Shikama as president from April 1, the Nikkei newspaper reported on Dec 4.",
-      "The move will mark the first change in Honda’s top leadership in six years, the business daily said.",
-      "Shikama will replace president Toshihiro Mibe, who is expected to remain as chairman to ensure a smooth transition, the report said.",
-      "Nikkei said Shikama’s appointment was expected to be formally approved at a board meeting as early as December .",
-      "A Honda spokesperson declined to comment on the report, saying the information was not something the company had announced.",
-      "Shikama led the launch of the world’s first vehicle equipped with Level 3 conditional autonomous driving technology in 2021 and took on the role of “chief transformation officer” in June from Mibe. REUTERS"
+      "WASHINGTON – US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October.",
+      "The central bank’s Federal Open Market Committee (FOMC) will start a two-day meeting on Dec 8, with a rate decision to be announced at 2pm (3am Singapore time) the following day.",
+      "In October, the Fed chose to hold interest rates steady after it raised them by 25 basis points to between 3.75% and 4.00% the month before, the first hike in three years .",
+      "US inflation has run higher than the Fed’s long-term 2% target for almost six years, and Fed chair Kevin Warsh has vowed to bring it back under control.",
+      "In October, the Fed’s preferred inflation gauge came in at 3.8%, a three-year high fuelled by high energy prices due to the Iran war, US President Donald Trump’s tariffs and a massive AI investment boom.",
+      "The Fed has a dual mandate to keep inflation to its target while also ensuring maximum employment.",
+      "The US labour market has been largely stable in the last nine months, although November’s jobs data showed an unexpected contraction in total jobs.",
+      "Still, with the overall US labour force decreasing in size due to an ageing population and lower net immigration, the unemployment rate ticked down to 4.0%.",
+      "That is around the level considered close to maximum employment by most policymakers.",
+      "Ben Shoesmith, senior economist at KPMG, told AFP that Fed policymakers were faced with a complex problem to solve, but that the inflation side of their mandate would win out.",
+      "“I think it’s going to be a good family fight,” he said, using Warsh’s phrase for how he wants vigorous debate at FOMC meetings.",
+      "“I think 50 basis points (in hikes) is definitely on the table, but the most likely outcome will be 25 basis points,” he said.",
+      "US households and businesses have been battered by years of high prices, with inflation spiking in the Covid-19 pandemic and never returning to target.",
+      "Overall, consumer prices are up more than 30% since the start of the pandemic, according to official US data.",
+      "The Fed went through a steep rate-hiking cycle starting in 2022, to combat pandemic-fuelled inflation.",
+      "While it succeded in reining inflation, US President Donald Trump’s second term in office has seen prices rise once more, fuelled by a raft of new economic policies, including wide-ranging tariffs on trading partners around the world.",
+      "In February, Trump launched a war on Iran , sending global energy prices skyrocketing due to Tehran’s retaliatory action.",
+      "In recent months, Trump has unveiled a swathe of new tariffs to replace his original salvo, which was largely struck down by the US Supreme Court in February.",
+      "In addition, an ongoing boom in AI technology that involves massive investments in data centres and electronics has also driven demand-side inflation.",
+      "“The challenge for the Fed is that inflation is hitting not just from services, but also from the goods sector, and so it’s really coming from both sides,” said Shoesmith.",
+      "And while fuel prices have begun to come down at the pump for US consumers, higher oil prices are still having knock-on effects on overall inflation.",
+      "“The giveback from cooling prices at the pump is great news, but it still is feeding through to consumer prices via the (goods) transportation costs,” he said.",
+      "At the Fed’s last meeting, two policymakers dissented from the majority decision to hold rates steady, calling for a second hike.",
+      "And in November, Fed Governor Chris Waller said that the committee may need to raise rates by as many as 50 basis points at the December meeting to combat inflation.",
+      "“If you really want to get it down, you’ve got to start taking more aggressive actions,” he said.",
+      "Other policymakers have made similar commitments to fighting inflation in the interim period between meetings, although none have committed to a 50-basis-point hike.",
+      "“I think even the biggest doves on the committee understand that inflation is a challenge that needs to be addressed, and that establishing the committee as the one that took down inflation becomes a very big legacy issue,” said Shoesmith. AFP"
     ]
   },
   "cna": {
-    "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-    "teaser": "The pilot was reportedly rescued by a Saronic Corsair drone boat following his emergency ejection near the coast of Oman.",
-    "url": "https://www.channelnewsasia.com/world/f16-pilot-rescued-drone-boat-iran-war-6606256",
+    "headline": "Man under police probe for allegedly inserting power bank into beverage container return machine",
+    "teaser": "The incident took place at the void deck of Block 228 Bukit Batok Central on Dec 1, causing the machine to jam and become damaged.",
+    "url": "https://www.channelnewsasia.com/singapore/bcrs-nea-beverage-container-return-machine-mischief-power-bank-6607591",
     "fullText": [
-      "SIMI VALLEY, California: An F- 16 pilot was rescued and \"in good condition\" after his jet fighter went down near the Strait of Hormuz on Friday (Dec 4), the US military said, adding that the cause of the incident was under investigation.",
-      "\"CENTCOM forces successfully rescued a US Air Force F- 16 pilot Dec 4 following an emergency ejection near the coast of Oman. The pilot remains in good condition,\" US Central Command said in an X post late on Friday. Conflicting information emerged from Iran on how the fighter jet went down.",
-      "Iran's semi-official Mehr news agency reported on Saturday that Iranian army air defences had shot the jet. Mehr said the aircraft had been targeted by the 15 Khordad air defence system, a surface-to-air missile system unveiled by Iran in June 2019. However, Iran's military command said friendly fire was the cause.",
-      "\"According to documented information and data received from the country's air defence systems, the US F-16 fighter jet that crashed in the Strait of Hormuz area was struck by a missile fired by another US F-16 fighter jet,\" Iran's Khatam al-Anbiya military command said in a statement aired by state television.",
-      "\"Could have been hit, or it could have been some kind of a problem with the plane itself,\" Trump told reporters in Simi Valley, California, where he was attending a defence conference. \"But maybe it was hit.\"",
-      "The pilot was on a mission near the Iran-controlled waterway when the aircraft went down, the Wall Street Journal reported, citing people familiar with the matter.",
-      "A person familiar with the matter told Reuters the pilot was rescued by a Saronic Corsair drone boat.",
-      "The Journal said it was the second time since the US and Israel launched the war against Iran in February that a Saronic Corsair drone boat was involved in a rescue. The crew of an Apache helicopter was rescued near the coast of Oman after it was hit by a drone in June.",
-      "The report said the US responded to the downing of the helicopter with a wave of strikes against Iran but cited officials as saying it was too early to tell how the US might respond to this incident.",
-      "A US F-15E fighter jet was shot down over Iran in April, and one of the crewmen was rescued within hours, while special operations forces recovered another days later."
+      "SINGAPORE: A man is under investigation after he allegedly inserted a power bank into a beverage container return machine in Bukit Batok, causing it to jam and become damaged.",
+      "The incident took place at the void deck of Block 228 Bukit Batok Central on Dec 1, the National Environment Agency (NEA) and BCRS Ltd said in a joint statement on Sunday (Dec 6).",
+      "CCTV footage showed the man inserting a power bank into the Return Right machine after returning an eligible beverage container.",
+      "The power bank subsequently jammed the machine's compactor and damaged it.",
+      "The Singapore Police Force has identified the man and investigations are ongoing, said NEA and BCRS Ltd.",
+      "Under the Penal Code, those convicted of mischief can be jailed for up to two years, fined or both.",
+      "NEA and BCRS Ltd said they take a serious view of any deliberate misuse of Return Right machines.",
+      "Beyond damaging the machines, disrupting operations and inconveniencing other users, such acts could also pose public safety risks, they said.",
+      "The agencies reminded the public that the machines are meant only for eligible beverage containers bearing the deposit mark.",
+      "Other items must not be inserted into the machines.",
+      "They added that electronic waste, such as power banks, should be disposed of at designated e-waste collection points."
     ]
   },
   "mom": {
@@ -55,263 +77,259 @@
   },
   "lifeVocab": [
     {
-      "en": "borrow",
-      "cn": "借阅",
-      "def": "to take and use something belonging to someone else with the intention of returning it",
-      "ex": "You can borrow up to sixteen books at a time using your NLB library card.",
-      "emoji": "📚"
+      "en": "polyclinic",
+      "cn": "综合诊疗所",
+      "def": "a subsidized government clinic in Singapore providing primary medical care",
+      "ex": "I booked an appointment at the polyclinic for my routine health screening.",
+      "emoji": "🏥"
     },
     {
-      "en": "overdue",
-      "cn": "逾期的",
-      "def": "not returned or paid by the required time",
-      "ex": "Please return the items promptly to avoid paying overdue fines.",
-      "emoji": "⏰"
+      "en": "medical certificate",
+      "cn": "病假单",
+      "def": "an official note from a doctor stating that an employee is unwell and unfit for work",
+      "ex": "He submitted his medical certificate to human resources after taking two days of sick leave.",
+      "emoji": "📄"
     },
     {
-      "en": "reservation",
-      "cn": "预约 / 预订",
-      "def": "an arrangement to hold something, such as a book, for a specific person",
-      "ex": "I placed a reservation for the latest bestselling novel on the library app.",
-      "emoji": "🔖"
+      "en": "triage",
+      "cn": "分诊",
+      "def": "the process of deciding which patients need urgent treatment based on the severity of their condition",
+      "ex": "At the emergency department, a nurse performed triage to identify critical patients.",
+      "emoji": "🩺"
     },
     {
-      "en": "reference book",
-      "cn": "参考书",
-      "def": "a book intended to be consulted for information rather than read cover to cover",
-      "ex": "Dictionaries and encyclopedias are kept in the reference book section.",
-      "emoji": "📖"
+      "en": "consultation",
+      "cn": "问诊/就诊",
+      "def": "a meeting with a doctor to seek medical advice or treatment",
+      "ex": "The consultation fee includes a thorough physical examination.",
+      "emoji": "💬"
     },
     {
-      "en": "silent zone",
-      "cn": "安静区域",
-      "def": "a designated area where visitors must refrain from talking or making noise",
-      "ex": "Students prefer studying in the silent zone on the top floor of the library.",
-      "emoji": "🤫"
+      "en": "prescription",
+      "cn": "处方药/药方",
+      "def": "an official piece of paper or digital order from a doctor for medicine",
+      "ex": "You can collect your prescription at the pharmacy counter near the entrance.",
+      "emoji": "💊"
     },
     {
-      "en": "e-Resource",
-      "cn": "电子资源",
-      "def": "digital learning materials such as e-books, e-magazines, and online databases",
-      "ex": "The public library offers free access to thousands of e-Resources online.",
-      "emoji": "💻"
+      "en": "subsidised",
+      "cn": "享有津贴的",
+      "def": "partially paid for by government or institutional funds to reduce costs for patients",
+      "ex": "Singapore citizens enjoy heavily subsidised healthcare services at public hospitals.",
+      "emoji": "💰"
     },
     {
-      "en": "catalogue",
-      "cn": "目录系统",
-      "def": "a complete list of items in a library, arranged systematically",
-      "ex": "You can check the online catalogue to see which branch holds the title.",
-      "emoji": "🗂️"
+      "en": "specialist",
+      "cn": "专科医生",
+      "def": "a doctor who focuses on a specific area of medicine, such as cardiology or dermatology",
+      "ex": "The general practitioner referred her to an orthopedic specialist for her knee pain.",
+      "emoji": "👨‍⚕️"
     },
     {
-      "en": "renew",
-      "cn": "续借",
-      "def": "to extend the period of time for which a borrowed item may be kept",
-      "ex": "If nobody has reserved the book, you can renew it for another three weeks.",
-      "emoji": "🔄"
+      "en": "referral",
+      "cn": "转诊信",
+      "def": "an official recommendation from a GP for a patient to see a specialist doctor",
+      "ex": "You need a referral letter from a clinic to qualify for subsidized specialist care.",
+      "emoji": "✉️"
     },
     {
-      "en": "book drop",
-      "cn": "还书箱",
-      "def": "a container where library items can be returned when the library is closed",
-      "ex": "I dropped off my borrowed items into the 24-hour book drop outside the station.",
-      "emoji": "📥"
+      "en": "chronic",
+      "cn": "慢性病的",
+      "def": "referring to a medical condition that persists for a long time or constantly recurs",
+      "ex": "The clinic offers comprehensive management plans for chronic conditions like hypertension.",
+      "emoji": "⏳"
     },
     {
-      "en": "multimedia corner",
-      "cn": "多媒体角",
-      "def": "an area equipped with computers, internet access, or audio-visual materials",
-      "ex": "Seniors often use the computers in the multimedia corner to read online news.",
-      "emoji": "🖥️"
+      "en": "dosage",
+      "cn": "用量/剂量",
+      "def": "the specified amount of medicine to be taken at one time or over a given period",
+      "ex": "Always follow the recommended dosage indicated on the medicine label.",
+      "emoji": "🥄"
     }
   ],
   "levelVocab": [
     {
-      "w": "corroborate",
-      "ipa": "/kəˈrɒb.ə.reɪt/",
-      "pos": "v.",
-      "cn": "证实；支持",
-      "def": "to confirm or give support to a statement, theory, or finding",
-      "ex": "The audit results corroborated the financial controller's initial estimates."
-    },
-    {
-      "w": "preempt",
-      "ipa": "/priːˈempt/",
-      "pos": "v.",
-      "cn": "抢先行动以阻止；先发制人",
-      "def": "to take action in order to prevent an anticipated event from happening",
-      "ex": "The management decided to preempt competitor moves by launching the campaign early."
-    },
-    {
       "w": "delineate",
       "ipa": "/dɪˈlɪn.i.eɪt/",
       "pos": "v.",
-      "cn": "勾勒；明确界定",
+      "cn": "勾勒；阐明",
       "def": "to describe or portray something precisely",
-      "ex": "The contract clearly delineates the scope of work expected from each vendor."
+      "ex": "The proposal clearly delineates the responsibilities of each department."
     },
     {
-      "w": "fluctuate",
-      "ipa": "/ˈflʌk.tʃu.eɪt/",
+      "w": "hamper",
+      "ipa": "/ˈhæm.pər/",
       "pos": "v.",
-      "cn": "波动；变动",
-      "def": "to rise and fall irregularly in number or amount",
-      "ex": "Raw material costs tend to fluctuate sharply during periods of market instability."
+      "cn": "妨碍；阻碍",
+      "def": "to hinder or impede the movement or progress of",
+      "ex": "Supply chain disruptions continued to hamper the company's production targets."
     },
     {
-      "w": "bottleneck",
-      "ipa": "/ˈbɒt.əl.nek/",
-      "pos": "n.",
-      "cn": "瓶颈；阻碍",
-      "def": "a situation that causes delay in a process or system",
-      "ex": "Supply chain disruptions created a severe bottleneck in production output."
-    },
-    {
-      "w": "mandate",
-      "ipa": "/ˈmæn.deɪt/",
-      "pos": "v.",
-      "cn": "强制要求；授权",
-      "def": "to officially require or give authority to do something",
-      "ex": "The new compliance framework mandates annual cybersecurity training for all staff."
-    },
-    {
-      "w": "juxtapose",
-      "ipa": "/ˌdʒʌk.stəˈpəʊz/",
-      "pos": "v.",
-      "cn": "把……并置；对比",
-      "def": "to place or deal with close together for contrasting effect",
-      "ex": "The report juxtaposed quarterly profits with customer satisfaction metrics."
-    },
-    {
-      "w": "underpin",
-      "ipa": "/ˌʌn.dəˈpɪn/",
-      "pos": "v.",
-      "cn": "构成……的基础；支撑",
-      "def": "to support, justify, or form the basis of an idea or structure",
-      "ex": "Strong ethical standards underpin all long-term business partnerships."
-    },
-    {
-      "w": "accentuate",
-      "ipa": "/əkˈsen.tʃu.eɪt/",
-      "pos": "v.",
-      "cn": "突出；强调",
-      "def": "to make more noticeable or prominent",
-      "ex": "The redesigned dashboard accentuates key performance indicators for executives."
-    },
-    {
-      "w": "disparate",
-      "ipa": "/ˈdɪs.pər.ət/",
+      "w": "pivotal",
+      "ipa": "/ˈpɪv.ə.təl/",
       "pos": "adj.",
-      "cn": "迥然不同的；多元的",
-      "def": "essentially different in kind; not allowing comparison",
-      "ex": "The team integrated data from disparate sources into a single unified platform."
+      "cn": "关键的；枢纽的",
+      "def": "of crucial importance in relation to the development or success of something else",
+      "ex": "Customer feedback played a pivotal role in refining our product strategy."
+    },
+    {
+      "w": "lucrative",
+      "ipa": "/ˈluː.krə.tɪv/",
+      "pos": "adj.",
+      "cn": "获利丰厚的",
+      "def": "producing a great deal of profit",
+      "ex": "The tech firm expanded into renewable energy, entering a lucrative new market."
+    },
+    {
+      "w": "volatile",
+      "ipa": "/ˈvɒl.ə.taɪl/",
+      "pos": "adj.",
+      "cn": "动荡不定的；易变的",
+      "def": "liable to change rapidly and unpredictably, especially for the worse",
+      "ex": "Investors remained cautious due to volatile market conditions in the region."
+    },
+    {
+      "w": "assertion",
+      "ipa": "/əˈsɜː.ʃən/",
+      "pos": "n.",
+      "cn": "断言；主张",
+      "def": "a confident and forceful statement of fact or belief",
+      "ex": "The director defended his assertion that remote work improves productivity."
+    },
+    {
+      "w": "constrain",
+      "ipa": "/kənˈstreɪn/",
+      "pos": "v.",
+      "cn": "限制；约束",
+      "def": "to severely restrict the scope, extent, or activity of",
+      "ex": "Budgetary limitations constrain our ability to hire additional senior staff."
+    },
+    {
+      "w": "premise",
+      "ipa": "/ˈprem.ɪs/",
+      "pos": "n.",
+      "cn": "前提",
+      "def": "a previous statement or proposition from which another is inferred or follows",
+      "ex": "The entire marketing strategy was built on the premise that consumer demand would rise."
+    },
+    {
+      "w": "contingent",
+      "ipa": "/kənˈtɪn.dʒənt/",
+      "pos": "adj.",
+      "cn": "视…而定的",
+      "def": "subject to chance or dependent on certain circumstances",
+      "ex": "The final contract signature remains contingent upon regulatory approval."
+    },
+    {
+      "w": "plausible",
+      "ipa": "/ˈplɔː.zə.bəl/",
+      "pos": "adj.",
+      "cn": "似乎合理的",
+      "def": "seeming reasonable or probable",
+      "ex": "The consultant offered a plausible explanation for the sudden drop in quarterly revenue."
     }
   ],
   "listening": {
     "source": "CNA style · Intermediate",
-    "title": "Singapore Tech Grads Face Hiring Shift",
-    "transcript": "Local university graduates in Singapore are <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈnæv.ɪ.ɡeɪ.tɪŋ/ (v.) managing or finding one's way through a complex situation — 应对，在复杂环境中求索\">navigating</span> a changing job market as major tech firms adjust their hiring strategies. While artificial intelligence tools are taking over entry-level coding tasks, candidates are urged to demonstrate broader <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˌæn.əˈlɪt.ɪ.kəl/ (adj.) using logical reasoning to examine details — 分析性的\">analytical</span> skills. Experts suggest that soft skills and adaptiveness will be key to standing out in modern interviews."
+    "title": "Singapore Expands Active Ageing Centres Across Housing Estates",
+    "transcript": "Singapore is <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ræmpɪŋ ʌp/ (phr. v.) increasing or expanding the volume, rate, or intensity of something — 加快；扩大\">ramping up</span> its network of Active Ageing Centres across heartland residential estates to support its rapidly ageing population. These community hubs offer free health screenings, physical exercise programmes, and digital literacy workshops tailored for seniors. Officials hope the initiative will encourage <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/prɪˈventətɪv/ (adj.) intended to stop something bad from happening, especially disease — 预防性的\">preventative</span> care while building stronger social support networks among residents."
   },
   "economistArticle": {
-    "title": "The White-Collar Freeze: Blame Remote Work, Not Just AI",
+    "title": "Is AI Truly to Blame for the Graduate Job Drought?",
     "paras": [
-      "For young jobseekers entering the corporate world, the post-pandemic hiring landscape has proved unexpectedly bleak. Across global financial hubs from London to Singapore, entry-level vacancies have <span class=\"voc\">shrivelled</span>. Pundits were quick to identify a convenient <span class=\"voc\">scapegoat</span>: generative artificial intelligence. The narrative was simple enough—chatbots and automated scripts had rendered junior analysts redundant overnight.",
-      "Yet a closer inspection of corporate balance sheets and management trends suggests a different <span class=\"voc\">culprit</span>. The true erosion of graduate hiring began during the remote-work surge accelerated by the pandemic. When offices shuttered and teams migrated to video calls, the <span class=\"voc\">implicit</span> social contract of workplace mentorship <span class=\"voc\">disintegrated</span>.",
-      "In traditional office settings, junior staff absorbed <span class=\"voc\">tacit</span> knowledge by observing senior colleagues, sitting in on unscheduled meetings, and participating in <span class=\"voc\">spontaneous</span> watercooler conversations. On virtual platforms like Zoom, however, every interaction requires an explicit calendar invite. <span class=\"gem\">Senior managers, already burdened by endless virtual check-ins, gradually pruned non-essential interactions with junior team members.</span>",
-      "This digital friction quietly eroded the perceived value of early-career hires. Employers discovered that managing inexperienced employees remotely incurred disproportionate <span class=\"voc\">overhead</span> without yielding immediate productivity. Consequently, firms began scaling back entry-level headcount long before tools like ChatGPT gained widespread adoption.",
-      "<span class=\"gem\">Artificial intelligence may well <span class=\"voc\">exacerbate</span> this structural decline, but it did not initiate it.</span> Until organizations reimagine how to cultivate talent in hybrid environments, fresh graduates will continue to bear the <span class=\"voc\">brunt</span> of an operational model that prioritized convenience over long-term human capital."
+      "Young graduates entering the corporate labor market today face an extraordinarily bleak reception. While commentators are quick to finger generative artificial intelligence tools like ChatGPT for eliminating entry-level positions, a closer examination reveals a more complex <span class=\"voc\">etiology</span>. The current hiring slump may owe far more to the lingering side-effects of remote work culture than to sudden technological displacement.",
+      "The downturn in junior recruitment began well before large language models captured global headlines. The <span class=\"voc\">unprecedented</span> hiring frenzy during the pandemic created overcapacity across technology and financial services, prompting subsequent retrenchments and hiring freezes. When economic growth moderated, corporate leadership prioritized retaining experienced staff over bringing in fresh graduates.",
+      "Furthermore, the shift toward remote work facilitated by platforms like Zoom disrupted traditional workplace learning. Senior managers found remote onboarding <span class=\"voc\">cumbersome</span>, rendering them far less inclined to hire <span class=\"voc\">novice</span> employees who demand intensive hands-on instruction. <span class=\"gem\">Without physical office proximity, the implicit apprenticeship that historically groomed junior talent simply eroded.</span>",
+      "Generative AI certainly exacerbates this dynamic by automating routine tasks, such as basic data entry or document summaries, which previously served as training grounds for entry-level staff. However, treating automation as the primary culprit obscures broader macroeconomic pressures, including persistent inflation and elevated borrowing costs that constrain business investment.",
+      "Ultimately, the current <span class=\"voc\">predicament</span> stems from a <span class=\"voc\">confluence</span> of remote-work friction, post-pandemic corporate <span class=\"voc\">recalibration</span>, and technological automation. Reversing this graduate drought will require firms to rethink early-career mentorship rather than simply blaming algorithms."
     ],
-    "cn": "对于步入职场的年轻求职者而言，疫情后的招聘前景出人意料地惨淡。从伦敦到新加坡的全球金融中心，初级岗位的空缺急剧缩减。评论员们迅速找到了一只方便的替罪羊：生成式人工智能。这种说法足够简单——聊天机器人和自动化脚本在一夜之间让初级分析师变得多余。\n然而，仔细审视企业资产负债表和管理趋势后，人们会发现罪魁祸首另有其人。应届生招聘的真正衰退始于疫情期间加速兴起的远程办公潮。当办公室关闭、团队搬到视频会议上时，职场导师制背后的隐性社会契约瓦解了。\n在传统的办公室环境中，初级员工通过观察资深同事、列席未预先计划的会议以及参与即兴的茶水间交流来吸收默示知识。然而，在 Zoom 等虚拟平台上，每一次互动都需要明确的日程邀请。本就承受着无休止虚拟例会负担的高管们，逐渐削减了与初级团队成员的非必要互动。\n这种数字摩擦悄然侵蚀了早阶员工在雇主心中的感知价值。雇主们发现，远程管理缺乏经验的员工付出了不成比例的管理成本，却未能带来即时的生产力提升。因此，早在 ChatGPT 等工具获得广泛应用之前，各大企业就已开始缩减初级岗位的员工人数。\n人工智能可能会加剧这一结构性衰退，但它并非源头。在各组织重新构想如何在混合办公环境中培养人才之前，应届毕业生将继续承受这种将便利置于长期人力资本之上的运营模式所带来的主要冲击。",
+    "cn": "如今进入企业劳动力市场的年轻毕业生面临着极其惨淡的接纳环境。尽管评论员们迅速将入门级岗位的消失归咎于像ChatGPT这样的生成式人工智能工具，但仔细审视会发现更复杂的根源。当前的招聘低迷，可能更多源于远程办公文化遗留的副作用，而非突然发生的技术替代。\n初级员工招聘的下滑早在大型语言模型引发全球关注之前就已经开始。疫情期间前所未有的招聘狂热导致科技和金融服务行业产能过剩，进而引发了随后的裁员和招聘冻结。当经济增长放缓时，企业管理层优先选择留住有经验的老员工，而非录用应届毕业生。\n此外，由Zoom等平台推动的向远程办公的转变，打破了传统的职场学习模式。高管们发现远程入职培训十分繁琐，这使得他们不太愿意雇用需要大量手把手指导的新人。缺乏物理办公室的接触，历史上培养初级人才的隐性学徒制便逐渐瓦解。\n生成式人工智能固然通过自动化日常任务（如基础数据录入或文档总结）加剧了这一动态，而这些任务过去正是初级员工的训练场。然而，将自动化视为罪魁祸首掩盖了更广泛的宏观经济压力，包括持续的通胀和高企的借贷成本，这些都在限制企业的投资。\n归根结底，当前的困境源于远程办公磨合、疫情后企业战略调整以及技术自动化的共同作用。要扭转这一毕业生求职困境，企业需要重新审视早期职业指导机制，而不是简单地将责任推给算法。",
     "vocab": [
       {
-        "w": "shrivelled",
-        "ipa": "/ˈʃrɪv.əld/",
-        "pos": "v.",
-        "mean": "萎缩；剧减",
-        "def": "shrunk or reduced significantly in size or amount",
-        "ex": "Job opportunities in the tech sector shrivelled following the economic downturn."
-      },
-      {
-        "w": "scapegoat",
-        "ipa": "/ˈskeɪp.ɡəʊt/",
+        "w": "etiology",
+        "ipa": "/ˌiː.tiˈɒl.ə.dʒi/",
         "pos": "n.",
-        "mean": "替罪羊",
-        "def": "a person or thing blamed for the mistakes or faults of others",
-        "ex": "The marketing head became the scapegoat for the failed product launch."
+        "cn": "病因；成因",
+        "def": "the cause, set of causes, or manner of causation of a disease or condition",
+        "ex": "The study aims to uncover the etiology of the economic slowdown in urban areas."
       },
       {
-        "w": "culprit",
-        "ipa": "/ˈkʌl.prɪt/",
+        "w": "unprecedented",
+        "ipa": "/ʌnˈpres.ɪ.den.tɪd/",
+        "pos": "adj.",
+        "cn": "前所未有的",
+        "def": "never done or known before",
+        "ex": "The tech boom created unprecedented demand for software engineers."
+      },
+      {
+        "w": "retrenchment",
+        "ipa": "/rɪˈtrentʃ.mənt/",
         "pos": "n.",
-        "mean": "罪魁祸首；问题根源",
-        "def": "a person or thing responsible for a main problem or fault",
-        "ex": "Poor communication was identified as the main culprit behind the project delay."
+        "cn": "裁员；紧缩",
+        "def": "the reduction of costs or spending in response to economic difficulty",
+        "ex": "The company announced a series of retrenchments to preserve capital."
       },
       {
-        "w": "implicit",
-        "ipa": "/ɪmˈplɪs.ɪt/",
+        "w": "cumbersome",
+        "ipa": "/ˈkʌm.bə.səm/",
         "pos": "adj.",
-        "mean": "隐性的；含蓄的",
-        "def": "implied though not plainly expressed",
-        "ex": "There was an implicit agreement that overtime would be compensated with extra leave."
+        "cn": "繁琐的；笨重的",
+        "def": "large or heavy and therefore difficult to carry or use; complicated and inefficient",
+        "ex": "The new approval process proved to be far too cumbersome for small teams."
       },
       {
-        "w": "disintegrated",
-        "ipa": "/dɪsˈɪn.tɪ.ɡreɪ.tɪd/",
-        "pos": "v.",
-        "mean": "瓦解；解体",
-        "def": "broke down into small parts or lost cohesion",
-        "ex": "The partnership disintegrated after disagreements over revenue distribution."
-      },
-      {
-        "w": "tacit",
-        "ipa": "/ˈtæs.ɪt/",
-        "pos": "adj.",
-        "mean": "默示的；心照不宣的",
-        "def": "understood or implied without being stated directly",
-        "ex": "New recruits learned the company culture through tacit observation."
-      },
-      {
-        "w": "spontaneous",
-        "ipa": "/spɒnˈteɪ.ni.əs/",
-        "pos": "adj.",
-        "mean": "即兴的；自发的",
-        "def": "performed or occurring as a result of a sudden impulse without planning",
-        "ex": "Spontaneous brainstorming sessions often yield the most creative solutions."
-      },
-      {
-        "w": "overhead",
-        "ipa": "/ˈəʊ.və.hed/",
+        "w": "novice",
+        "ipa": "/ˈnɒv.ɪs/",
         "pos": "n.",
-        "mean": "运营开支；管理成本",
-        "def": "ongoing business expenses not directly attributed to creating a product",
-        "ex": "Managing remote workers resulted in unexpected administrative overhead."
+        "cn": "新手；初学者",
+        "def": "a person new to and inexperienced in a job or situation",
+        "ex": "The manager set aside time every week to guide novice analysts."
       },
       {
         "w": "exacerbate",
         "ipa": "/ɪɡˈzæs.ə.beɪt/",
         "pos": "v.",
-        "mean": "加剧；恶化",
-        "def": "to make a problem or bad situation worse",
-        "ex": "High inflation rates threaten to exacerbate existing income inequality."
+        "cn": "加剧；恶化",
+        "def": "to make a problem, bad situation, or negative feeling worse",
+        "ex": "High interest rates exacerbate the financial strain on struggling startups."
       },
       {
-        "w": "brunt",
-        "ipa": "/brʌnt/",
+        "w": "obscure",
+        "ipa": "/əbˈskjʊər/",
+        "pos": "v.",
+        "cn": "掩盖；使模糊",
+        "def": "to keep from being seen; to conceal or make unclear",
+        "ex": "Focusing solely on immediate profits can obscure long-term strategic risks."
+      },
+      {
+        "w": "predicament",
+        "ipa": "/prɪˈdɪk.ə.mənt/",
         "pos": "n.",
-        "mean": "主要冲击；首当其冲的压力",
-        "def": "the chief force or worst part of an unwelcome action or effect",
-        "ex": "Junior staff bore the brunt of the corporate restructuring efforts."
+        "cn": "困境；窘境",
+        "def": "a difficult, unpleasant, or embarrassing situation",
+        "ex": "Many recent graduates find themselves in a challenging economic predicament."
+      },
+      {
+        "w": "confluence",
+        "ipa": "/ˈkɒn.flu.əns/",
+        "pos": "n.",
+        "cn": "汇聚；融合",
+        "def": "an act or process of merging or coming together",
+        "ex": "A confluence of positive market factors pushed the stock price to a new high."
+      },
+      {
+        "w": "recalibration",
+        "ipa": "/ˌriː.kæl.ɪˈbreɪ.ʃən/",
+        "pos": "n.",
+        "cn": "重新校准；调整",
+        "def": "the act of making small changes to something in order to correct or improve it",
+        "ex": "The firm underwent a strategic recalibration after changes in consumer behavior."
       }
     ],
     "gems": [
       {
-        "s": "Senior managers, already burdened by endless virtual check-ins, gradually pruned non-essential interactions with junior team members.",
-        "why": "This sentence uses vivid verbs like burdened and pruned to concisely capture managerial fatigue and its impact on junior staff. 该句使用了 burdened（不堪重负）和 pruned（削减）等生动的动词，简洁地勾勒出管理者的疲惫及其对初级员工的影响。"
-      },
-      {
-        "s": "Artificial intelligence may well exacerbate this structural decline, but it did not initiate it.",
-        "why": "This balanced compound sentence uses contrasting verbs exacerbate and initiate to deliver a clear thesis on causation. 这句对比鲜明的复合句使用了 exacerbate（加剧）和 initiate（引发）这两个动词，清晰地指明了因果关系的主次。"
+        "s": "Without physical office proximity, the implicit apprenticeship that historically groomed junior talent simply eroded.",
+        "why": "This sentence uses contrast ('without physical office proximity') and refined vocabulary ('implicit apprenticeship', 'groomed') to explain a abstract workplace phenomenon clearly. 此句通过'缺少物理办公室接触'与'隐性学徒制'的对比，精准且优雅地阐明了远程办公对人才培养的潜移默化影响。"
       }
     ]
   }
