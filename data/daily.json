@@ -1,324 +1,336 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:43:22.639380+00:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:37:18.045590+00:00",
   "economist": {
-    "headline": "Stock markets are tuning out Trump on tariffs",
-    "teaser": "But oil traders still watch the White House",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "headline": "A research-fraud scandal rattles economics",
+    "teaser": "It suggests economists are too often blinded by their love of natural experiments",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
     "vocab": [
       {
-        "word": "tariffs",
-        "phonetic": "",
-        "def": "A system of government-imposed duties levied on imported or exported goods; a list of such duties, or the duties themselves."
+        "word": "research",
+        "phonetic": "/ɹɪˈsɜːtʃ/",
+        "def": "Diligent inquiry or examination to seek or revise facts, principles, theories, applications, etc.; laborious or continued search after truth."
       },
       {
-        "word": "traders",
-        "phonetic": "",
-        "def": "One who earns a living by trading goods or securities."
+        "word": "scandal",
+        "phonetic": "/ˈskændəl/",
+        "def": "An incident or event that disgraces or damages the reputation of the persons or organization involved."
       }
     ]
   },
   "st": {
-    "headline": "Hong Kong passes tax-break Bill in major boost for hedge funds",
-    "teaser": "Investment experts showing individual contribution to portfolios stand to enjoy potential windfalls.",
-    "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+    "headline": "S’pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
+    "teaser": "Savers may benefit from higher interest rates on savings and fixed deposit accounts.",
+    "url": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain",
     "fullText": [
-      "HONG KONG – Hong Kong lawmakers passed a tax exemption Bill that will benefit a wide range of alternative asset managers including hedge fund portfolio managers, a key step in the city’s attempt to burnish its appeal to global investment firms.",
-      "Under the new rules, investment executives who can clearly show evidence of their contribution to individual portfolios dating back to April 1, 2025 will not have to pay tax on income tied to that performance.",
-      "The move offers a potential windfall for hedge fund managers, who can enjoy huge payouts during years of strong returns. The wording of the Bill means profitable portfolio managers can qualify for the tax break regardless of how their firms performed in the same year – a key detail for those at so-called pod shops, which employ hordes of portfolio managers who sometimes use different strategies.",
-      "The Bill was passed by Hong Kong’s Legislative Council on Dec 9 afternoon. It still needs to be signed by the city’s Chief Executive John Lee before officially becoming law, something that could happen within days.",
-      "The tax rules are part of Hong Kong’s efforts to expand an international asset and wealth management hub that already managed a record HK$42.2 trillion (S$6.97 trillion) at the end of 2025. They come as Hong Kong fends off competition from Singapore and other financial hubs, as a global fight to attract asset managers intensifies.",
-      "Hedge funds have embraced the moves, honing in on the exemption on so-called carried interest – a share of investment profits that can be lucrative for star money managers. Singapore is also planning to offer tax breaks for individual fund managers, with details set to come in February with the release of its government’s 2027 Budget.",
-      "Since the Hong Kong Bill was tabled in June, the tax department has taken industry feedback and drawn some clear red lines for applicants. Fund managers, analysts, quantitative researchers and those who raise money and can show they contribute to profits of a fund can enjoy the tax breaks, Bloomberg reported in November. Support workers such as those in information technology or legal departments typically will not qualify.",
-      "The passage of the Bill is set to add to the rising sense of optimism in the city, as firms like Point72 Asset Management and Qube Research & Technologies expand their presence.",
-      "Demand from hedge funds and other financial institutions has helped drive an office boom in Hong Kong’s bustling Central district, finally pulling the city’s long suffering property market out of a slump. B loomberg"
+      "SINGAPORE – Home owners with floating-rate mortgages and businesses with variable-rate loans could see their monthly repayments rise as higher US interest rates feed through to Singapore borrowing costs.",
+      "Savers, meanwhile, could benefit from banks offering more attractive interest rates on savings and fixed deposit accounts.",
+      "On Dec 9, the US Federal Reserve raised rates by 25 basis points to a target range of 4% to 4.25% and signalled at least two more hikes in 2027 to combat stubborn inflation.",
+      "The rate increase could lift the interest income Singapore banks earn from loans, but could also further raise the rates they pay depositors to attract savings.",
+      "The resulting pressure on their lending margins is expected to ease as higher interest rates gradually feed through to loans.",
+      "But banks are already facing higher deposit costs as they compete for savers’ money, putting pressure on their near-term margins even as stronger loan volumes support the longer-term outlook.",
+      "To fund robust loan demand, Singapore banks raised rates on savings and fixed deposit accounts to compete for deposits.",
+      "In December, OCBC Bank lifted the maximum rate on its 360 Account to 5.25% from 4.45%, and UOB raised its Stash Account’s maximum rate to 1.92% from 1.5% in November.",
+      "DBS Bank has so far kept its Multiplier maximum rate unchanged at 4.1%.",
+      "Meanwhile, the three-month compounded Singapore Overnight Rate Average (SORA) bottomed out at around 1.03% in April, after falling sharply from 2023-2024 highs, before climbing back to 1.412% by early December.",
+      "The US Fed rate hike was widely expected and will likely lift SORA, although the pass-through may not be one-for-one, said Morningstar equity analyst Kathy Chan.",
+      "The financial services firm expects Singapore banks’ net interest margins (NIMs) to gradually increase over the coming quarters. NIM is a profitability ratio comparing the interest income earned by a bank to the interest paid to customers.",
+      "“While deposit competition has put some pressure on funding costs, we believe the three banks’ dominant positions in the domestic deposit market leave them relatively well positioned to manage funding costs,” Chan said.",
+      "“Notably, DBS and OCBC both reported September exit NIMs slightly above their respective third-quarter levels,” she added.",
+      "But CGS International Securities Singapore analyst Tay Wee Kuang said the extent of the banks’ NIM recovery will hinge on how SORA responds to the rate hikes.",
+      "“If SORA doesn’t recover, the positive effects of higher interest rates on NIMs for the Singapore banks could be more muted than expectations.”",
+      "Tay noted: “Given Singapore banks also have US dollars as a portion of their funding source, higher Fed fund rates could first impact NIM negatively on higher funding costs before the banks see the benefits flow through for better asset repricing.”",
+      "Interest rates typically take three to six months to be reflected in the banks’ margins, he further noted, adding that banks should start to see a NIM expansion in 2027.",
+      "Macquarie Capital expects NIMs to increase over the next two quarters, as there is usually a three-month lag, its head of ASEAN equity research Jayden Vantarakis said.",
+      "Analysts noted that deposit costs reprice faster than loans, which could put near-term NIM pressure on the Singapore ba nks.",
+      "“But th is is a timing difference as loan repricing catches up down the road,” said an RHB research analyst.",
+      "The local banks warned that rising funding costs are squeezing lending profitability, with UOB cutting its full-year NIM guidance.",
+      "In its third-quarter 2026 financial results, OCBC noted that its net interest margin narrowed 18 basis points to 1.66% from a year earlier as rising US rates pushed up US-dollar funding costs faster than the bank’s loan assets could reprice upwards.",
+      "On the cost of attracting deposits, Tay noted that UOB had said during its third-quarter earnings briefing that growing its deposit base was part of its strategy to attract wealth customers. However, he does not view this as a concern, given that Singapore’s system-wide loan-to-deposit ratio remains in the low-80% range.",
+      "CGS International’s Tay further cautioned that higher interest rates could dampen loan demand, especially for mortgages and trade loans. Credit cost concerns could also arise should macroeconomic conditions deteriorate.",
+      "Morningstar, however, does not expect interest rates in Singapore to rise enough to materially dampen borrowing demand in the near term. “But we note that data centre outlook in the region could add uncertainty to loan growth trend. Overall, we expect loan growth to normalise from 2027, following strong expansion in recent months,” Chan said.",
+      "DBS shares closed at $64.84 as at Dec 10, down from its 52-week high of $79.05.",
+      "Meanwhile, OCBC shares ended at $26.05, down from its 52-week high of $32.57.",
+      "UOB closed the day at $35.20, down from its 52-week high of $45.15."
     ]
   },
   "cna": {
-    "headline": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
-    "teaser": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
-    "url": "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046",
+    "headline": "Britain publishes draft AI safety standards before G20 talks",
+    "teaser": "Britain publishes draft AI safety standards before G20 talks",
+    "url": "https://www.channelnewsasia.com/business/britain-publishes-draft-ai-safety-standards-g20-talks-6708031",
     "fullText": [
-      "LUXEMBOURG, Dec 9 : Apple on Wednesday disputed what it described as an \"astonishing, unprecedented\" €1.84 billion ($2 billion) fine imposed by EU regulators two years ago for restricting Spotify and other music streaming rivals.",
-      "The European Commission, the EU's competition enforcer, handed out the penalty in 2024 and for the first time added a €1.8 billion deterrent to the basic penalty of €40 million.",
-      "It deemed Apple's restrictions preventing world No. 1 music streaming service Spotify and other rivals from informing users of options outside Apple's App Store as unfair trading conditions, a relatively novel argument in an antitrust case.",
-      "Apple's lawyer Daniel Beard told Europe's second-highest court that the EU antitrust watchdog had stretched the law beyond the breaking point based on an untenable notion of fairness.",
-      "\"The reality is that the streaming service developers are thriving. Those streamers are competing. And customers are benefiting from streamer competition,\" he told the panel of five judges.",
-      "\"Last year, 2025, how much did Spotify pay Apple in commissions for all the benefits it gets from Apple? Nothing. Not one euro,\" Beard said.",
-      "Commission lawyer Giuseppe Conte said Apple's practices justified the size of the fine.",
-      "\"The decision finds that this amounts to an exploited abuse of Apple's dominant position for which it (the Commission) imposed an appropriate fine,\" he said.",
-      "\"The decision finds that such unjustified restrictions cause both monetary and non-monetary harm to iOS users,\" Conte said, referring to Apple's mobile operating system.",
-      "Spotify lawyer Thomas Vinje said Apple's arguments fall short.",
-      "\"Frankly Apple's defence is absurd. Information was supposedly irrelevant to consumers, yet Apple went to great lengths to suppress it,\" he said.",
-      "\"These restrictions benefited Apple precisely because a substantial number of users did not know about their options and Apple wanted to keep it that way,\" Vinje said.",
-      "The case is T-260/24 Apple and Apple Distribution International v Commission.",
+      "LONDON, Dec 10 : Britain's AI Security Institute unveiled the first drafts of voluntary standards for frontier AI on Thursday, seeking to kick start a global conversation on how to ensure the technology is kept under human control.",
+      "The publication of the three documents, which are aimed at offering governments and the public a clearer view of how the most advanced systems are built, is designed to bolster British Prime Minister Andy Burnham's hand at a meeting of the G20 grouping of the world's major economies to start a global debate on AI.",
+      "The AISI said the documents cover three principles - knowing when AI goes wrong and being able to step in, offering transparency around the speed of AI's development and the need to check and document risks.",
+      "\"Last week, the Prime Minister drew his line in the sand: humans must stay in control of AI. Today is about starting the hard work, of finding the practical solutions that make it possible,\" said Britain's AI minister Kanishka Narayan.",
+      "\"AISI has made a critical contribution to the new conversation on AI that the Prime Minister has kicked off, as we approach the UK’s Presidency of the G20 next year,\" he said in a statement.",
       "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
     ]
   },
   "mom": {
-    "headline": "International Migrants Day 2026 Book Launch and Community Cooking Showcase",
-    "teaser": "Minister of State for Manpower, Mr Dinesh Vasu Dash, launched Our Migrants' Circle, a book celebrating the friendships and connections forged between migrant workers, migrant domestic workers and members of the local community through food, at Our Tampines Hub on 6 December 2026. 2 The launch was held alongside a commu",
-    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1206-imd-2026-book-launch-and-community-cooking-showcase"
+    "headline": "Former Company Director Charged for Illegal Labour Importation and Collection of Kickbacks",
+    "teaser": "On 10 December 2026, Ho Yeow Teck ( \"Ho\" ), a 64-year-old Singaporean, who was formerly the director of L2M Engineering Pte Ltd ( \"L2M\" ), manager of MMT Engineering Pte Ltd ( \"MMT\" ), and sole proprietor of VH Contractor ( \"VH\" ), was charged under the Employment of Foreign Manpower Act ( \"EFMA\" ) for illegal labour i",
+    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1012-former-company-director-charged-for-illegal-labour-importation-and-collection-of-kickbacks"
   },
   "lifeVocab": [
     {
-      "en": "consultation fee",
-      "cn": "诊察费",
-      "def": "money paid to a doctor for medical advice or treatment",
-      "ex": "Please pay the consultation fee at the front counter before seeing the doctor.",
-      "emoji": "🩺"
+      "en": "consultation",
+      "cn": "问诊；看诊",
+      "def": "a meeting with a doctor to seek medical advice or treatment",
+      "ex": "You need to make an appointment before going for a consultation at the polyclinic.",
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "en": "prescription",
+      "cn": "处方药；医生开的药方",
+      "def": "an official paper or note from a doctor authorizing medicine",
+      "ex": "The doctor handed me a prescription for antibiotics after diagnosing my sinus infection.",
+      "emoji": "💊"
     },
     {
       "en": "medical certificate",
-      "cn": "病假单 (MC)",
-      "def": "an official note from a doctor stating a patient is unfit for work or school",
-      "ex": "The doctor issued me a two-day medical certificate because of my high fever.",
+      "cn": "病假条（新加坡常称 MC）",
+      "def": "an official document provided by a doctor confirming illness and excused absence",
+      "ex": "He submitted his medical certificate to human resources after taking two days of sick leave.",
       "emoji": "📄"
     },
     {
       "en": "referral letter",
       "cn": "转诊信",
-      "def": "a document written by a general practitioner directing a patient to a specialist",
-      "ex": "You will need a referral letter from your GP to make an appointment at the hospital clinic.",
-      "emoji": "✉️"
+      "def": "a letter from a general practitioner directing a patient to a specialist doctor",
+      "ex": "The GP gave her a referral letter to see a cardiologist at National University Hospital.",
+      "emoji": "📋"
     },
     {
-      "en": "dispensary",
-      "cn": "配药处",
-      "def": "an office or room where medicines are prepared and handed out to patients",
-      "ex": "Please submit your prescription slip at the dispensary window to collect your drugs.",
-      "emoji": "💊"
-    },
-    {
-      "en": "dosage",
-      "cn": "剂量",
-      "def": "the specified amount of medicine to be taken at one time",
-      "ex": "Make sure to strictly follow the daily dosage instructions on the medicine label.",
-      "emoji": "📏"
-    },
-    {
-      "en": "chronic condition",
-      "cn": "慢性病",
-      "def": "a long-lasting health problem that requires ongoing medical care",
-      "ex": "High blood pressure is a common chronic condition managed by lifestyle changes and medication.",
-      "emoji": "🏥"
-    },
-    {
-      "en": "subsidy",
-      "cn": "医疗补贴",
-      "def": "financial assistance provided by the government to lower healthcare costs",
-      "ex": "Eligible citizens can receive significant government subsidies at public polyclinics.",
-      "emoji": "💳"
+      "en": "queue number",
+      "cn": "排队号码",
+      "def": "a printed ticket number indicating one's turn for service",
+      "ex": "Please take a queue number at the kiosk when you arrive at the clinic counter.",
+      "emoji": "🎫"
     },
     {
       "en": "symptom",
       "cn": "症状",
-      "def": "a physical or mental sign indicating the presence of a sickness",
-      "ex": "Fatigue and a persistent cough are common symptoms of a respiratory infection.",
+      "def": "a physical or mental feature indicating a condition of disease",
+      "ex": "A high fever and a persistent sore throat are common symptoms of a viral infection.",
       "emoji": "🤒"
     },
     {
-      "en": "specialist",
-      "cn": "专科医生",
-      "def": "a medical professional who focuses on a specific branch of medicine",
-      "ex": "Her doctor advised her to consult an orthopedic specialist regarding her knee pain.",
-      "emoji": "👨‍⚕️"
+      "en": "dosage",
+      "cn": "用量；剂量",
+      "def": "the size or frequency of a dose of medicine to be taken",
+      "ex": "Always follow the recommended dosage instructions printed on the medicine label.",
+      "emoji": "🧪"
     },
     {
-      "en": "follow-up appointment",
-      "cn": "复诊",
-      "def": "a scheduled doctor visit to check on a patient's recovery progress",
-      "ex": "The doctor scheduled a follow-up appointment in two weeks to check my blood pressure.",
-      "emoji": "🗓️"
+      "en": "dispensing pharmacy",
+      "cn": "配药房",
+      "def": "a place within a medical facility where prescribed medications are prepared and given out",
+      "ex": "After paying your bill, collect your medicine from the dispensing pharmacy on the ground floor.",
+      "emoji": "🏥"
+    },
+    {
+      "en": "follow-up",
+      "cn": "复诊；后续追踪",
+      "def": "a subsequent medical examination to monitor a patient's progress",
+      "ex": "The doctor scheduled a follow-up session next month to review her blood test results.",
+      "emoji": "📅"
+    },
+    {
+      "en": "triage",
+      "cn": "分诊；初步诊察",
+      "def": "the preliminary assessment of patients to determine the urgency of their treatment",
+      "ex": "The nurse at the triage counter took my temperature and blood pressure right away.",
+      "emoji": "🩺"
     }
   ],
   "levelVocab": [
     {
-      "w": "alleviate",
-      "ipa": "/əˈliː.vi.eɪt/",
+      "w": "concur",
+      "ipa": "/kənˈkɜːr/",
       "pos": "v.",
-      "cn": "减轻，缓解",
-      "def": "to make suffering, pain, or a problem less severe",
-      "ex": "The new transit line will alleviate traffic congestion during peak morning hours."
-    },
-    {
-      "w": "curate",
-      "ipa": "/kjʊəˈreɪt/",
-      "pos": "v.",
-      "cn": "精选，策展",
-      "def": "to select, organize, and present content or items for a specific audience",
-      "ex": "The research team will curate a list of key industry insights for the annual summit."
-    },
-    {
-      "w": "delineate",
-      "ipa": "/dɪˈlɪn.i.eɪt/",
-      "pos": "v.",
-      "cn": "勾勒，明确界定",
-      "def": "to describe or portray something precisely",
-      "ex": "The service agreement clearly delineates the scope of work expected from vendors."
+      "cn": "同意；意见一致",
+      "def": "to be of the same opinion or agree with a decision",
+      "ex": "The board members concurred with the chairman's strategy to expand into regional markets."
     },
     {
       "w": "disseminate",
-      "ipa": "/dɪˈsem.ɪ.neɪt/",
+      "ipa": "/dɪˈsemɪneɪt/",
       "pos": "v.",
-      "cn": "传播，散播",
-      "def": "to spread information or knowledge widely",
-      "ex": "HR uses weekly email bulletins to disseminate updated compliance guidelines."
+      "cn": "散播；传达",
+      "def": "to spread info or knowledge widely among a group of people",
+      "ex": "The corporate communications team will disseminate the new compliance policies next week."
+    },
+    {
+      "w": "prevalent",
+      "ipa": "/ˈprevələnt/",
+      "pos": "adj.",
+      "cn": "普遍的；盛行的",
+      "def": "widespread in a particular area or at a particular time",
+      "ex": "Remote work options have become increasingly prevalent in tech companies across Southeast Asia."
+    },
+    {
+      "w": "contingency",
+      "ipa": "/kənˈtɪndʒənsi/",
+      "pos": "n.",
+      "cn": "应急预案；突发事件",
+      "def": "a future event or circumstance which is possible but cannot be predicted with certainty",
+      "ex": "Management established a financial contingency fund to cope with unexpected supply chain shocks."
     },
     {
       "w": "augment",
       "ipa": "/ɔːɡˈment/",
       "pos": "v.",
-      "cn": "增加，扩充",
-      "def": "to make something greater by adding to it",
-      "ex": "The tech firm plans to augment its workforce by hiring fifty developers this quarter."
+      "cn": "增加；提高",
+      "def": "to make something greater by adding to it or increasing it",
+      "ex": "The firm plans to augment its engineering team by hiring fresh local graduates."
     },
     {
-      "w": "convene",
-      "ipa": "/kənˈviːn/",
-      "pos": "v.",
-      "cn": "召集，开会",
-      "def": "to come together or cause to assemble for a formal meeting",
-      "ex": "The steering committee will convene next Monday to discuss budget allocations."
-    },
-    {
-      "w": "demarcate",
-      "ipa": "/ˌdiː.mɑːˈkeɪt/",
-      "pos": "v.",
-      "cn": "划分界限",
-      "def": "to set the boundaries or limits of something clearly",
-      "ex": "Clear project milestones help demarcate duties between internal and external teams."
-    },
-    {
-      "w": "instigate",
-      "ipa": "/ˈɪn.stɪ.ɡeɪt/",
-      "pos": "v.",
-      "cn": "发起，倡导",
-      "def": "to bring about or initiate an action or process",
-      "ex": "Management decided to instigate a full review of company cybersecurity policies."
+      "w": "impediment",
+      "ipa": "/ɪmˈpedɪmənt/",
+      "pos": "n.",
+      "cn": "阻碍；障碍",
+      "def": "a hindrance or obstruction in doing something",
+      "ex": "Regulatory delays proved to be a major impediment to launching the new financial product."
     },
     {
       "w": "reconcile",
-      "ipa": "/ˈrek.ən.saɪl/",
+      "ipa": "/ˈrekənsaɪl/",
       "pos": "v.",
-      "cn": "调和，对账",
-      "def": "to make consistent or restore harmony between differing items",
-      "ex": "Finance managers must reconcile the monthly accounts before closing the quarter."
+      "cn": "调和；核对一致",
+      "def": "to make two different ideas, beliefs, or financial records agree with each other",
+      "ex": "The accountant worked late into the night to reconcile the internal figures with the bank statements."
     },
     {
-      "w": "surmise",
-      "ipa": "/səˈmaɪz/",
-      "pos": "v.",
-      "cn": "推测，猜测",
-      "def": "to suppose that something is true without firm evidence",
-      "ex": "Based on early sales figures, analysts surmise that demand will remain robust."
+      "w": "preliminary",
+      "ipa": "/prɪˈlɪmɪnəri/",
+      "pos": "adj.",
+      "cn": "初步的；准备阶段的",
+      "def": "denoting an action done in preparation for something fuller or more important",
+      "ex": "Preliminary findings suggest that consumer demand will recover steadily by the third quarter."
+    },
+    {
+      "w": "stringent",
+      "ipa": "/ˈstrɪndʒənt/",
+      "pos": "adj.",
+      "cn": "严格的；严厉的",
+      "def": "strict, precise, and exacting requirements or conditions",
+      "ex": "Financial institutions in Singapore must adhere to stringent anti-money laundering regulations."
+    },
+    {
+      "w": "pivotal",
+      "ipa": "/ˈpɪvətl/",
+      "pos": "adj.",
+      "cn": "关键的；枢纽的",
+      "def": "of crucial importance in relation to the development or success of something else",
+      "ex": "Securing the government contract played a pivotal role in maintaining the startup's profitability."
     }
   ],
   "listening": {
     "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Green Transport Infrastructure",
-    "transcript": "Singapore has unveiled new plans to <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əkˈsel.ə.reɪt/ (v.) to increase speed or rate of progress — 加速\">accelerate</span> its <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/trænˈzɪʃ.ən/ (n.) the process of changing from one state or condition to another — 转型，过渡\">transition</span> toward sustainable urban mobility. The Land Transport Authority announced additional charging points for electric vehicles across residential estates this morning. Officials emphasized that expanding this <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈɪn.frəˌstrʌk.tʃər/ (n.) basic physical structures needed for the operation of a society or enterprise — 基础设施\">infrastructure</span> is key to reaching net-zero carbon targets by 2050."
+    "title": "Singapore Expands Active Ageing Centres to Support Elderly Population",
+    "transcript": "Singapore is stepping up efforts to support its rapidly <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈeɪdʒɪŋ/ (adj.) growing older — 老龄化的\">ageing</span> population by expanding Active Ageing Centres across the island. These community hubs offer social activities, health screening services, and exercise programmes designed to keep seniors healthy and connected. Officials emphasize that encouraging <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/prɪˈventɪv/ (adj.) intended to stop something bad from happening — 预防性的\">preventive</span> care at the neighbourhood level is crucial to reducing long-term healthcare costs."
   },
   "economistArticle": {
-    "title": "Stock markets are tuning out Trump on tariffs",
+    "title": "A research-fraud scandal rattles economics",
     "paras": [
-      "<span class=\"gem\">Equity markets have developed a remarkable <span class=\"voc\">tolerance</span> for political rhetoric.</span> While Donald Trump’s latest promises of sweeping import tariffs once triggered sharp market sell-offs, investors today barely blink. Wall Street appears to have concluded that much of the trade thunder is merely tactical bargaining rather than immutable policy.",
-      "This <span class=\"voc\">nonchalance</span> is rooted in recent history. During his first presidential term, many aggressive tariff threats were diluted through prolonged negotiations or carved out with industry exemptions. Traders now assume a similar playbook will unfold, viewing dramatic announcements as opening salvos rather than finished legislation.",
-      "Yet while equity investors shrug off trade warnings, commodity markets—particularly crude oil traders—remain exceptionally <span class=\"voc\">hyper-vigilant</span> to White House signals. Petroleum markets operate on tight physical supply chains where geopolitical <span class=\"voc\">posturing</span> can instantly disrupt real-world shipping routes and refine logistics.",
-      "For energy traders, even vague threats of sanctions or tariffs against major oil exporters carry <span class=\"voc\">tangible</span> consequences. A shift in diplomatic stance toward Russia, Iran, or Venezuela can instantly <span class=\"voc\">recalibrate</span> global supply forecasts, forcing traders to price in risk long before formal policy changes take effect.",
-      "Consequently, a striking <span class=\"voc\">divergence</span> has emerged between financial asset classes. Equity markets continue to surf on corporate earnings, dismissing political <span class=\"voc\">grandstanding</span>, whereas commodity markets remain tethered to every utterance coming from Washington."
+      "For decades, empirical economics celebrated the credibility revolution, turning away from pure theoretical models toward data-driven natural experiments. Researchers combed through administrative records and lottery outcomes to estimate causal effects with scientific precision. Yet, recent allegations of data <span class=\"voc\">fabrication</span> involving prominent scholars have shaken the discipline to its core, revealing that the passion for novel empirical findings may have blinded the field to systemic vulnerabilities.",
+      "At the heart of the controversy is the <span class=\"voc\">overreliance</span> on clever observational setups. Natural experiments often rely on complex data cleaning and statistical adjustments before yielding publishable results. <span class=\"gem\">When incentives heavily favor startling, counter-intuitive conclusions, the temptation to manipulate datasets or selectively report sub-samples becomes <span class=\"voc\">acutely</span> potent.</span>",
+      "The scandal has exposed the weakness of traditional peer review, which rarely scrutinizes underlying code or raw data. While reviewers evaluate theoretical <span class=\"voc\">plausibility</span> and econometric techniques, they seldom <span class=\"voc\">replicate</span> findings from scratch. Consequently, fraudulent papers can linger in <span class=\"voc\">prestigious</span> journals for years, shaping public policy and academic agendas despite being built on fabricated evidence.",
+      "Rebuilding trust will require structural reform across academic publishing and research institutions. <span class=\"voc\">Mandating</span> open-data repositories, institutionalizing independent replication audits, and penalizing metric-driven career incentives are essential starting points. <span class=\"gem\">Without rigorous transparency, the perceived rigour of empirical economics risks dissolving into mere statistical illusion.</span>",
+      "Ultimately, the crisis serves as a <span class=\"voc\">sobering</span> reminder that sophisticated quantitative methods cannot substitute for basic integrity. As economists reckon with these revelations, the discipline must embrace greater humility, acknowledging that data can mislead just as easily as dogma when oversight remains <span class=\"voc\">lax</span>."
     ],
-    "cn": "股票市场已经对政治喧嚣产生了惊人的耐受度。尽管唐纳德·特朗普最新发出的全面加征进口关税的威胁曾一度引发市场急剧下跌，但如今的投资者几乎无动于衷。华尔街似乎已经认定，绝大部分贸易轰炸不过是策略性的谈判筹码，而非不可更改的确定政策。\n这种冷漠源于近期历史。在其首个总统任期内，许多激进的关税威胁最终都在漫长的谈判中被削弱，或者通过行业豁免被规避。交易员们如今假设类似的剧本将再度上演，将戏剧性的表态视为开场试探而非最终立法。\n然而，就在股票投资者对贸易警告嗤之以鼻的同时，商品市场——尤其是原油交易商——依然对白宫发出的信号保持着高度警惕。石油市场的运转依托于紧密的基础供应链，地缘政治的姿态调整可能会瞬间打乱现实世界中的航运路线与炼油物流。\n对于能源交易商而言，即便是针对主要石油出口国提起的模糊制裁或关税威胁，也会带来实实在在的后果。外交立场向俄罗斯、伊朗或委内瑞拉的任何转变，都能瞬间重新调校全球供应预测，迫使交易商在正式政策生效前很久就把风险定价进去。\n因此，不同金融资产类别之间出现了显著的分化。股票市场继续依托企业盈利上扬，对政治卖弄不屑一顾；而大宗商品市场则依然与华盛顿发出的每一个声音紧密相连。",
+    "cn": "数十年来，实证经济学盛赞“可信度革命”，从纯理论模型转向数据驱动的自然实验。学者们梳理行政记录和彩票结果，试图以科学的精确度评估因果效应。然而，近期涉及知名学者的学术造假指控严重动摇了该学科的根基，揭示出对新颖实证发现的热狂可能让该领域忽视了系统性漏洞。\n问题的核心在于对巧妙观察设定的过度依赖。自然实验通常需要在输出可发表结果之前进行复杂的数据清洗和统计调整。当激励机制强烈偏向出人意料、违反直觉的结论时，篡改数据集或选择性报告子样本的诱惑变得极其强烈。\n这一丑闻暴露了传统同行评审的软肋，后者很少审查底层代码或原始数据。虽然审稿人评估理论合理性和计量经济学技术，但他们很少从零开始复现结果。因此，造假论文可能会在顶级期刊上存留多年，尽管建立在虚构证据之上，却依然塑造着公共政策和学术议程。\n重建信任需要在学术出版和研究机构层面进行结构性改革。强制设立开源数据存储库、制度化独立复现审计以及惩罚指标驱动的职业激励是必要的起点。缺乏严格的透明度，实证经济学被认知的严谨性就有可能化为乌有，沦为单纯的统计幻象。\n归根结底，这场危机是一个警钟，提醒人们再尖端的定量方法也无法替代基本的诚信。在经济学者反思这些内幕之际，该学科必须保持更加谦逊的态度，承认当监管松懈时，数据就像教条一样容易误导人心。",
     "vocab": [
       {
-        "w": "tolerance",
-        "ipa": "/ˈtɒl.ər.əns/",
+        "w": "fabrication",
+        "ipa": "/ˌfæbrɪˈkeɪʃn/",
         "pos": "n.",
-        "mean": "忍耐，耐受度",
-        "def": "willingness or capacity to accept or tolerate something",
-        "ex": "Equity markets have developed a remarkable tolerance for political rhetoric."
+        "mean": "伪造；造假",
+        "def": "the action of inventing or manufacturing false information",
+        "ex": "The investigation uncovered evidence of data fabrication in several published papers."
       },
       {
-        "w": "nonchalance",
-        "ipa": "/ˌnɒn.ʃəˈlɑːns/",
+        "w": "vulnerability",
+        "ipa": "/ˌvʌlnərəˈbɪləti/",
         "pos": "n.",
-        "mean": "冷淡，漫不经心",
-        "def": "the state of feeling or appearing casually calm and relaxed",
-        "ex": "This nonchalance is rooted in recent economic history."
+        "mean": "漏洞；弱点",
+        "def": "the quality of being exposed to the possibility of being attacked or harmed",
+        "ex": "Systemic vulnerabilities in the audit system allowed inaccurate figures to pass unnoticed."
       },
       {
-        "w": "dilute",
-        "ipa": "/daɪˈluːt/",
+        "w": "overreliance",
+        "ipa": "/ˌoʊvərrɪˈlaɪəns/",
+        "pos": "n.",
+        "mean": "过度依赖",
+        "def": "excessive dependence on someone or something",
+        "ex": "Overreliance on single-source suppliers created major bottlenecks for the tech manufacturer."
+      },
+      {
+        "w": "acutely",
+        "ipa": "/əˈkjuːtli/",
+        "pos": "adv.",
+        "mean": "强烈地；极度地",
+        "def": "in a way that is intensely felt or experienced",
+        "ex": "The board members were acutely aware of the reputational risk involved in the scandal."
+      },
+      {
+        "w": "plausibility",
+        "ipa": "/ˌplɔːzəˈbɪləti/",
+        "pos": "n.",
+        "mean": "合理性；可信度",
+        "def": "the quality of seeming reasonable or probable",
+        "ex": "Reviewers questioned the plausibility of the research findings given the small sample size."
+      },
+      {
+        "w": "replicate",
+        "ipa": "/ˈreplɪkeɪt/",
         "pos": "v.",
-        "mean": "削弱，稀释",
-        "def": "make something weaker in force, content, or value",
-        "ex": "Aggressive tariff threats were diluted through prolonged negotiations."
+        "mean": "复现；复制",
+        "def": "to duplicate or repeat an experiment or study to test its accuracy",
+        "ex": "Independent researchers were unable to replicate the original experimental results."
       },
       {
-        "w": "salvo",
-        "ipa": "/ˈsæl.vəʊ/",
-        "pos": "n.",
-        "mean": "开场试探，齐射",
-        "def": "a sudden, aggressive act or series of statements intended as an opening move",
-        "ex": "Traders viewed the dramatic announcements as opening salvos."
-      },
-      {
-        "w": "hyper-vigilant",
-        "ipa": "/ˌhaɪ.pəˈvɪdʒ.ɪ.lənt/",
+        "w": "prestigious",
+        "ipa": "/preˈstɪdʒəs/",
         "pos": "adj.",
-        "mean": "高度警惕的",
-        "def": "extremely alert to real or perceived dangers or signals",
-        "ex": "Crude oil traders remain exceptionally hyper-vigilant to White House signals."
+        "mean": "享有盛誉的；顶尖的",
+        "def": "inspiring respect and admiration; having high status",
+        "ex": "Publishing in a prestigious academic journal can significantly boost a scholar's career."
       },
       {
-        "w": "posturing",
-        "ipa": "/ˈpɒs.tʃər.ɪŋ/",
-        "pos": "n.",
-        "mean": "姿态，摆姿势",
-        "def": "behavior intended to impress or mislead others",
-        "ex": "Geopolitical posturing can instantly disrupt real-world shipping routes."
-      },
-      {
-        "w": "tangible",
-        "ipa": "/ˈtæn.dʒə.bəl/",
-        "pos": "adj.",
-        "mean": "明确的，有形的",
-        "def": "perceptible by touch, or clear and definite",
-        "ex": "Vague sanctions threats carry tangible consequences for energy traders."
-      },
-      {
-        "w": "recalibrate",
-        "ipa": "/ˌriːˈkæl.ɪ.breɪt/",
+        "w": "mandating",
+        "ipa": "/mænˈdeɪtɪŋ/",
         "pos": "v.",
-        "mean": "重新调整，重塑",
-        "def": "adjust or calibrate something again or differently",
-        "ex": "A shift in diplomatic stance can instantly recalibrate global supply forecasts."
+        "mean": "强制要求",
+        "def": "officially requiring or commanding something to be done",
+        "ex": "The university leadership is mandating open access for all future faculty research data."
       },
       {
-        "w": "divergence",
-        "ipa": "/daɪˈvɜː.dʒəns/",
-        "pos": "n.",
-        "mean": "分歧，差异",
-        "def": "a difference or drawing apart between two or more things",
-        "ex": "A striking divergence has emerged between financial asset classes."
+        "w": "sobering",
+        "ipa": "/ˈsoʊbərɪŋ/",
+        "pos": "adj.",
+        "mean": "令人警醒的；引人深思的",
+        "def": "making someone feel serious and thoughtful",
+        "ex": "The report delivered a sobering assessment of the severe climate risks facing coastal cities."
       },
       {
-        "w": "grandstanding",
-        "ipa": "/ˈɡrænd.stæn.dɪŋ/",
-        "pos": "n.",
-        "mean": "卖弄，作秀",
-        "def": "action seeking to attract applause or impress spectators",
-        "ex": "Equity markets continue to surf on corporate earnings, dismissing political grandstanding."
+        "w": "lax",
+        "ipa": "/læks/",
+        "pos": "adj.",
+        "mean": "松懈的；不严格的",
+        "def": "not sufficiently strict, severe, or careful",
+        "ex": "Lax enforcement of institutional rules permitted unethical behavior to continue unchecked."
       }
     ],
     "gems": [
       {
-        "s": "Equity markets have developed a remarkable tolerance for political rhetoric.",
-        "why": "This sentence uses clear subject-verb framing to state a macro market trend concisely. 句子使用简洁的主谓结构清晰地概括了宏观市场趋势。"
+        "s": "When incentives heavily favor startling, counter-intuitive conclusions, the temptation to manipulate datasets or selectively report sub-samples becomes acutely potent.",
+        "why": "This sentence uses vivid contrast and strong modifiers to clearly articulate how flawed incentives drive unethical behavior. 这句话通过鲜明的对比与强烈的修饰语，清晰地阐释了扭曲的激励机制如何诱发不道德行为。"
       },
       {
-        "s": "A striking divergence has emerged between financial asset classes.",
-        "why": "This sentence employs effective contrast terminology to summarize complex market behavior succinctly. 句子运用具有表达力的对比词汇简洁地总结了复杂的市场行为。"
+        "s": "Without rigorous transparency, the perceived rigour of empirical economics risks dissolving into mere statistical illusion.",
+        "why": "The author employs elegant parallel phrasing and evocative imagery to deliver a compelling conclusion. 作者巧妙地运用了对仗工整的词组与生动的意象，使结论具有极强的说服力与感染力。"
       }
     ]
   }
