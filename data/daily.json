@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T14:37:18.045590+00:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:25:59.058210+00:00",
   "economist": {
     "headline": "A research-fraud scandal rattles economics",
     "teaser": "It suggests economists are too often blinded by their love of natural experiments",
@@ -19,52 +19,72 @@
     ]
   },
   "st": {
-    "headline": "S’pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
-    "teaser": "Savers may benefit from higher interest rates on savings and fixed deposit accounts.",
-    "url": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain",
+    "headline": "Banks under pressure: Why are DBS, UOB and OCBC shares sliding?",
+    "teaser": "Shares of Singapore’s three local banks fell on Dec 11 after the US Fed rate hike on Dec 9.",
+    "url": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding",
     "fullText": [
-      "SINGAPORE – Home owners with floating-rate mortgages and businesses with variable-rate loans could see their monthly repayments rise as higher US interest rates feed through to Singapore borrowing costs.",
-      "Savers, meanwhile, could benefit from banks offering more attractive interest rates on savings and fixed deposit accounts.",
-      "On Dec 9, the US Federal Reserve raised rates by 25 basis points to a target range of 4% to 4.25% and signalled at least two more hikes in 2027 to combat stubborn inflation.",
-      "The rate increase could lift the interest income Singapore banks earn from loans, but could also further raise the rates they pay depositors to attract savings.",
-      "The resulting pressure on their lending margins is expected to ease as higher interest rates gradually feed through to loans.",
-      "But banks are already facing higher deposit costs as they compete for savers’ money, putting pressure on their near-term margins even as stronger loan volumes support the longer-term outlook.",
-      "To fund robust loan demand, Singapore banks raised rates on savings and fixed deposit accounts to compete for deposits.",
-      "In December, OCBC Bank lifted the maximum rate on its 360 Account to 5.25% from 4.45%, and UOB raised its Stash Account’s maximum rate to 1.92% from 1.5% in November.",
-      "DBS Bank has so far kept its Multiplier maximum rate unchanged at 4.1%.",
-      "Meanwhile, the three-month compounded Singapore Overnight Rate Average (SORA) bottomed out at around 1.03% in April, after falling sharply from 2023-2024 highs, before climbing back to 1.412% by early December.",
-      "The US Fed rate hike was widely expected and will likely lift SORA, although the pass-through may not be one-for-one, said Morningstar equity analyst Kathy Chan.",
-      "The financial services firm expects Singapore banks’ net interest margins (NIMs) to gradually increase over the coming quarters. NIM is a profitability ratio comparing the interest income earned by a bank to the interest paid to customers.",
-      "“While deposit competition has put some pressure on funding costs, we believe the three banks’ dominant positions in the domestic deposit market leave them relatively well positioned to manage funding costs,” Chan said.",
-      "“Notably, DBS and OCBC both reported September exit NIMs slightly above their respective third-quarter levels,” she added.",
-      "But CGS International Securities Singapore analyst Tay Wee Kuang said the extent of the banks’ NIM recovery will hinge on how SORA responds to the rate hikes.",
-      "“If SORA doesn’t recover, the positive effects of higher interest rates on NIMs for the Singapore banks could be more muted than expectations.”",
-      "Tay noted: “Given Singapore banks also have US dollars as a portion of their funding source, higher Fed fund rates could first impact NIM negatively on higher funding costs before the banks see the benefits flow through for better asset repricing.”",
-      "Interest rates typically take three to six months to be reflected in the banks’ margins, he further noted, adding that banks should start to see a NIM expansion in 2027.",
-      "Macquarie Capital expects NIMs to increase over the next two quarters, as there is usually a three-month lag, its head of ASEAN equity research Jayden Vantarakis said.",
-      "Analysts noted that deposit costs reprice faster than loans, which could put near-term NIM pressure on the Singapore ba nks.",
-      "“But th is is a timing difference as loan repricing catches up down the road,” said an RHB research analyst.",
-      "The local banks warned that rising funding costs are squeezing lending profitability, with UOB cutting its full-year NIM guidance.",
-      "In its third-quarter 2026 financial results, OCBC noted that its net interest margin narrowed 18 basis points to 1.66% from a year earlier as rising US rates pushed up US-dollar funding costs faster than the bank’s loan assets could reprice upwards.",
-      "On the cost of attracting deposits, Tay noted that UOB had said during its third-quarter earnings briefing that growing its deposit base was part of its strategy to attract wealth customers. However, he does not view this as a concern, given that Singapore’s system-wide loan-to-deposit ratio remains in the low-80% range.",
-      "CGS International’s Tay further cautioned that higher interest rates could dampen loan demand, especially for mortgages and trade loans. Credit cost concerns could also arise should macroeconomic conditions deteriorate.",
-      "Morningstar, however, does not expect interest rates in Singapore to rise enough to materially dampen borrowing demand in the near term. “But we note that data centre outlook in the region could add uncertainty to loan growth trend. Overall, we expect loan growth to normalise from 2027, following strong expansion in recent months,” Chan said.",
-      "DBS shares closed at $64.84 as at Dec 10, down from its 52-week high of $79.05.",
-      "Meanwhile, OCBC shares ended at $26.05, down from its 52-week high of $32.57.",
-      "UOB closed the day at $35.20, down from its 52-week high of $45.15."
+      "SINGAPORE – Shares of Singapore’s three local banks fell on Dec 11, extending their slide that began in late October.",
+      "OCBC led the declines, falling 4.8% to $24.80, with 13.4 million shares changing hands.",
+      "DBS slid 4.19% to $62.12, with just over 10 million shares traded, while UOB fell 3.98% to $33.80, with around 4.9 million shares traded.",
+      "The three banks accounted for $1.14 billion, or about half of the $2.26 billion worth of shares traded on the Singapore Exchange for the day.",
+      "The deepening bank sell-off comes after the US Federal Reserve raised interest rates by a quarter of a percentage point to a range of 4% to 4.25% on Dec 9.",
+      "A Fed rate hike is expected to push up the Singapore Overnight Rate Average (SORA), a benchmark for local borrowing costs, because short-term rates in Singapore tend to track those in the US.",
+      "The three-month compounded SORA rose to 1.4316% on Dec 10, with analysts expecting it to tick up.",
+      "Frances Cheung, OCBC’s head of FX and rates strategy, said on Dec 10 that she expects SORA to grind higher to fluctuate around the 1.7% level towards the end of 2027.",
+      "Higher interest rates might seem like good news for banks because they can earn more interest on loans. Yet shares of DBS, UOB and OCBC have continued to fall.",
+      "One reason is weakening investor sentiment and the risk this poses to the banks’ future earnings.",
+      "US data released on Dec 10 also showed that annual inflation remained at 3.7% in November. This is above the 2% target set by the Fed, which has already signalled that more rate hikes could be on the cards in 2027.",
+      "Some economists say that persistently high inflation and higher interest rates could curb US consumer spending and slow the economy.",
+      "Weaker US demand could weigh on export-oriented businesses in Singapore and across the region, dampening demand for loans and making it harder for some borrowers to repay them. That could leave Singapore’s banks with slower loan growth and higher provisions for potential losses.",
+      "“While the Fed’s rate hike may support bank lending margins, investors are also concerned that persistent inflation could keep bond yields elevated, putting pressure on stock valuations,” noted Gerald Wong, chief executive of Singapore financial platform Beansprout.",
+      "DBS, UOB and OCBC are also falling alongside a broader pullback in global equities. The weakening market sentiment could lead wealth management clients to trade less or hold off on new investments, weighing on the three banks’ fee income, said Wong.",
+      "Higher deposit costs have also offset the benefits of higher lending rates, noted Longbridge market strategist Too Juncheong.",
+      "With loans rising, banks have had to pay more to attract deposits, he said. UOB is the clearest example. It cut its full-year net interest margin guidance to below 1.75%, citing intense competition for deposits.",
+      "Investors are also watching whether headwinds in the artificial intelligence sector could affect the quality of loans to borrowers with exposure to it.",
+      "“I think it’s partly the market’s reckoning with the uncertainty around AI-sector build-outs in the coming year,” said Thilan Wickramasinghe, Maybank Securities’ head of Singapore research.",
+      "The AI sector has been battered recently by questions over how quickly companies will build new data centres and whether demand for AI will justify the billions they plan to spend.",
+      "Nvidia’s recent troubles have also weighed on the sector. Its shares have come under pressure amid concerns about weaknesses in its financial reporting controls and congressional scrutiny of whether its advanced chips reached China.",
+      "Too from Longbridge added that the broader sell-off in AI stocks has made investors more wary of Singapore banks’ exposure to AI infrastructure loans, while greater scrutiny of new projects could limit opportunities for further lending.",
+      "It is also possible that funds are being diverted from Singapore bank shares as higher US rates and a stronger US dollar lure income-seeking investors towards alternatives such as US dollar fixed deposits and money market funds.",
+      "Wickramasinghe posited that banks could also be falling partly because of profit-taking before investors close out the year.",
+      "Concurring, Too added that after several years of gains, higher valuations also left the banks’ shares more vulnerable to earnings disappointments. Brokerage downgrades have added to the pressure."
     ]
   },
   "cna": {
-    "headline": "Britain publishes draft AI safety standards before G20 talks",
-    "teaser": "Britain publishes draft AI safety standards before G20 talks",
-    "url": "https://www.channelnewsasia.com/business/britain-publishes-draft-ai-safety-standards-g20-talks-6708031",
+    "headline": "Enhanced childcare leave: Some parents dismayed by 2028 start date, as employers welcome government support",
+    "teaser": "Working parents interviewed by CNA say current allotments for childcare leave are insufficient as they're often forced to dip into their annual leave for their childcare needs.",
+    "url": "https://www.channelnewsasia.com/singapore/childcare-leave-working-parents-employers-smes-6710936",
     "fullText": [
-      "LONDON, Dec 10 : Britain's AI Security Institute unveiled the first drafts of voluntary standards for frontier AI on Thursday, seeking to kick start a global conversation on how to ensure the technology is kept under human control.",
-      "The publication of the three documents, which are aimed at offering governments and the public a clearer view of how the most advanced systems are built, is designed to bolster British Prime Minister Andy Burnham's hand at a meeting of the G20 grouping of the world's major economies to start a global debate on AI.",
-      "The AISI said the documents cover three principles - knowing when AI goes wrong and being able to step in, offering transparency around the speed of AI's development and the need to check and document risks.",
-      "\"Last week, the Prime Minister drew his line in the sand: humans must stay in control of AI. Today is about starting the hard work, of finding the practical solutions that make it possible,\" said Britain's AI minister Kanishka Narayan.",
-      "\"AISI has made a critical contribution to the new conversation on AI that the Prime Minister has kicked off, as we approach the UK’s Presidency of the G20 next year,\" he said in a statement.",
-      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
+      "SINGAPORE: With enhancements to Singapore's mandated childcare leave scheme set to kick in from Jan 1, 2028, several working parents on Friday (Dec 11) told CNA they were disappointed by the later-than-expected start date.",
+      "At the same time, some small and medium enterprises (SMEs) said they were optimistic about their ability to adjust with a year to prepare.",
+      "The National Population and Talent Division (NPTD) of the Prime Minister’s Office and the Ministry of Social and Family Development (MSF) announced on Friday that working parents will be granted up to 12 days of mandatory childcare leave from 2028.",
+      "Each eligible working parent will get eight, 10 or 12 days of childcare leave each year, depending on the number of Singapore children they have aged 12 and below.",
+      "Following the announcement, some working parents told CNA they had previously held hopes that the enhancements would begin next year as the current childcare leave allotment of six days has not been enough for their childcare needs.",
+      "Mother-of-two Sandra Lee, 37, said she often has to use her annual leave for her children's needs, such as when they fall sick.",
+      "Just last year, her eldest child, now 11, broke his leg and was hospitalised. Mrs Lee, who works in a bank, used her six days of childcare leave to attend to him while he was in the hospital, but it wasn't enough – she had to use an additional five days of annual leave.",
+      "Public relations executive and mum-of-two Estella Tan, 27, also had to take no-pay leave last year when her youngest daughter, aged two, was hospitalised for two weeks for asthma, as she had already used up her annual leave and childcare leave.",
+      "Similarly, environmental protection specialist and father-of-two Michael Lee, 42, was vocal about his disappointment.",
+      "With two young sons – aged four and one respectively – he noted that six days of childcare leave does not cover the roughly 10 days of preschool closure each year.",
+      "Even with him and his wife taking turns to go on leave when their children are unwell, they often \"have to eat into our annual leave because the children are prone to falling sick in preschool\", he told CNA.",
+      "He recalled a recent bout of hand, foot and mouth disease in his eldest son's preschool that \"wiped out a week of our leave\".",
+      "Nevertheless, he welcomed the extra days awaiting him and his wife in 2028 – the year his eldest will start primary school.",
+      "Despite some parents' frustrations, the extra year to prepare and adjust for the additional days of childcare leave is a necessity for many businesses.",
+      "Rolling out the enhanced measures fully on Jan 1, 2028 \"gives employers time to make operational preparations while the government puts in place the legislative and system changes required\", said NPTD and MSF.",
+      "Mr Adrian Choo, chief executive officer and founder of career strategy consultancy Career Agility International, said companies need to square up their human resource (HR) systems and work processes to accommodate the administrative load of the additional leave.",
+      "He also noted that for companies who hire many parents, having up to an additional six days of childcare leave can be disruptive if alternative processes are not in place to ensure work continues.",
+      "That being said, companies can take advantage of the time they have now to prepare themselves for the 2028 roll-out, said Mr Choo.",
+      "One area he highlighted: Cross-training for employees, so they are able to cover colleagues who are not around.",
+      "\"Being a parent myself, I know childcare leave is an emergency issue that is not planned in advance – like when a child is sick – so teams have to be trained to cover each other,\" he said.",
+      "However, Mr Choo noted that SMEs, with their more limited resources, may not be able to employ such versatility.",
+      "As such, he said, the government's decision to set a mandated start date of 2028 while giving companies the option to start earlier if they wish was a \"prudent\" one.",
+      "Indeed, two SME owners pointed out several challenges in granting their employees childcare leave on short notice.",
+      "Mr Roger Ng, director of broadcast and media production house Entree Media, noted that his company's work is tied to fixed show dates.",
+      "\"The challenge isn't with cost, it's covering (manpower) as each person holds a specific role on-site. When someone is out on a live event day, we can't move the event,\" he said.",
+      "\"We understand most childcare needs are unplanned, like a sick child. So the harder part for SMEs is short notice, not the number of days.\"",
+      "However, he said, he appreciated that the Government would be taking on the financial burden of giving employees additional childcare leave.",
+      "From Jan 1, 2027, the government will also bear the financial cost of all childcare leave – up to the prevailing limit of S$10,000 (US$7,720) per four weeks, or S$500 per day.",
+      "Starting from 2028, the limit will increase to S$12,000 per four weeks, or S$600 per day.",
+      "Mr Kelvin Kao, who runs a creative agency, said that “any amount that can defray costs will be great” for smaller firms like his."
     ]
   },
   "mom": {
@@ -74,74 +94,74 @@
   },
   "lifeVocab": [
     {
-      "en": "consultation",
-      "cn": "问诊；看诊",
-      "def": "a meeting with a doctor to seek medical advice or treatment",
-      "ex": "You need to make an appointment before going for a consultation at the polyclinic.",
-      "emoji": "👨‍⚕️"
+      "en": "tap in",
+      "cn": "刷卡进站",
+      "def": "to place a smart card or payment device against a reader to enter a transport gate",
+      "ex": "Remember to tap in with your EZ-Link card before entering the MRT gantry.",
+      "emoji": "💳"
     },
     {
-      "en": "prescription",
-      "cn": "处方药；医生开的药方",
-      "def": "an official paper or note from a doctor authorizing medicine",
-      "ex": "The doctor handed me a prescription for antibiotics after diagnosing my sinus infection.",
-      "emoji": "💊"
+      "en": "peak hour",
+      "cn": "高峰时段",
+      "def": "the busiest time of day for public transport when people commute to or from work",
+      "ex": "Trains are extremely crowded during the morning peak hour from 8 to 9 AM.",
+      "emoji": "⏰"
     },
     {
-      "en": "medical certificate",
-      "cn": "病假条（新加坡常称 MC）",
-      "def": "an official document provided by a doctor confirming illness and excused absence",
-      "ex": "He submitted his medical certificate to human resources after taking two days of sick leave.",
-      "emoji": "📄"
+      "en": "commuter",
+      "cn": "通勤者",
+      "def": "a person who travels regularly between home and work",
+      "ex": "Thousands of commuters gather at Jurong East interchange every weekday morning.",
+      "emoji": "🚶"
     },
     {
-      "en": "referral letter",
-      "cn": "转诊信",
-      "def": "a letter from a general practitioner directing a patient to a specialist doctor",
-      "ex": "The GP gave her a referral letter to see a cardiologist at National University Hospital.",
-      "emoji": "📋"
+      "en": "feeder bus",
+      "cn": "支线巴士",
+      "def": "a local bus service that transports passengers from residential estates to main transport hubs",
+      "ex": "I take a feeder bus from my HDB block to the nearest MRT station.",
+      "emoji": "🚌"
     },
     {
-      "en": "queue number",
-      "cn": "排队号码",
-      "def": "a printed ticket number indicating one's turn for service",
-      "ex": "Please take a queue number at the kiosk when you arrive at the clinic counter.",
-      "emoji": "🎫"
+      "en": "train delay",
+      "cn": "地铁延误",
+      "def": "a situation where a train service arrives or operates later than scheduled",
+      "ex": "An unexpected train delay caused many workers to arrive late for morning meetings.",
+      "emoji": "⚠️"
     },
     {
-      "en": "symptom",
-      "cn": "症状",
-      "def": "a physical or mental feature indicating a condition of disease",
-      "ex": "A high fever and a persistent sore throat are common symptoms of a viral infection.",
-      "emoji": "🤒"
+      "en": "priority seat",
+      "cn": "关爱座/让座",
+      "def": "a seat reserved for the elderly, pregnant women, or commuters with mobility needs",
+      "ex": "She immediately offered her priority seat to an elderly man carrying heavy groceries.",
+      "emoji": "🪑"
     },
     {
-      "en": "dosage",
-      "cn": "用量；剂量",
-      "def": "the size or frequency of a dose of medicine to be taken",
-      "ex": "Always follow the recommended dosage instructions printed on the medicine label.",
-      "emoji": "🧪"
+      "en": "interchange",
+      "cn": "转换站/枢纽站",
+      "def": "a major station where passengers can switch between different train lines or bus routes",
+      "ex": "Dhoby Ghaut is a busy interchange connecting three major train lines.",
+      "emoji": "🚉"
     },
     {
-      "en": "dispensing pharmacy",
-      "cn": "配药房",
-      "def": "a place within a medical facility where prescribed medications are prepared and given out",
-      "ex": "After paying your bill, collect your medicine from the dispensing pharmacy on the ground floor.",
-      "emoji": "🏥"
+      "en": "concourse",
+      "cn": "大厅/大堂",
+      "def": "a large open area inside a station where passenger ticketing and retail shops are located",
+      "ex": "Meet me near the customer service counter at the station concourse.",
+      "emoji": "🏢"
     },
     {
-      "en": "follow-up",
-      "cn": "复诊；后续追踪",
-      "def": "a subsequent medical examination to monitor a patient's progress",
-      "ex": "The doctor scheduled a follow-up session next month to review her blood test results.",
-      "emoji": "📅"
+      "en": "first train",
+      "cn": "首班车",
+      "def": "the earliest train service operating at the start of the day",
+      "ex": "Early risers catch the first train at 5:30 AM to reach the airport on time.",
+      "emoji": "🌅"
     },
     {
-      "en": "triage",
-      "cn": "分诊；初步诊察",
-      "def": "the preliminary assessment of patients to determine the urgency of their treatment",
-      "ex": "The nurse at the triage counter took my temperature and blood pressure right away.",
-      "emoji": "🩺"
+      "en": "grab a cab",
+      "cn": "打车/叫出租车",
+      "def": "to hire or book a taxi or ride-hailing vehicle",
+      "ex": "Since it started pouring heavily, we decided to grab a cab home instead of walking.",
+      "emoji": "🚕"
     }
   ],
   "levelVocab": [
@@ -149,188 +169,188 @@
       "w": "concur",
       "ipa": "/kənˈkɜːr/",
       "pos": "v.",
-      "cn": "同意；意见一致",
-      "def": "to be of the same opinion or agree with a decision",
-      "ex": "The board members concurred with the chairman's strategy to expand into regional markets."
+      "cn": "同意，赞同",
+      "def": "to agree with a statement, decision, or opinion",
+      "ex": "The board members concurred with the CEO's proposal to expand operations into Southeast Asia."
     },
     {
       "w": "disseminate",
-      "ipa": "/dɪˈsemɪneɪt/",
+      "ipa": "/dɪˈsɛmɪneɪt/",
       "pos": "v.",
-      "cn": "散播；传达",
-      "def": "to spread info or knowledge widely among a group of people",
-      "ex": "The corporate communications team will disseminate the new compliance policies next week."
+      "cn": "散播，传播",
+      "def": "to spread information or knowledge widely",
+      "ex": "The HR department will disseminate the new remote-work policy via email tomorrow."
     },
     {
       "w": "prevalent",
-      "ipa": "/ˈprevələnt/",
+      "ipa": "/ˈprɛvələnt/",
       "pos": "adj.",
-      "cn": "普遍的；盛行的",
-      "def": "widespread in a particular area or at a particular time",
-      "ex": "Remote work options have become increasingly prevalent in tech companies across Southeast Asia."
+      "cn": "盛行的，普遍的",
+      "def": "widespread or common in a particular area or at a particular time",
+      "ex": "Hybrid work arrangements have become increasingly prevalent in Singapore's financial sector."
+    },
+    {
+      "w": "plausible",
+      "ipa": "/ˈplɔːzəbl/",
+      "pos": "adj.",
+      "cn": "貌似合理的，看似可信的",
+      "def": "seeming reasonable, probable, or believable",
+      "ex": "The consultant provided a plausible explanation for the sudden dip in quarter-three sales."
     },
     {
       "w": "contingency",
       "ipa": "/kənˈtɪndʒənsi/",
       "pos": "n.",
-      "cn": "应急预案；突发事件",
-      "def": "a future event or circumstance which is possible but cannot be predicted with certainty",
-      "ex": "Management established a financial contingency fund to cope with unexpected supply chain shocks."
+      "cn": "突发事件，应急预案",
+      "def": "a future event or circumstance that is possible but cannot be predicted with certainty",
+      "ex": "Every project plan must include a financial contingency budget for unforeseen disruptions."
     },
     {
-      "w": "augment",
-      "ipa": "/ɔːɡˈment/",
+      "w": "elucidate",
+      "ipa": "/ɪˈluːsɪdeɪt/",
       "pos": "v.",
-      "cn": "增加；提高",
-      "def": "to make something greater by adding to it or increasing it",
-      "ex": "The firm plans to augment its engineering team by hiring fresh local graduates."
+      "cn": "阐明，说明",
+      "def": "to make something clear or easy to understand by explaining",
+      "ex": "The legal counsel was asked to elucidate the compliance implications of the new data privacy regulation."
     },
     {
-      "w": "impediment",
-      "ipa": "/ɪmˈpedɪmənt/",
-      "pos": "n.",
-      "cn": "阻碍；障碍",
-      "def": "a hindrance or obstruction in doing something",
-      "ex": "Regulatory delays proved to be a major impediment to launching the new financial product."
-    },
-    {
-      "w": "reconcile",
-      "ipa": "/ˈrekənsaɪl/",
-      "pos": "v.",
-      "cn": "调和；核对一致",
-      "def": "to make two different ideas, beliefs, or financial records agree with each other",
-      "ex": "The accountant worked late into the night to reconcile the internal figures with the bank statements."
-    },
-    {
-      "w": "preliminary",
-      "ipa": "/prɪˈlɪmɪnəri/",
+      "w": "disparate",
+      "ipa": "/ˈdɪspərət/",
       "pos": "adj.",
-      "cn": "初步的；准备阶段的",
-      "def": "denoting an action done in preparation for something fuller or more important",
-      "ex": "Preliminary findings suggest that consumer demand will recover steadily by the third quarter."
+      "cn": "截然不同的，迥异的",
+      "def": "essentially different in kind; not allowing comparison",
+      "ex": "The merger brought together two companies with highly disparate corporate cultures."
+    },
+    {
+      "w": "imperative",
+      "ipa": "/ɪmˈpɛrətɪv/",
+      "pos": "adj.",
+      "cn": "紧迫的，极其重要的",
+      "def": "of vital importance; crucial",
+      "ex": "It is imperative that all regional offices align their security protocols immediately."
     },
     {
       "w": "stringent",
       "ipa": "/ˈstrɪndʒənt/",
       "pos": "adj.",
-      "cn": "严格的；严厉的",
-      "def": "strict, precise, and exacting requirements or conditions",
-      "ex": "Financial institutions in Singapore must adhere to stringent anti-money laundering regulations."
+      "cn": "严格的，严厉的",
+      "def": "strict, precise, and exacting",
+      "ex": "Financial institutions must comply with stringent anti-money laundering requirements."
     },
     {
-      "w": "pivotal",
-      "ipa": "/ˈpɪvətl/",
-      "pos": "adj.",
-      "cn": "关键的；枢纽的",
-      "def": "of crucial importance in relation to the development or success of something else",
-      "ex": "Securing the government contract played a pivotal role in maintaining the startup's profitability."
+      "w": "caveat",
+      "ipa": "/ˈkæviæt/",
+      "pos": "n.",
+      "cn": "警告，限制条件",
+      "def": "a warning or proviso of specific conditions, limitations, or stipulations",
+      "ex": "Management approved the budget request with the caveat that spending be reviewed quarterly."
     }
   ],
   "listening": {
     "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Active Ageing Centres to Support Elderly Population",
-    "transcript": "Singapore is stepping up efforts to support its rapidly <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈeɪdʒɪŋ/ (adj.) growing older — 老龄化的\">ageing</span> population by expanding Active Ageing Centres across the island. These community hubs offer social activities, health screening services, and exercise programmes designed to keep seniors healthy and connected. Officials emphasize that encouraging <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/prɪˈventɪv/ (adj.) intended to stop something bad from happening — 预防性的\">preventive</span> care at the neighbourhood level is crucial to reducing long-term healthcare costs."
+    "title": "Singapore Expands Electric Bus Fleet to Cut Commuter Emissions",
+    "transcript": "Singapore's Land Transport Authority has announced plans to introduce hundreds of new electric buses across public routes by next year. Transport officials noted that upgrading the <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/mjuːˈnɪsɪpl/ (adj.) relating to a city or town or its governing body — 市政的，地方政府的\">municipal</span> fleet is essential to achieving net-zero land transport emissions by 2050. Commuters can look forward to quieter rides and improved air quality along major <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/trʌŋk ruːts/ (n.) primary transit routes carrying heavy passenger volume — 交通干线\">trunk routes</span>."
   },
   "economistArticle": {
-    "title": "A research-fraud scandal rattles economics",
+    "title": "A Research-Fraud Scandal Rattles Economics",
     "paras": [
-      "For decades, empirical economics celebrated the credibility revolution, turning away from pure theoretical models toward data-driven natural experiments. Researchers combed through administrative records and lottery outcomes to estimate causal effects with scientific precision. Yet, recent allegations of data <span class=\"voc\">fabrication</span> involving prominent scholars have shaken the discipline to its core, revealing that the passion for novel empirical findings may have blinded the field to systemic vulnerabilities.",
-      "At the heart of the controversy is the <span class=\"voc\">overreliance</span> on clever observational setups. Natural experiments often rely on complex data cleaning and statistical adjustments before yielding publishable results. <span class=\"gem\">When incentives heavily favor startling, counter-intuitive conclusions, the temptation to manipulate datasets or selectively report sub-samples becomes <span class=\"voc\">acutely</span> potent.</span>",
-      "The scandal has exposed the weakness of traditional peer review, which rarely scrutinizes underlying code or raw data. While reviewers evaluate theoretical <span class=\"voc\">plausibility</span> and econometric techniques, they seldom <span class=\"voc\">replicate</span> findings from scratch. Consequently, fraudulent papers can linger in <span class=\"voc\">prestigious</span> journals for years, shaping public policy and academic agendas despite being built on fabricated evidence.",
-      "Rebuilding trust will require structural reform across academic publishing and research institutions. <span class=\"voc\">Mandating</span> open-data repositories, institutionalizing independent replication audits, and penalizing metric-driven career incentives are essential starting points. <span class=\"gem\">Without rigorous transparency, the perceived rigour of empirical economics risks dissolving into mere statistical illusion.</span>",
-      "Ultimately, the crisis serves as a <span class=\"voc\">sobering</span> reminder that sophisticated quantitative methods cannot substitute for basic integrity. As economists reckon with these revelations, the discipline must embrace greater humility, acknowledging that data can mislead just as easily as dogma when oversight remains <span class=\"voc\">lax</span>."
+      "For years, the dismal science celebrated a quiet revolution. Economists abandoned abstract mathematical models in favour of natural experiments—clever real-world quasi-experiments using policy shifts, lottery wins, or geographical boundaries to prove cause and effect. Yet this <span class=\"voc\">empirical</span> renaissance is now facing a profound <span class=\"voc\">reckoning</span>. A series of high-profile data-fabrication scandals has shaken the credibility of elite academic institutions, leaving the discipline to confront its systemic vulnerabilities.",
+      "At the heart of the crisis lies a troubling incentive structure. Top-tier economics journals harbour an <span class=\"voc\">insatiable</span> appetite for counter-intuitive, headline-grabbing results. Researchers who demonstrate that a tiny policy tweak yields monumental social impacts are rewarded with tenure and prestige. This climate creates a perverted incentive to smooth out inconvenient anomalies, alter raw datasets, or fabricate observations outright. <span class=\"gem\">When natural experiments become the gold standard, the pressure to discover neat causal relationships can overpower academic honesty.</span>",
+      "The methodology itself is part of the problem. Natural experiments often rely on complex statistical wizardry to isolate <span class=\"voc\">exogenous</span> shocks. Because replication efforts are notoriously underfunded and career-discouraging, fraudulent papers can linger in the literature for years, cited uncritically by policymakers. The sheer difficulty of acquiring <span class=\"voc\">proprietary</span> administrative data further shields perpetrators from scrutiny, as independent auditors are rarely granted access to the underlying raw files.",
+      "The fallout extends far beyond ivory towers. Governments and central banks routinely rely on empirical economic literature to <span class=\"voc\">formulate</span> public policy, from minimum wage hikes to tax incentives. If the foundational empirical evidence is flawed or falsified, the resulting regulatory interventions could inflict tangible economic harm on millions of citizens. Trust in professional expertise, already strained in many Western democracies, faces further erosion.",
+      "Rebuilding integrity will require institutional <span class=\"voc\">overhaul</span>. Leading journals must mandate open science protocols, requiring authors to upload unedited raw data and full code repositories prior to publication. Moreover, academic institutions need to <span class=\"voc\">valorize</span> replication studies and null results, dampening the toxic publish-or-perish culture. <span class=\"gem\">Until economics embraces radical transparency, its prized natural experiments will remain vulnerable to suspicion.</span>"
     ],
-    "cn": "数十年来，实证经济学盛赞“可信度革命”，从纯理论模型转向数据驱动的自然实验。学者们梳理行政记录和彩票结果，试图以科学的精确度评估因果效应。然而，近期涉及知名学者的学术造假指控严重动摇了该学科的根基，揭示出对新颖实证发现的热狂可能让该领域忽视了系统性漏洞。\n问题的核心在于对巧妙观察设定的过度依赖。自然实验通常需要在输出可发表结果之前进行复杂的数据清洗和统计调整。当激励机制强烈偏向出人意料、违反直觉的结论时，篡改数据集或选择性报告子样本的诱惑变得极其强烈。\n这一丑闻暴露了传统同行评审的软肋，后者很少审查底层代码或原始数据。虽然审稿人评估理论合理性和计量经济学技术，但他们很少从零开始复现结果。因此，造假论文可能会在顶级期刊上存留多年，尽管建立在虚构证据之上，却依然塑造着公共政策和学术议程。\n重建信任需要在学术出版和研究机构层面进行结构性改革。强制设立开源数据存储库、制度化独立复现审计以及惩罚指标驱动的职业激励是必要的起点。缺乏严格的透明度，实证经济学被认知的严谨性就有可能化为乌有，沦为单纯的统计幻象。\n归根结底，这场危机是一个警钟，提醒人们再尖端的定量方法也无法替代基本的诚信。在经济学者反思这些内幕之际，该学科必须保持更加谦逊的态度，承认当监管松懈时，数据就像教条一样容易误导人心。",
+    "cn": "多年来，这门被戏称为“沉闷科学”的经济学经历了一场静悄悄的革命。经济学家们放弃了抽象的数学模型，转而青睐“自然实验”——即利用政策转变、彩票中奖或地理边界等真实世界的准实验来证明因果关系。然而，这种实证主义的复兴如今正面临着深刻的考验。一系列备受瞩目的数据造假丑闻动摇了顶尖学术机构的公信力，迫使该学科面对其系统性脆弱点。\n这场危机的核心在于令人不安的激励机制。顶级经济学期刊对违背直觉、吸引眼球的研究结果有着永不满足的偏好。那些能证明微小政策调整就能带来巨大社会影响的研究人员会获得终身教职和声望。这种氛围产生了一种扭曲的激励，促使人们抚平令人棘手的异常值、篡改原始数据集、甚至直接伪造观测数据。当自然实验成为黄金标准时，发现整齐因果关系的压力可能会压倒学术诚信。\n研究方法本身也是问题的一部分。自然实验通常依赖复杂的统计技巧来孤立外生冲击。由于重复验证工作严重缺乏资金且不利于职业发展，造假论文可能会在学术文献中滞留数年，并被政策制定者毫无批判地引用。获取专用行政数据的巨大难度进一步保护了造假者免受审查，因为独立审计人员很少能获得原始文件。\n其后果远远超出了象牙塔。政府和中央银行经常依赖实证经济学文献来制定公共政策，从提高最低工资到税收优惠。如果奠基性的实证证据存在缺陷或造假，由此产生的监管干预可能会对数百万公民造成实质性的经济损害。公众对专业知识的信任在许多西方国家本已紧张，如今面临进一步的侵蚀。\n重建诚信需要制度性的改革。主流期刊必须强制执行开放科学协议，要求作者在发表前上传未编辑的原始数据和完整代码库。此外，学术机构需要重视重复性研究和无显著结果的研究，从而缓解这种有毒的“不出版就毁灭”的文化。在经济学拥抱彻底的透明度之前，其备受推崇的自然实验仍将容易受到质疑。",
     "vocab": [
       {
-        "w": "fabrication",
-        "ipa": "/ˌfæbrɪˈkeɪʃn/",
+        "w": "empirical",
+        "ipa": "/ɪmˈpɪrɪkl/",
+        "pos": "adj.",
+        "mean": "实证的，基于观察或经验的",
+        "def": "based on, concerned with, or verifiable by observation or experience rather than theory",
+        "ex": "The economist presented empirical evidence showing the impact of tariff reductions on consumer prices."
+      },
+      {
+        "w": "reckoning",
+        "ipa": "/ˈrɛkənɪŋ/",
         "pos": "n.",
-        "mean": "伪造；造假",
-        "def": "the action of inventing or manufacturing false information",
-        "ex": "The investigation uncovered evidence of data fabrication in several published papers."
+        "mean": "清算，审视与考验",
+        "def": "a time when actions are judged and consequences must be accepted",
+        "ex": "The tech sector faces a painful reckoning following years of unchecked expansion and spending."
       },
       {
-        "w": "vulnerability",
-        "ipa": "/ˌvʌlnərəˈbɪləti/",
+        "w": "insatiable",
+        "ipa": "/ɪnˈseɪʃəbl/",
+        "pos": "adj.",
+        "mean": "永不满足的，贪得无厌的",
+        "def": "impossible to satisfy or appease",
+        "ex": "Investors exhibited an insatiable appetite for artificial intelligence startup equities."
+      },
+      {
+        "w": "anomaly",
+        "ipa": "/əˈnɒməli/",
         "pos": "n.",
-        "mean": "漏洞；弱点",
-        "def": "the quality of being exposed to the possibility of being attacked or harmed",
-        "ex": "Systemic vulnerabilities in the audit system allowed inaccurate figures to pass unnoticed."
+        "mean": "异常，反常现象",
+        "def": "something that deviates from what is standard, normal, or expected",
+        "ex": "Data analysts detected a sudden statistical anomaly in the quarterly transaction logs."
       },
       {
-        "w": "overreliance",
-        "ipa": "/ˌoʊvərrɪˈlaɪəns/",
+        "w": "exogenous",
+        "ipa": "/ɛkˈsɒdʒɪnəs/",
+        "pos": "adj.",
+        "mean": "外生的，来自外部系统的",
+        "def": "relating to or developing from external factors in an economic system",
+        "ex": "Oil price surges represent exogenous shocks that complicate inflation forecasting."
+      },
+      {
+        "w": "proprietary",
+        "ipa": "/prəˈpraɪətəri/",
+        "pos": "adj.",
+        "mean": "专有的，独占的",
+        "def": "relating to an owner or ownership; privately owned and controlled",
+        "ex": "The firm refused to share its proprietary algorithms with external research partners."
+      },
+      {
+        "w": "perpetrator",
+        "ipa": "/ˈpɜːrpətreɪtər/",
         "pos": "n.",
-        "mean": "过度依赖",
-        "def": "excessive dependence on someone or something",
-        "ex": "Overreliance on single-source suppliers created major bottlenecks for the tech manufacturer."
+        "mean": "造假者，违法肇事者",
+        "def": "a person who carries out a harmful, illegal, or immoral act",
+        "ex": "Auditors identified the perpetrator responsible for manipulating balance sheet entries."
       },
       {
-        "w": "acutely",
-        "ipa": "/əˈkjuːtli/",
-        "pos": "adv.",
-        "mean": "强烈地；极度地",
-        "def": "in a way that is intensely felt or experienced",
-        "ex": "The board members were acutely aware of the reputational risk involved in the scandal."
-      },
-      {
-        "w": "plausibility",
-        "ipa": "/ˌplɔːzəˈbɪləti/",
-        "pos": "n.",
-        "mean": "合理性；可信度",
-        "def": "the quality of seeming reasonable or probable",
-        "ex": "Reviewers questioned the plausibility of the research findings given the small sample size."
-      },
-      {
-        "w": "replicate",
-        "ipa": "/ˈreplɪkeɪt/",
+        "w": "formulate",
+        "ipa": "/ˈfɔːrmjuːleɪt/",
         "pos": "v.",
-        "mean": "复现；复制",
-        "def": "to duplicate or repeat an experiment or study to test its accuracy",
-        "ex": "Independent researchers were unable to replicate the original experimental results."
+        "mean": "制定，构想",
+        "def": "to create or devise systematically",
+        "ex": "Central bankers met behind closed doors to formulate monetary easing strategies."
       },
       {
-        "w": "prestigious",
-        "ipa": "/preˈstɪdʒəs/",
-        "pos": "adj.",
-        "mean": "享有盛誉的；顶尖的",
-        "def": "inspiring respect and admiration; having high status",
-        "ex": "Publishing in a prestigious academic journal can significantly boost a scholar's career."
+        "w": "overhaul",
+        "ipa": "/ˈoʊvərhɔːl/",
+        "pos": "n.",
+        "mean": "全面改革，彻底检修",
+        "def": "a thorough examination and complete revision or repair of a system",
+        "ex": "The tax system requires a comprehensive overhaul to plug corporate loopholes."
       },
       {
-        "w": "mandating",
-        "ipa": "/mænˈdeɪtɪŋ/",
+        "w": "valorize",
+        "ipa": "/ˈvæləraɪz/",
         "pos": "v.",
-        "mean": "强制要求",
-        "def": "officially requiring or commanding something to be done",
-        "ex": "The university leadership is mandating open access for all future faculty research data."
-      },
-      {
-        "w": "sobering",
-        "ipa": "/ˈsoʊbərɪŋ/",
-        "pos": "adj.",
-        "mean": "令人警醒的；引人深思的",
-        "def": "making someone feel serious and thoughtful",
-        "ex": "The report delivered a sobering assessment of the severe climate risks facing coastal cities."
-      },
-      {
-        "w": "lax",
-        "ipa": "/læks/",
-        "pos": "adj.",
-        "mean": "松懈的；不严格的",
-        "def": "not sufficiently strict, severe, or careful",
-        "ex": "Lax enforcement of institutional rules permitted unethical behavior to continue unchecked."
+        "mean": "赋予价值，重视",
+        "def": "to give or assign value or validity to something",
+        "ex": "Universities must valorize high-quality teaching alongside publication counts."
       }
     ],
     "gems": [
       {
-        "s": "When incentives heavily favor startling, counter-intuitive conclusions, the temptation to manipulate datasets or selectively report sub-samples becomes acutely potent.",
-        "why": "This sentence uses vivid contrast and strong modifiers to clearly articulate how flawed incentives drive unethical behavior. 这句话通过鲜明的对比与强烈的修饰语，清晰地阐释了扭曲的激励机制如何诱发不道德行为。"
+        "s": "When natural experiments become the gold standard, the pressure to discover neat causal relationships can overpower academic honesty.",
+        "why": "This sentence uses a conditional framework paired with vivid contrast between 'gold standard' and 'academic honesty' to critique structural pressure in research. 这句话通过条件句框架结合“黄金标准”与“学术诚信”的鲜明对比，深刻批判了研究界背后的结构性压力。"
       },
       {
-        "s": "Without rigorous transparency, the perceived rigour of empirical economics risks dissolving into mere statistical illusion.",
-        "why": "The author employs elegant parallel phrasing and evocative imagery to deliver a compelling conclusion. 作者巧妙地运用了对仗工整的词组与生动的意象，使结论具有极强的说服力与感染力。"
+        "s": "Until economics embraces radical transparency, its prized natural experiments will remain vulnerable to suspicion.",
+        "why": "This concluding sentence utilizes a time clause with high-impact vocabulary like 'radical transparency' to deliver an authoritative call to action. 这句结语采用带从句的递进句式，搭配“彻底的透明度”等高影响力词汇，形成了具有说服力的呼吁与警告。"
       }
     ]
   }
