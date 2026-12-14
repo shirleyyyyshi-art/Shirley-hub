@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T13:38:12.038621+00:00",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T14:33:37.796004+00:00",
   "economist": {
     "headline": "European banks lack continental scale. Can they bulk up?",
     "teaser": "Consolidation is happening, but only country by country",
@@ -19,323 +19,55 @@
     ]
   },
   "st": {
-    "headline": "Singapore bank stocks: Are they cheap now or still expensive?",
-    "teaser": "Do their share prices factor in too much good news?",
-    "url": "https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
+    "headline": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
+    "teaser": "Singapore’s 15% minimum tax is raising revenue from big MNCs and reducing the value of long-used tax incentives.",
+    "url": "https://www.straitstimes.com/business/micron-apple-and-visa-record-nearly-us12-billion-in-singapore-top-up-tax-charges",
     "fullText": [
-      "Sign up for ST InvestMe so that you can keep up-to-date with important rules governing properties in the next financial literacy course on Jan 16.",
-      "SINGAPORE – For years, Singapore bank stocks have been regarded as dependable investments .",
-      "They offer relatively attractive dividends, strong balance sheets, established franchises and exposure to a financial centre that continues to attract global wealth.",
-      "For many retail investors, owning DBS, OCBC and UOB shares has become almost synonymous with investing in Singapore. Some may have bought the shares on the back of analyst recommendations and market euphoria, overlooking whether the valuations still make sense.",
-      "The three banks have enjoyed a remarkable run, supported by strong earnings, elevated interest rates, robust wealth management activities and generous shareholder distributions.",
-      "Their performance has rewarded investors who bought early. But those who entered the market at lofty prices before the wider market took a turn in October face a different proposition.",
-      "The concern is not that Singapore banks have suddenly become poor businesses. It is whether their share prices had factored in too much good news.",
-      "For investors, this distinction could make all the difference between buying a quality company and overpaying for its shares.",
-      "Consider the bullish forecasts surrounding DBS, Singapore’s largest bank.",
-      "When analysts put forward ambitious share price targets beyond $80, investors should look beyond the headline number and examine the earnings assumptions needed to justify them.",
-      "A good bank can still be an expensive stock .",
-      "At $80, DBS would be trading at a price to earnings multiple of about 19.3 times, using the annualised basic earnings per share of $4.15 for the first nine months of 2026.",
-      "Put simply, investors would be paying $19.30 for every $1 of annual earnings.",
-      "Now that the share price has fallen to around $62, the multiple would fall to about 15 times, using the same earnings figure.",
-      "Another way to look at this is through the earnings yield – earnings divided by the share price – which would be about 5.2% at $80, 5.9% at $70 and 6.7% at $62. This is not the dividend yield.",
-      "These figures are a starting point, not a verdict on fair value. They use annualised nine-month earnings rather than a forecast of future profits.",
-      "For a bank, investors should also consider its price-to-book valuation alongside sustainable return on equity, as well as net interest margins (NIMs), credit costs, capital strength and dividend sustainability.",
-      "The important question is not simply whether DBS is worth $80, but how much future growth that price already assumes, and whether the bank can deliver the profitability needed to support it as interest rates, competition and credit conditions evolve.",
-      "The three banks are trading at different premiums, with DBS commanding the highest valuation.",
-      "That premium may be justified by its scale, profitability, digital banking capabilities, wealth management business and track record of shareholder returns.",
-      "But the higher the valuation, the more important it becomes for the bank to deliver consistent earnings growth. Even a fundamentally sound business can see its shares fall if investors decide that its growth prospects no longer justify the price.",
-      "Since 2021, higher interest rates have helped banks improve the returns they earn on loans and other interest-bearing assets.",
-      "This is reflected in net interest income, a profitability ratio comparing the interest income earned by a bank to the interest paid to customers.",
-      "However, investors should not assume that the favourable conditions of recent years will continue indefinitely.",
-      "On Dec 9, the US Federal Reserve raised the federal fund rates to a range of 4% to 4.25% and indicated two more quarter-point hikes in 2027 to curb persistent inflation.",
-      "The direction of US interest rates matters because it influences global funding conditions and market expectations.",
-      "For Singapore banks, interest rate movements affect their lending margins, deposit costs, loan demand and investment income.",
-      "If lending rates fall faster than deposit costs, banks earn less on their assets while continuing to pay relatively high interest on deposits. This puts pressure on their NIMs .",
-      "Investors therefore need to look beyond predictions about whether interest rates will rise or fall. They should assess how well each bank can manage its funding costs and protect its margins through different economic conditions.",
-      "The latest third-quarter 2026 results show that Singapore’s three major banks remain fundamentally healthy, supported by strong lending, low bad debts and healthy returns."
+      "SINGAPORE – Recent filings by Visa, Apple and Micron Technology show how a minimum tax is boosting Singapore tax income and cutting into the savings that some of the world’s largest companies have enjoyed from lower tax rates in Singapore.",
+      "The three US multinationals alone recorded nearly US$12 billion in Singapore top-up tax charges in their 2026 financial years.",
+      "The minimum tax, which applies to financial years beginning on or after Jan 1, 2025, allows Singapore to collect a top-up tax from MNCs whose effective tax rate on Singapore profits falls below 15% after incentives, exemptions or concessions.",
+      "The top-up applies to corporations whose consolidated annual revenue is €750 million or more in at least two of the four preceding financial years.",
+      "Visa is one example. Its annual report for the financial year ended Sept 30, released on Dec 9, showed that a tax incentive for its Asia-Pacific hub in the Republic cut its Singapore tax expense by US$498 million (S$645 million) for the reporting period.",
+      "However, a US$293 million top-up tax charge by Singapore under the minimum tax rules offsets nearly 59% of those savings.",
+      "The global payments company disclosed US$5.68 billion in worldwide cash income tax payments but did not separately reveal how much income tax it paid to Singapore in FY2026. In its annual report, Singapore is grouped under “other” foreign jurisdictions, to which Visa paid US$781 million.",
+      "Visa added that the Singapore tax incentives it enjoys also reduced the company’s tax expense by US$453 million in FY2025 and US$419 million in FY2024. The incentives are conditional and expected to run through Sept 30, 2028, it said.",
+      "Visa is also among several US MNCs whose filings show how the new top-up tax allows Singapore to claw back more income tax on profits generated by companies that have benefited from the lower rates here.",
+      "Other MNCs that have gained from the low tax regime here include Visa’s rival Mastercard.",
+      "The company said in a US company filing that a Singapore tax incentive linked to the expansion of its headquarters here had reduced its income tax liabilities by more than US$1.5 billion in FY2023-FY2025. That incentive will continue through FY2029.",
+      "But Singapore’s minimum tax rules, which applied from FY2025, largely offset the tax savings from the incentives, Mastercard said.",
+      "Apple said in its FY2026 annual report that Singapore’s lower tax rates and incentives reduced its tax expense by US$5.49 billion, compared with applying the US federal corporate tax rate of 21%.",
+      "However, this was offset by a US$2.51 billion Singapore top-up tax charge for the financial year.",
+      "The iPhone maker separately disclosed that it paid US$3.25 billion in income tax to Singapore in FY2026 , accounting for about 9.4% of its worldwide cash income tax payments of US$34.59 billion.",
+      "Chipmaker Micron said it reduced its tax provisions by US$11.22 billion in FY2026 through various Singapore tax incentives. However, the top-up tax offset about 80% of the benefits.",
+      "The US memory chipmaker recorded a US$9.03 billion Singapore top-up tax charge, leaving about US$2.19 billion of the Singapore tax benefit after the charge.",
+      "Micron, which operates its global flash memory chip centre of excellence and global manufacturing hub in Singapore and employs over 10,000 workers, separately reported paying US$481 million in cash income taxes here in FY2026. That is about 38% of its worldwide cash income tax payments of US$1.25 billion for the year.",
+      "Singapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants. Companies are required to meet conditions on hiring, among other things.",
+      "The 15% global minimum tax emerged from a decade-long international effort to stop large MNCs from shifting profits to low-tax jurisdictions.",
+      "Singapore collected $34.4 billion in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31 .",
+      "Corporate income tax is the largest source of Singapore’s revenue collection, accounting for 35.4% of the $97.3 billion in total tax revenue collected in FY2025/2026.",
+      "The Republic has forecast corporate income tax collections of $37.77 billion for FY2026/2027."
     ]
   },
   "cna": {
-    "headline": "Sgcarmart, MyCarForum membership database hit by cyber breach",
-    "teaser": "Information affected may include names, email addresses, mobile numbers, dates of birth, residential addresses and vehicle registration numbers.",
-    "url": "https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281",
+    "headline": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+    "teaser": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+    "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366",
     "fullText": [
-      "SINGAPORE: Sgcarmart and MyCarForum members were informed that their information was involved in a data breach on Sunday (Dec 13).",
-      "The online automotive platform and online discussion site, which share a membership, informed users that their passwords had been reset as a precaution, and users will need to create a new password before being able to access their accounts.",
-      "In an email, Sgcarmart told members that on Dec 5, it detected unauthorised access to part of its systems.",
-      "Investigations indicate that certain customer information was accessed and may have been obtained by an unauthorised party.",
-      "Following the discovery of the breach, Sgcarmart “immediately took steps to contain the incident and launched an investigation with cybersecurity and forensic specialists”.",
-      "It said that at this stage, it has not identified evidence that the affected information has been misused.",
-      "“Nevertheless, we encourage you to remain vigilant against potential scams or suspicious activity,” it added.",
-      "“We understand that this news may be unsettling … We sincerely apologise for this incident and any concern it may cause,” Sgcarmart said.",
-      "CNA has contacted Sgcarmart for more information."
+      "Dec 14 : Retirement services provider Athene disclosed on Monday a data breach earlier this month in which hackers stole personal information related to a \"substantial\" number of individuals, adding to a string of cyberattacks on financial firms.",
+      "The financial services industry has grappled with a surge in cyber incidents over the past few months as AI tools allow hackers to exploit vulnerabilities and execute faster, more sophisticated attacks.",
+      "The Des Moines-based insurer, owned by Apollo, said its rapid response contained unauthorized activity and it doesn't believe the incident will materially impact its financial results.",
+      "\"Agentic artificial intelligence is changing the cybersecurity landscape for every financial institution, and as an industry we are seeing first-hand that attacks can now move with unprecedented speed and scale,\" Athene CEO Grant Kvalheim said.",
+      "Athene said it detected unauthorized activity on Wednesday on a section of its information technology systems and took some of them offline as a precaution. It hasn't found evidence of the incident resulting in any loss of customer funds, the firm added.",
+      "The annuity and retirement services provider, one of the biggest in the US, had roughly $478 billion of total assets as of September 30.",
+      "Athene said it has enhanced verification requirements for requests seeking information or system access.",
+      "\"The Company's business continues to operate, make policyholder and annuitant payments, accept and process applications, and pay commissions, substantially all in the ordinary course,\" according to an Athene regulatory filing.",
+      "The firm added that it was yet to determine the full scope and impact of the incident and investigation were ongoing.",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
     ]
   },
   "mom": {
-    "headline": "Former Company Director Charged for Illegal Labour Importation and Collection of Kickbacks",
-    "teaser": "On 10 December 2026, Ho Yeow Teck ( \"Ho\" ), a 64-year-old Singaporean, who was formerly the director of L2M Engineering Pte Ltd ( \"L2M\" ), manager of MMT Engineering Pte Ltd ( \"MMT\" ), and sole proprietor of VH Contractor ( \"VH\" ), was charged under the Employment of Foreign Manpower Act ( \"EFMA\" ) for illegal labour i",
-    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1012-former-company-director-charged-for-illegal-labour-importation-and-collection-of-kickbacks"
-  },
-  "lifeVocab": [
-    {
-      "en": "queue number",
-      "cn": "排队号码",
-      "def": "a printed number given to a patient to indicate their turn in line at a clinic",
-      "ex": "Please take a queue number at the kiosk before waiting in the lobby.",
-      "emoji": "🔢"
-    },
-    {
-      "en": "consultation",
-      "cn": "看诊 / 问诊",
-      "def": "a meeting with a doctor to seek medical advice or treatment",
-      "ex": "The doctor listened carefully to my symptoms during the consultation.",
-      "emoji": "🩺"
-    },
-    {
-      "en": "prescription",
-      "cn": "处方药 / 处方",
-      "def": "an official note or authorization from a doctor for medicine",
-      "ex": "You can collect your prescription from the pharmacy counter downstairs.",
-      "emoji": "💊"
-    },
-    {
-      "en": "medical certificate",
-      "cn": "病假单 (MC)",
-      "def": "an official document from a doctor excusing someone from work or school due to illness",
-      "ex": "He submitted his medical certificate to human resources after taking two days of sick leave.",
-      "emoji": "📄"
-    },
-    {
-      "en": "referral letter",
-      "cn": "转诊信",
-      "def": "a letter written by a general practitioner to direct a patient to a specialist",
-      "ex": "The GP issued a referral letter for me to visit a dermatologist at the hospital.",
-      "emoji": "✉️"
-    },
-    {
-      "en": "symptom",
-      "cn": "症状",
-      "def": "a physical or mental feature indicating a condition or disease",
-      "ex": "Fever and a sore throat are common symptoms of a viral infection.",
-      "emoji": "🤒"
-    },
-    {
-      "en": "dosage",
-      "cn": "用药剂量",
-      "def": "the specified amount of medicine to be taken at one time or over a period",
-      "ex": "Make sure to follow the recommended dosage indicated on the bottle.",
-      "emoji": "⚖️"
-    },
-    {
-      "en": "dispensary",
-      "cn": "取药处 / 药房",
-      "def": "an office or room in a clinic where medicines are prepared and given out",
-      "ex": "Wait until your number appears on the screen above the dispensary.",
-      "emoji": "🏥"
-    },
-    {
-      "en": "subsidy",
-      "cn": "医疗补贴",
-      "def": "financial assistance given by the government to reduce healthcare costs",
-      "ex": "Singapore citizens enjoy substantial subsidies when visiting public polyclinics.",
-      "emoji": "💳"
-    },
-    {
-      "en": "follow-up appointment",
-      "cn": "复诊预约",
-      "def": "a scheduled future visit to check the progress of a medical condition",
-      "ex": "The nurse scheduled a follow-up appointment for next month to recheck my blood pressure.",
-      "emoji": "📅"
-    }
-  ],
-  "levelVocab": [
-    {
-      "w": "bureaucratic",
-      "ipa": "/ˌbjʊərəˈkrætɪk/",
-      "pos": "adj.",
-      "cn": "官僚主义的；繁文缛节的",
-      "def": "relating to rigid official rules and complicated administrative procedures",
-      "ex": "The launch was delayed by bureaucratic hurdles and lengthy approval processes."
-    },
-    {
-      "w": "contingency",
-      "ipa": "/kənˈtɪndʒənsi/",
-      "pos": "n.",
-      "cn": "应急预案；可能发生的突发事件",
-      "def": "a future event or circumstance which is possible but cannot be predicted with certainty",
-      "ex": "Our team developed a robust contingency plan in case the supply chain fails."
-    },
-    {
-      "w": "delineate",
-      "ipa": "/dɪˈlɪnieɪt/",
-      "pos": "v.",
-      "cn": "明确界定；勾勒",
-      "def": "to describe or portray something precisely",
-      "ex": "The contract clearly delineates the responsibilities of each partner."
-    },
-    {
-      "w": "disparate",
-      "ipa": "/ˈdɪspərət/",
-      "pos": "adj.",
-      "cn": "迥然不同的；截然不同的",
-      "def": "essentially different in kind; not allowing comparison",
-      "ex": "The task force brought together experts from disparate fields to solve the problem."
-    },
-    {
-      "w": "impasse",
-      "ipa": "/ˈæmpæs/",
-      "pos": "n.",
-      "cn": "僵局",
-      "def": "a situation in which no progress is possible, especially because of disagreement",
-      "ex": "Negotiations reached an impasse when neither side agreed to compromise on price."
-    },
-    {
-      "w": "juxtapose",
-      "ipa": "/ˌdʒʌkstəˈpəʊz/",
-      "pos": "v.",
-      "cn": "并置；对比",
-      "def": "to place or deal with two things together to contrast them",
-      "ex": "The report juxtaposes current revenue trends against historical performance metrics."
-    },
-    {
-      "w": "overhaul",
-      "ipa": "/ˌəʊvəˈhɔːl/",
-      "pos": "v.",
-      "cn": "彻底改革；全面检修",
-      "def": "to analyze and renovate a system or apparatus thoroughly",
-      "ex": "Management decided to overhaul the compliance framework following the audit."
-    },
-    {
-      "w": "precursor",
-      "ipa": "/priːˈkɜːsə(r)/",
-      "pos": "n.",
-      "cn": "先驱；前身",
-      "def": "a person or thing that comes before another of the same type",
-      "ex": "This pilot program serves as a precursor to a wider national rollout next year."
-    },
-    {
-      "w": "requisite",
-      "ipa": "/ˈrekwɪzɪt/",
-      "pos": "adj.",
-      "cn": "必要的；必备的",
-      "def": "made necessary by particular circumstances or regulations",
-      "ex": "Candidates must possess the requisite technical qualifications before applying."
-    },
-    {
-      "w": "stipulate",
-      "ipa": "/ˈstɪpjuleɪt/",
-      "pos": "v.",
-      "cn": "规定；约定",
-      "def": "to demand or specify a requirement as part of an agreement",
-      "ex": "The guidelines stipulate that all financial reports must be audited quarterly."
-    }
-  ],
-  "listening": {
-    "source": "CNA style · Intermediate",
-    "title": "Changi Airport Expands Autonomous Bus Fleet",
-    "transcript": "Singapore’s Changi Airport is accelerating its <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əˈdɒpʃn/ (n.) the act of starting to use a new system or method — 采用/接纳\">adoption</span> of autonomous technology to streamline ground handling operations. Starting this month, self-driving electric buses will transport baggage crews across tarmac areas, reducing reliance on manual labor. Authorities hope this shift will <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈbəʊlstə(r)/ (v.) to strengthen or support something — 加强/巩固\">bolster</span> operational resilience amidst tight labor market conditions."
-  },
-  "economistArticle": {
-    "title": "European banks lack continental scale. Can they bulk up?",
-    "paras": [
-      "While America boasts financial colossi like JPMorgan Chase and Citigroup that dominate both domestic lending and global capital markets, Europe's banking landscape remains stubbornly <span class=\"voc\">fragmented</span>. Dozens of national champions vie fiercely for market share within their home borders, yet few possess the balance-sheet <span class=\"voc\">heft</span> needed to challenge top-tier Wall Street rivals on the global stage.",
-      "Cross-border mergers within the European Union have long been <span class=\"voc\">tantalizing</span> to policy advocates seeking to forge a truly unified single market. In theory, combining institutions across national borders would yield massive cost synergies, allow seamless capital allocation, and diversify revenue streams against localized economic downturns.",
-      "<span class=\"gem\">In practice, regulatory frictions and national <span class=\"voc\">parochialism</span> have stymied grand ambitions.</span> European governments routinely treat domestic lenders as strategic assets, remaining deeply reluctant to <span class=\"voc\">cede</span> financial oversight or national influence to foreign acquirers. Furthermore, the absence of a fully realized banking union—specifically a single deposit insurance scheme—keeps financial markets <span class=\"voc\">segregated</span> along national fault lines.",
-      "Consequently, recent dealmaking in Europe has been decidedly localized. Lenders are pursuing in-country consolidation to build scale, cut redundant branch networks, and pool heavy investments in costly digital infrastructure. While these domestic tie-ups improve local cost efficiency, they fail to forge true Pan-European titans capable of projecting power internationally.",
-      "Without deeper structural integration, European banks risk falling further behind their transatlantic counterparts. <span class=\"gem\">Unless regulatory authorities actively incentivize cross-border integration and harmonize capital requirements, the continent's financial sector will remain a <span class=\"voc\">constellation</span> of regional players incapable of underwriting Europe's broader industrial ambitions.</span>"
-    ],
-    "cn": "虽然美国拥有摩根大通和花旗集团等统治着国内信贷和全球资本市场的金融巨头，但欧洲的银行业格局依然固执地处于碎片化状态。数十家国家级的领头羊企业在其本土市场内激烈争夺份额，但几乎没有一家拥有能够在全球舞台上挑战华尔街顶级对手的资产负债表实力。\n\n长期以来，欧盟内部的跨国合并一直吸引着那些试图打造真正统一单一市场的政策主张者。从理论上讲，跨国界整合金融机构将带来巨大的成本协同效益，实现无缝的资金分配，并使收入来源多样化以抵御局部经济衰退。\n\n然而在实践中，监管摩擦和地方保护主义阻碍了这一宏伟抱负。欧洲各国政府习惯性地将本土银行视为战略资产，极不情愿向外国收购者让渡金融监管权或国家影响力。此外，缺乏一个完全实现的银行联盟——特别是统一的存款保险计划——使得金融市场依然沿着国家界线隔离开来。\n\n因此，欧洲近期的并购活动呈现出明显的本地化特征。借贷机构正通过国内并购来扩大规模、削减冗余的网点网络，并共同为昂贵的数字基础设施注入资金。虽然这些国内联合提高了本地的成本效率，但未能打造出有能力在国际上展现影响力的真正泛欧金融巨头。\n\n如果没有更深层次的结构性整合，欧洲各大银行面临着进一步落后于大西洋彼岸对手的风险。除非监管机构积极鼓励跨国整合并统一资本要求，否则欧洲大陆的金融业仍将只是一群区域性参与者的集合，无法为欧洲更广泛的工业抱负提供资金担保。",
-    "vocab": [
-      {
-        "w": "fragmented",
-        "ipa": "/fræɡˈmentɪd/",
-        "pos": "adj.",
-        "mean": "碎片化的；分散的",
-        "def": "broken into separate, small parts or groups",
-        "ex": "The market remains fragmented among dozens of small local players."
-      },
-      {
-        "w": "heft",
-        "ipa": "/heft/",
-        "pos": "n.",
-        "mean": "重量；影响力/实力",
-        "def": "importance, influence, or financial power",
-        "ex": "Small firms lack the financial heft to compete with multinational corporations."
-      },
-      {
-        "w": "tantalizing",
-        "ipa": "/ˈtæntəlaɪzɪŋ/",
-        "pos": "adj.",
-        "mean": "诱人的；吸引人的",
-        "def": "tormenting or teasing with the sight or promise of something desirable",
-        "ex": "The prospect of expanding into new Asian markets presented a tantalizing opportunity."
-      },
-      {
-        "w": "synergy",
-        "ipa": "/ˈsɪnədʒi/",
-        "pos": "n.",
-        "mean": "协同效应",
-        "def": "the combined power of a group of things when they work together that is greater than the total power achieved by each working separately",
-        "ex": "The merger generated cost synergies across marketing and IT operations."
-      },
-      {
-        "w": "parochialism",
-        "ipa": "/pəˈrəʊkiəlɪzəm/",
-        "pos": "n.",
-        "mean": "地方观念；狭隘",
-        "def": "a narrow limited outlook or scope focused only on local issues",
-        "ex": "National parochialism prevented European leaders from agreeing on a joint policy."
-      },
-      {
-        "w": "stymie",
-        "ipa": "/ˈstaɪmi/",
-        "pos": "v.",
-        "mean": "阻碍；妨碍",
-        "def": "to prevent or hinder the progress of something",
-        "ex": "Strict regulations continue to stymie innovation in the financial sector."
-      },
-      {
-        "w": "cede",
-        "ipa": "/siːd/",
-        "pos": "v.",
-        "mean": "让与；放弃",
-        "def": "to give up power, control, or territory to another party",
-        "ex": "The government was unwilling to cede control over strategic energy assets."
-      },
-      {
-        "w": "segregated",
-        "ipa": "/ˈseɡrɪɡeɪtɪd/",
-        "pos": "adj.",
-        "mean": "隔离的；分立的",
-        "def": "separated or set apart from others",
-        "ex": "Capital flows remained segregated within domestic banking systems."
-      },
-      {
-        "w": "constellation",
-        "ipa": "/ˌkɒnstəˈleɪʃn/",
-        "pos": "n.",
-        "mean": "众多；群英/集合体",
-        "def": "a group of associated or similar people or things",
-        "ex": "The project brought together a constellation of international experts."
-      },
-      {
-        "w": "underwrite",
-        "ipa": "/ˈʌndəraɪt/",
-        "pos": "v.",
-        "mean": "承销；为…提供财务担保",
-        "def": "to accept financial responsibility for something and guarantee against loss",
-        "ex": "Major commercial banks agreed to underwrite the new infrastructure project."
-      }
-    ],
-    "gems": [
-      {
-        "s": "In practice, regulatory frictions and national parochialism have stymied grand ambitions.",
-        "why": "This sentence pairs a transitional phrase highlighting reality against theory with parallel nouns and a strong verb to create concise analytical commentary. 该句通过将现实与理论进行对比的过渡短语，结合平行名词与有力动词，构筑了精炼精辟的分析性评论。"
-      },
-      {
-        "s": "Unless regulatory authorities actively incentivize cross-border integration and harmonize capital requirements, the continent's financial sector will remain a constellation of regional players incapable of underwriting Europe's broader industrial ambitions.",
-        "why": "It uses a conditional clause combined with vivid metaphors to articulate a clear strategic warning. 该句运用条件从句结合形象的比喻，清晰阐述了明确的战略警示。"
-      }
-    ]
+    "headline": "New Pop-Up Spaces and Pilots to Give Migrant Community More Places to Connect and Learn on Rest Days",
+    "teaser": "Migrant workers and migrant domestic workers will soon have more places to socialise, learn and pursue their interests outside of work, as part of MOM's ongoing efforts with community partners to support their well-being. Acting Minister for Manpower Jasmin Lau announced these initiatives at the International Migrants ",
+    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1213-new-pop-up-spaces-and-pilots-to-give-migrant-community-more-places-to-connect-and-learn"
   }
 }
