@@ -1,56 +1,93 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T19:40:16.956211+00:00",
+  "generatedAt": "2026-12-16T11:48:56.868098+00:00",
   "economist": {
-    "headline": "European banks lack continental scale. Can they bulk up?",
-    "teaser": "Consolidation is happening, but only country by country",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+    "headline": "Europe’s banks measure up to America’s better than you might think",
+    "teaser": "Their Wall St envy is misplaced",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
     "vocab": [
       {
-        "word": "continental",
-        "phonetic": "",
-        "def": "Someone from the continent."
+        "word": "measure",
+        "phonetic": "/ˈmɛʒə/",
+        "def": "A prescribed quantity or extent."
       },
       {
-        "word": "consolidation",
+        "word": "misplaced",
         "phonetic": "",
-        "def": "The act or process of consolidating, making firm, or uniting; the state of being consolidated"
+        "def": "To put something somewhere and then forget its location; to mislay"
       }
     ]
   },
   "st": {
-    "headline": "Armani close to stake sale to L’Oreal, Essilux, valuing group at $7.4 billion, sources say",
-    "teaser": "The late Giorgio Armani stipulated in his will that a large chunk of his company should be sold.",
-    "url": "https://www.straitstimes.com/business/armani-close-to-stake-sale-to-loreal-essilux-valuing-group-at-7-4-billion-sources-say",
+    "headline": "Waste management firm wins just $1,000 after suing ex-manager over alleged poaching of hotel clients",
+    "teaser": "Ex-staff kept copies of his employer's quotations, contracts and invoices after joining a rival firm",
+    "url": "https://www.straitstimes.com/business/waste-management-firm-wins-just-1000-after-suing-ex-manager-over-alleged-poaching-of-hotel-clients",
     "fullText": [
-      "MILAN – Negotiations for the sale of a 15% stake in Italian fashion group Armani are nearing a close, with the whole group being valued at around €5.3 billion (S$7.4 billion), three people with direct knowledge of the situation told Reuters on Dec 14 .",
-      "French beauty giant L’Oreal and eyewear heavyweight EssilorLuxottica, both long-standing Armani licensees, are in talks to buy 10% and 2% respectively, with some Armani heirs looking to pick up the remaining 3%, the three sources said.",
-      "The closely watched deal, being negotiated while the luxury sector is struggling to emerge from a crisis, comes 15 months after the death of the group’s founder. Giorgio Armani surprised many by stipulating in his will that a large chunk of his company should be sold, having fiercely defended its independence in his lifetime.",
-      "The sale is the first step in a two-phase process to sell up to 70% of Armani as per instructions laid out in Armani’s will.",
-      "The deal, which values the 15% stake at around €800 million, is expected to be announced on Dec 16 , once some remaining issues have been ironed out, one of the sources said.",
-      "The valuation under discussion is close to the lower end of a range of between €5 billion and €7 billion indicated by bankers and advisers consulted by Reuters in recent months.",
-      "Contacted by Reuters, Armani declined to comment.",
-      "Armani, who died aged 91 in September 2025, stipulated in his will that his heirs should sell an initial stake of around 15% in the luxury house within 12 to 18 months of his death, followed by the sale of a further 30% to 54.9% stake to the same buyer or a stock market listing.",
-      "The decision to divide up the stake among the two commercial partners could help Armani preserve its independence over the longer term, as heirs of the late designer favour an eventual stock market listing, Reuters has previously reported.",
-      "In his will, the designer explicitly named long-standing licensing partners L’Oreal and EssilorLuxottica, as well as luxury giant LVMH, as preferred buyers, without ruling out other industry players of “equal standing”.",
-      "French luxury giant LVMH has dropped out of the race.",
-      "Fondazione Giorgio Armani, created by the designer to preserve his legacy and which oversaw the sale process, was not immediately available for comment. L’Oreal, EssilorLuxottica and LVMH declined to comment.",
-      "Fondazione Giorgio Armani is being advised by Rothschild, alongside Intesa Sanpaolo. L’Oreal is being advised by Goldman Sachs and Centerview, while EssilorLuxottica is working with Mediobanca and Citi. REUTERS"
+      "SINGAPORE – A waste management company that accused its former manager of taking confidential business information to a competitor won only $1,000 in damages after failing to prove that he had used the information to poach four hotel clients.",
+      "Klerra had sued Danny Chew See Cheong, who worked as its sustainability specialist and business operations manager from January to July 2024.",
+      "He joined rival waste management company BNL Waste Management as a business development manager on Aug 1, 2024, just days after leaving Klerra.",
+      "Klerra alleged that Chew had downloaded or copied its customer information, pricing arrangements, service contract expiry dates and business strategies onto his personal storage device without permission.",
+      "It also accused him of using the information to help BNL win the business of four hotels – voco Orchard Singapore, Holiday Inn Singapore Orchard City Centre, InterContinental Singapore and Holiday Inn Express Singapore Clarke Quay.",
+      "Among other things, Klerra alleged that Chew had undercut its prices when preparing competing quotations for the hotels.",
+      "It sought $68,400 in lost profits, as well as injunctions to stop him from using its confidential information or soliciting its customers.",
+      "But in a judgment on Dec 16, District Judge Tay Jingxi found that Klerra had established only one of its claims – that Chew breached his employment contract by retaining copies of certain company documents after leaving.",
+      "The judge found that Chew had downloaded and retained copies of Klerra’s quotations, contracts and invoices on his personal external hard drive.",
+      "Chew had initially denied retaining any of Klerra’s information after leaving. His defence was later amended to say that he had deleted the information either on his last day of employment or sometime before Oct 10, 2024.",
+      "The judge found it probable that he had retained the documents even after starting work at BNL in August that year.",
+      "Under his employment contract with Klerra, departing employees were required to return all documents and materials belonging to the company or its clients and were not allowed to retain copies, including electronic ones.",
+      "Chew argued that the documents were redundant and that Klerra’s human resources personnel had not reminded him to delete them during the exit process.",
+      "But the judge rejected these explanations, saying they did not detract from his contractual obligation.",
+      "The judge added: “Any subsequent deletion of the documents only affects the period of the breach. It does not retrospectively cure it.”",
+      "However, the judge found that Klerra had failed to establish that the documents Chew retained necessarily qualified as confidential information.",
+      "The judge found that only Klerra’s customer pricing structures and the expiry dates of its service agreements could be considered confidential.",
+      "Such pricing information was commercially sensitive and could give competitors an advantage by allowing them to undercut Klerra, the judge said.",
+      "But the company still had to prove that Chew had subsequently used the information without authorisation to its detriment.",
+      "The judge found evidence of unauthorised use in relation to voco Orchard.",
+      "In particular, BNL’s quotation to the hotel contained “telling similarities” to Klerra’s earlier quotation, including the wording and presentation.",
+      "Chew had claimed that the wording was a standard format used by waste management companies.",
+      "But the judge did not find this explanation credible, noting that he had himself acknowledged that different companies had their own ways of describing and presenting their services.",
+      "The judge found that Chew had more likely than not prepared BNL’s quotation with reference to Klerra’s earlier one.",
+      "However, Klerra failed to prove that this misuse caused it to lose the hotel’s business.",
+      "The hotel had initially rejected BNL’s quotation because its prices were “not much different” from Klerra’s. It eventually accepted BNL’s offer only after negotiating a further reduction in the monthly fee, from $5,450 to $5,300.",
+      "The judge said there was insufficient evidence to conclude that the hotel would have renewed its contract with Klerra if Chew had not misused the information.",
+      "In relation to Holiday Inn Singapore Orchard City Centre, Klerra alleged that Chew had used his knowledge of its monthly service fee of $5,800 to prepare BNL’s competing quotation.",
+      "BNL had offered a discounted monthly fee of $5,568 at the hotel’s request, but the judge said that it cannot be inferred from the lower price alone that Chew had used his knowledge of Klerra’s pricing information to undercut his former employer and win the contract for BNL.",
+      "For InterContinental Singapore, the judge found that while Chew knew Klerra’s pricing arrangements and contract expiry date, there was no evidence that he had used this information to secure the hotel’s contract for BNL."
     ]
   },
   "cna": {
-    "headline": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-    "teaser": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-    "url": "https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571",
+    "headline": "Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study",
+    "teaser": "A new study from A*STAR GIS, NUS and Cancer Research Malaysia shows that most women aged 40 to 49 could potentially defer screening or undergo mammograms every two years instead of annually.",
+    "url": "https://www.channelnewsasia.com/singapore/personalised-breast-cancer-screening-fewer-mammograms-6720276",
     "fullText": [
-      "OTTAWA, Dec 15 : OTTAWA, Dec 15 : Vulnerabilities in the way that artificial intelligence projects are being financed could amplify a market correction, Bank of Canada Governor Tiff Macklem said on Tuesday.",
-      "\"As AI becomes more deeply embedded in finance, it also brings risks that could have implications for financial stability,\" he said in a Vancouver speech.",
-      "* Tech companies investing in AI supply chains are sometimes creating circular financing between those companies, chipmakers and AI labs, he said",
-      "* AI projects now increasingly rely on debt and long-term commitments, including contracts for capacity at data centers that have not yet been built. That raises the prospect of leverage on leverage, he said",
-      "* Financial institutions need to be harder to penetrate and the answer is fixing vulnerabilities and updating legacy systems, Macklem said, adding the central bank could help",
-      "* The direct exposure of Canadian banks to AI financing is still modest but is growing quickly",
-      "* AI investment is not having a major impact on inflation",
-      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
+      "SINGAPORE: Women in their forties could potentially undergo fewer mammograms under a personalised approach to breast cancer screening, a Singapore study has found.",
+      "The Agency for Science, Technology and Research Genome Institute of Singapore (A*STAR GIS) said in a media release on Wednesday (Dec 16) that nearly nine in 10 healthy women aged 40 to 49 could potentially defer screening or undergo mammograms every two years instead of annually by having their individual risk assessed.",
+      "This assessment would use genetic information, clinical risk factors and breast imaging findings.",
+      "Breast cancer is the most common cancer among women in Singapore, according to the Singapore Cancer Registry Annual Report 2023, published on Jan 5 this year.",
+      "The report, which presents trends in cancer incidence, mortality and survival from 1968 to 2023, stated that breast cancer was the leading cause of cancer mortality among women from 2019 to 2023.",
+      "It accounts for around 30 per cent of all female cancer diagnoses, and one in 12 women will develop breast cancer in her lifetime.",
+      "Singapore currently recommends annual mammography for women aged 40 to 49, but breast cancer risk varies substantially within the age group.",
+      "The media release said that many younger women also tend to have denser breast tissue, which can resemble cancer on a mammogram, making scans harder to read and potentially leading to false alarms, repeat visits and unnecessary biopsies.",
+      "Most breast cancer risk models and screening frameworks have been developed using predominantly European populations, the press release said.",
+      "\"The study is among the largest prospective evaluations of risk-based breast cancer screening in Asian women and provides important evidence supporting the development of population-specific precision screening strategies,\" it added.",
+      "For the study, data from 9,761 women in Singapore and Malaysia were analysed by researchers from A*STAR GIS in collaboration with the National University of Singapore's (NUS) Yong Loo Lin School of Medicine, and Cancer Research Malaysia.",
+      "The study was published in medical journal, BMC Medicine, on Oct 30, 2026.",
+      "The approach combines polygenic risk scoring - an assessment of hundreds of common genetic variants associated with breast cancer - with clinical risk factors and breast imaging insights.",
+      "Taken together, the measures provide a more comprehensive assessment of each woman's likelihood of developing breast cancer, the press release said.",
+      "The study found that nearly 87 per cent of healthy women aged 40 to 49 could potentially move away from annual mammograms under a personalised, risk-based screening approach.",
+      "Based on their individual risk profiles, more than 38 per cent could potentially defer screening while close to 48 per cent could undergo mammograms every two years instead of annually.",
+      "Combining genetic information with clinical risk factors improved the identification of women with breast cancer.",
+      "Among women aged 40 to 49 in two independent breast cancer cohorts from Singapore and Malaysia, the combined approach identified around 69 per cent of breast cancer cases, compared with around 54 per cent using genetic risk scores alone.",
+      "While the findings were encouraging, the study also identified limitations in existing breast cancer risk prediction models, the press release said.",
+      "The risk-based model did not identify all women who went on to develop breast cancer.",
+      "Of the 41 women who were diagnosed with breast cancer during follow up, the risk-based model classified 35 as eligible for screening, and six as lower risk.",
+      "Three of these six cases occurred in women under 40, who would not be invited for screening under the current age-based rules.",
+      "Cancers not identified by genetic risk scores alone were more likely to exhibit features associated with aggressive disease, including larger tumours and cancers associated with rare, harmful inherited changes in known breast cancer genes.",
+      "The risk models used in the study did not capture these rarer genetic causes, highlighting the need for additional approaches to identify women at risk, the press release stated.",
+      "While the study examined common genetic markers associated with breast cancer risk, future approaches may benefit from whole-genome sequencing, which could potentially identify rare inherited genetic variants that the study's risk models did not detect, it added.",
+      "Dr Li Jingmei, the principal scientist at A*STAR GIS and corresponding author of the study, said findings showed that breast cancer risk is not determined by age alone.",
+      "\"By combining genetic information with established clinical risk factors, we can move towards a more precise and personalised screening strategy that better reflects the actual risk faced by each woman,\" she said.",
+      "Associate Professor Mikael Hartman, the clinical principal investigator of the study and Josephine Tan, professor in breast cancer genomics at NUS Medicine, said improving the accuracy of breast cancer risk prediction would help identify women who need earlier or more intensive screening."
     ]
   },
   "mom": {
@@ -60,259 +97,263 @@
   },
   "lifeVocab": [
     {
-      "en": "tap in",
-      "cn": "刷卡进站",
-      "def": "to touch a card or device against a reader to enter a transport system",
-      "ex": "Remember to tap in at the MRT gantry with your EZ-Link card.",
-      "emoji": "💳"
+      "en": "registration fee",
+      "cn": "挂号费",
+      "def": "The charge required when signing up for a medical consultation.",
+      "ex": "Please pay the registration fee at the counter before seeing the doctor.",
+      "emoji": "🏥"
     },
     {
-      "en": "gantry",
-      "cn": "闸门 / 进出站闸机",
-      "def": "an automated barrier or gate used at station entrances",
-      "ex": "The gantry beeped red because my card balance was too low.",
-      "emoji": "🚧"
+      "en": "medical certificate",
+      "cn": "病假条 (MC)",
+      "def": "An official document issued by a doctor certifying illness.",
+      "ex": "The doctor gave me a two-day medical certificate so I could rest at home.",
+      "emoji": "📄"
     },
     {
-      "en": "interchange",
-      "cn": "转换站",
-      "def": "a major station where passengers can switch between different transit lines",
-      "ex": "Dhoby Ghaut is a busy interchange connecting three main MRT lines.",
-      "emoji": "🚉"
+      "en": "dosage",
+      "cn": "剂量",
+      "def": "The measured amount of medicine to be taken at one time.",
+      "ex": "Make sure to follow the correct dosage indicated on the pill bottle.",
+      "emoji": "💊"
     },
     {
-      "en": "commute",
-      "cn": "通勤 / 上下班往返",
-      "def": "the daily journey between one's home and place of work",
-      "ex": "Her morning commute takes about forty minutes on the East-West Line.",
-      "emoji": "🚇"
+      "en": "symptom",
+      "cn": "症状",
+      "def": "A physical or mental feature indicating a condition of disease.",
+      "ex": "Fever and a sore throat are common symptoms of a viral infection.",
+      "emoji": "🤒"
     },
     {
-      "en": "peak hour",
-      "cn": "高峰时段",
-      "def": "the times of day when traffic or passenger congestion is highest",
-      "ex": "Trains arrive every two minutes during morning peak hour.",
-      "emoji": "⏰"
+      "en": "polyclinic",
+      "cn": "综合诊所",
+      "def": "A community health center offering subsidized medical care in Singapore.",
+      "ex": "I made an online appointment to see a general practitioner at the polyclinic.",
+      "emoji": "🏥"
     },
     {
-      "en": "priority seat",
-      "cn": "爱心座位 / 优先座位",
-      "def": "a seat reserved for the elderly, pregnant women, or commuters with special needs",
-      "ex": "He immediately stood up to give his priority seat to an elderly woman.",
-      "emoji": "👵"
+      "en": "drowsy",
+      "cn": "昏昏欲睡的",
+      "def": "Feeling sleepy or lethargic, often as a side effect of medication.",
+      "ex": "This medicine might make you feel drowsy, so avoid driving after taking it.",
+      "emoji": "😴"
     },
     {
-      "en": "feeder bus",
-      "cn": "支线巴士",
-      "def": "a local bus route designed to bring passengers to a nearby train hub",
-      "ex": "I usually take a short ride on a feeder bus from my HDB block to the station.",
-      "emoji": "🚌"
+      "en": "consultation",
+      "cn": "问诊 / 咨询",
+      "def": "A formal meeting with a medical expert for advice or treatment.",
+      "ex": "The doctor answered all my health concerns during the medical consultation.",
+      "emoji": "🩺"
     },
     {
-      "en": "disruption",
-      "cn": "列车故障 / 服务中断",
-      "def": "an unexpected interruption to regular train or bus services",
-      "ex": "SMRT announced a minor signal disruption along the Downtown Line this morning.",
-      "emoji": "⚠️"
+      "en": "chronic condition",
+      "cn": "慢性病",
+      "def": "A long-term health issue that requires ongoing medical care.",
+      "ex": "Regular health check-ups help manage chronic conditions like high blood pressure.",
+      "emoji": "🩺"
     },
     {
-      "en": "grab a seat",
-      "cn": "找座位坐下",
-      "def": "to quickly find and sit in an available seat",
-      "ex": "The train wasn't crowded, so I managed to grab a seat easily.",
-      "emoji": "🪑"
+      "en": "pharmacy",
+      "cn": "药房",
+      "def": "A place where prescription drugs are dispensed and sold.",
+      "ex": "I picked up my prescription from the hospital pharmacy after the checkup.",
+      "emoji": "💊"
     },
     {
-      "en": "concession pass",
-      "cn": "优惠车票 / 优惠卡",
-      "def": "a travel card offering discounted fares to students, seniors, or eligible groups",
-      "ex": "Tertiary students in Singapore can apply for a monthly concession pass.",
-      "emoji": "🎫"
+      "en": "referral letter",
+      "cn": "转诊信",
+      "def": "A letter from a doctor directing a patient to a specialist.",
+      "ex": "You need a referral letter from your GP to visit a specialist at the public hospital.",
+      "emoji": "✉️"
     }
   ],
   "levelVocab": [
     {
-      "w": "stymie",
-      "ipa": "/ˈstaɪmi/",
+      "w": "subvert",
+      "ipa": "/səbˈvɜːt/",
       "pos": "v.",
-      "cn": "阻碍 / 妨碍",
-      "def": "to prevent something from happening or someone from achieving a goal",
-      "ex": "Regulatory hurdles threaten to stymie the company's expansion plans in Southeast Asia."
+      "cn": "颠覆，破坏",
+      "def": "to undermine the power and authority of an established system",
+      "ex": "The new digital platform threatens to subvert traditional banking practices."
+    },
+    {
+      "w": "equanimity",
+      "ipa": "/ˌekwəˈnɪməti/",
+      "pos": "n.",
+      "cn": "平静，镇定",
+      "def": "mental calmness and composure, especially in a difficult situation",
+      "ex": "She handled the sudden corporate crisis with remarkable equanimity."
+    },
+    {
+      "w": "obfuscate",
+      "ipa": "/ˈɒbfəskeɪt/",
+      "pos": "v.",
+      "cn": "混淆，使困惑",
+      "def": "to deliberately make something unclear or difficult to understand",
+      "ex": "The financial report was written in technical jargon designed to obfuscate losses."
+    },
+    {
+      "w": "contingent",
+      "ipa": "/kənˈtɪndʒənt/",
+      "pos": "adj.",
+      "cn": "依条件而定的",
+      "def": "dependent on certain circumstances or conditions occurring",
+      "ex": "The completion of the acquisition deal is contingent upon regulatory approval."
+    },
+    {
+      "w": "imperative",
+      "ipa": "/ɪmˈperətɪv/",
+      "pos": "n.",
+      "cn": "迫切之事，必要任务",
+      "def": "an essential or urgent thing or duty",
+      "ex": "Improving supply chain efficiency has become a strategic imperative for the firm."
+    },
+    {
+      "w": "salient",
+      "ipa": "/ˈseɪliənt/",
+      "pos": "adj.",
+      "cn": "显著的，突出的",
+      "def": "most noticeable or important",
+      "ex": "The consultant highlighted the salient points of the market research study."
+    },
+    {
+      "w": "acquiesce",
+      "ipa": "/ˌækwiˈes/",
+      "pos": "v.",
+      "cn": "默许，随顺",
+      "def": "to accept something reluctantly but without protest",
+      "ex": "Management decided to acquiesce to the auditors' recommendations."
     },
     {
       "w": "concur",
       "ipa": "/kənˈkɜːr/",
       "pos": "v.",
-      "cn": "同意 / 赞同",
+      "cn": "同意，赞同",
       "def": "to agree with an opinion or decision",
-      "ex": "The board members concurred that the digital transformation initiative required urgent funding."
+      "ex": "The board members unanimously concurred with the chief executive's plan."
     },
     {
-      "w": "prevalent",
-      "ipa": "/ˈprevələnt/",
-      "pos": "adj.",
-      "cn": "普遍的 / 盛行的",
-      "def": "widespread in a particular area or at a particular time",
-      "ex": "Hybrid work arrangements remain prevalent among tech firms across Singapore."
-    },
-    {
-      "w": "recalibrate",
-      "ipa": "/ˌriːˈkælɪbreɪt/",
+      "w": "coalesce",
+      "ipa": "/ˌkəʊəˈles/",
       "pos": "v.",
-      "cn": "重新调整 / 重新校准",
-      "def": "to alter or refine a plan, system, or approach in response to new conditions",
-      "ex": "Management decided to recalibrate their revenue expectations following market volatility."
+      "cn": "联合，合并",
+      "def": "to come together to form one mass or whole",
+      "ex": "Several tech startups coalesced to form a strong regional enterprise."
     },
     {
-      "w": "contingency",
-      "ipa": "/kənˈtɪndʒənsi/",
-      "pos": "n.",
-      "cn": "应急预案 / 突发事件",
-      "def": "a future event or circumstance that is possible but cannot be predicted with certainty",
-      "ex": "The project manager formulated a contingency plan to handle potential supply chain delays."
-    },
-    {
-      "w": "bolster",
-      "ipa": "/ˈbəʊlstər/",
-      "pos": "v.",
-      "cn": "加强 / 提振",
-      "def": "to support, strengthen, or fortify",
-      "ex": "The central bank introduced measures to bolster investor confidence in the domestic economy."
-    },
-    {
-      "w": "disparate",
-      "ipa": "/ˈdɪspərət/",
+      "w": "tenuous",
+      "ipa": "/ˈtenjuəs/",
       "pos": "adj.",
-      "cn": "截然不同的 / 异类的",
-      "def": "essentially different in kind; not allowing comparison",
-      "ex": "The merger combined two disparate corporate cultures into a unified workplace."
-    },
-    {
-      "w": "paramount",
-      "ipa": "/ˈpærəmaʊnt/",
-      "pos": "adj.",
-      "cn": "至关重要的 / 首要的",
-      "def": "more important than anything else; supreme",
-      "ex": "Ensuring data privacy is of paramount importance during system upgrades."
-    },
-    {
-      "w": "culminate",
-      "ipa": "/ˈkʌlmɪneɪt/",
-      "pos": "v.",
-      "cn": "以……告终 / 达到顶点",
-      "def": "to reach a climax or highest point of development",
-      "ex": "Months of negotiations will culminate in the signing of a bilateral trade deal next week."
-    },
-    {
-      "w": "imperative",
-      "ipa": "/ɪmˈperətɪv/",
-      "pos": "adj.",
-      "cn": "迫切的 / 必要的",
-      "def": "of vital importance; crucial or essential",
-      "ex": "It is imperative that regional businesses adopt sustainable operating practices."
+      "cn": "脆弱的，微弱的",
+      "def": "very weak, slight, or uncertain",
+      "ex": "The link between short-term profits and long-term sustainability remains tenuous."
     }
   ],
   "listening": {
-    "source": "CNA Style · Intermediate",
-    "title": "Singapore Expands Active Mobility Networks in Heartlands",
-    "transcript": "Singapore is <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əkˈseləreɪtɪŋ/ (v.) speeding up a process or movement — 加速\">accelerating</span> the expansion of its dedicated cycling paths across suburban <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈhɑːtlændz/ (n.) residential suburban housing estates in Singapore — 邻里/社区居住区\">heartlands</span> to encourage green commuting. Transport authorities announced that over twenty kilometers of new tracks will be completed by the end of the year. While residents welcome the improved <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˌkɒnekˈtɪvəti/ (n.) the degree to which different places or systems are connected — 连通性/便利度\">connectivity</span>, some express concerns regarding safety on shared pedestrian footpaths."
+    "source": "CNA style · Intermediate",
+    "title": "Singapore Expands Green Transport Infrastructure",
+    "transcript": "Singapore is stepping up efforts to green its transport network by introducing more electric buses across major housing estates. Transport officials emphasized that switching to electric vehicles will significantly reduce urban carbon <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈmɪʃnz/ (n.) pollutants released into the air — 排放物\">emissions</span> over the next decade. <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/kəˈmjuːtəz/ (n.) people who travel regularly between home and work — 通勤者\">commuters</span> have generally welcomed the quiet operation and smooth ride of these new fleets. Meanwhile, charging hubs are being built rapidly near public car parks to support wider <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əˈdɒpʃn/ (n.) the act of starting to use something — 采纳，使用\">adoption</span>."
   },
   "economistArticle": {
-    "title": "European banks lack continental scale. Can they bulk up?",
+    "title": "Europe’s banks measure up to America’s better than you might think",
     "paras": [
-      "For decades, European policymakers have dreamed of creating banking powerhouses capable of standing toe-to-toe with Wall Street giants like JPMorgan Chase and Bank of America. Yet, despite a shared currency and a theoretically unified single market, Europe's banking landscape remains stubbornly <span class=\"voc\">fragmented</span> along national lines.",
-      "Recent dealmaking activity suggests that <span class=\"voc\">consolidation</span> is indeed picking up speed, but almost exclusively within domestic borders. Italian and Spanish lenders have bought up smaller domestic rivals to achieve cost synergies and build scale against rising compliance demands and shifting interest rates.",
-      "The <span class=\"voc\">reluctance</span> to venture across borders stems from deep-rooted structural obstacles. <span class=\"gem\">Without a completed European banking union, cross-border mergers remain <span class=\"voc\">fraught</span> with regulatory friction, capital fragmentation, and political interference from national governments eager to preserve local champions.</span>",
-      "As a result, European institutions lack the financial <span class=\"voc\">heft</span> required to <span class=\"voc\">underwrite</span> massive industrial transformations or invest aggressively in cutting-edge digital infrastructure. American rivals, operating in a vast and unified domestic market, continue to pull away in terms of valuation and profitability.",
-      "Until policymakers in Brussels <span class=\"voc\">dismantle</span> national barriers and establish a truly unified deposit insurance scheme, European lenders will struggle to achieve genuine continental scale. For now, domestic consolidation will continue, but true pan-European banking titans remain a distant dream."
+      "For over a decade, European financiers have harboured a persistent sense of inferiority toward their counterparts across the Atlantic. While American titans like JPMorgan Chase and Goldman Sachs record stellar returns on equity, European lenders have been bogged down by <span class=\"voc\">sluggish</span> economic growth, negative interest rates, and fragmented capital markets. However, a closer look at recent corporate balance sheets suggests that Wall Street envy among European executives may be largely misplaced.",
+      "Driven by rising interest rates and prudent risk management, top-tier European banks are posting their highest profitability in fifteen years. Institutions such as BNP Paribas, UBS, and Banco Santander have quietly overhauled their operations, shedding underperforming divisions and bolstering core retail and wealth management franchises. Their domestic dominance allows them to capture stable net interest margins without taking on the speculative risks that periodically <span class=\"voc\">rattle</span> Wall Street.",
+      "Critics frequently point out that European investment banking has surrendered market share to American heavyweights. Yet this narrative overlooks the structural advantages of Europe's universal banking model. By focusing heavily on stable regional client networks rather than volatile trading desks, European firms enjoy smoother earnings trajectories. Furthermore, <span class=\"voc\">stringent</span> regulatory capital requirements imposed after the sovereign debt crisis have ultimately rendered European balance sheets remarkably <span class=\"voc\">resilient</span>.",
+      "Capital returns to shareholders provide further evidence of this understated strength. Many European banks are currently returning unprecedented volumes of cash through dividends and share buybacks, boasting dividend yields that <span class=\"voc\">outpace</span> their American rivals. <span class=\"gem\">Investors seeking reliable income rather than high-octane growth are increasingly turning back to European financial equities, recognizing that steady performance can trump spectacular volatility.</span>",
+      "To be sure, deep structural hurdles remain, including the lack of a fully integrated European banking union. Nevertheless, the notion that European banking is hopelessly uncompetitive is rapidly becoming outdated. <span class=\"gem\">As global financial markets navigate economic uncertainty, Europe’s cautious, cash-generative banking titans are proving that steady discipline can rival Wall Street’s <span class=\"voc\">bravado</span>.</span>"
     ],
-    "cn": "数十年来，欧洲政策制定者一直梦想着创建能够与摩根大通和美国银行等华尔街巨头抗衡的银行业巨无霸。然而，尽管拥有统一的货币和理论上的单一市场，欧洲的银行业格局仍然顽固地按国家界限保持割裂。\n\n近期的大宗交易表明，行业整合确实在加速，但几乎完全局限于各自国内市场。意大利和西班牙的银行纷纷收购国内竞争对手，以实现成本协同效应，并在面对日益增长的合规要求和利率波动时扩大规模。\n\n跨国并购的迟疑源于根深蒂固的结构性障碍。在欧洲银行业联盟尚未完全建立的情况下，跨境合并依然充满监管摩擦、资本分割以及本土政府为了保护本国领军企业而进行的政治干预。\n\n结果是，欧洲金融机构缺乏承销大规模工业转型或激进投资前沿数字基础设施所需的财务实力。相比之下，在广阔且统一的国内市场中运营的美国竞争对手，在估值和盈利能力方面继续拉大领先优势。\n\n在布鲁塞尔的政策制定者拆除国家壁垒并建立起真正统一的存款保险计划之前，欧洲借贷机构将难以实现真正的全欧规模。眼下，国内整合仍将继续，但真正的泛欧银行业巨无霸依然是个遥不可及的梦想。",
+    "cn": "十多年来，欧洲金融家对其大西洋彼岸的同行一直怀有一种挥之不去的自卑感。当摩根大通和高盛等美国金融巨头录得出色的净资产收益率时，欧洲借贷机构却深陷经济增长停滞、负利率以及资本市场碎片化的泥潭。然而，仔细审视近期企业资产负债表就会发现，欧洲高管对华尔街的羡慕可能在很大程度上是毫无必要的。\n在利率上升和审慎风险管理的推动下，欧洲顶级银行正录得十五年来的最高盈利能力。法国巴黎银行、瑞银集团和桑坦德银行等机构已悄然对其业务进行了全面改革，剥离了表现佳的部门，并巩固了核心零售及财富管理业务。它们在本土市场的统治地位使其能够在无需承担定期动摇华尔街的投机风险的前提下，获取稳定的净利息收益率。\n批评者经常指出，欧洲投资银行业务已将市场份额拱手让给了美国巨头。然而，这一说法忽视了欧洲全能银行模式的结构性优势。通过重点关注稳定的区域客户网络而非波动巨大的交易部门，欧洲企业拥有更平稳的盈利轨迹。此外，主权债务危机后实施的严格监管资本要求，最终使得欧洲银行的资产负债表具备了极强的韧性。\n向股东的资本回报进一步证明了这种被低估的实力。目前，许多欧洲银行正通过股息和股票回购向股东返还前所未有的现金量，其股息收益率超过了美国对手。寻找可靠收益而非高额增长的投资者正日益重新青睐欧洲金融股票，他们意识到稳健的表现可以胜过剧烈的波动。\n诚然，深层次的结构性障碍依然存在，包括缺乏一个完全一体化的欧洲银行联盟。尽管如此，认为欧洲银行业毫无竞争力且不可救药的观点正在迅速过时。在全球金融市场应对经济不确定性之际，欧洲谨慎且具备现金创收能力的金融巨头正在证明，稳健的纪律可以与华尔街的虚张声势相抗衡。",
     "vocab": [
       {
-        "w": "fragmented",
-        "ipa": "/ˈfræɡmentɪd/",
+        "w": "harbour",
+        "ipa": "/ˈhɑːbə/",
+        "pos": "v.",
+        "mean": "怀有，心怀",
+        "def": "to keep a thought or feeling in mind for a long time",
+        "ex": "European financiers have harboured a persistent sense of inferiority."
+      },
+      {
+        "w": "sluggish",
+        "ipa": "/ˈslʌɡɪʃ/",
         "pos": "adj.",
-        "mean": "割裂的 / 分散的",
-        "def": "broken into separate parts or detached units",
-        "ex": "The European banking market remains highly fragmented compared to North America."
+        "mean": "停滞不前的，缓慢的",
+        "def": "slow-moving or inactive",
+        "ex": "European lenders have been bogged down by sluggish economic growth."
       },
       {
-        "w": "consolidation",
-        "ipa": "/kənˌsɒlɪˈdeɪʃn/",
+        "w": "overhaul",
+        "ipa": "/ˈəʊvəhɔːl/",
+        "pos": "v.",
+        "mean": "全面改革，检修",
+        "def": "to thoroughly examine and repair or renew a system or operation",
+        "ex": "Top European banks have quietly overhauled their operations."
+      },
+      {
+        "w": "bolster",
+        "ipa": "/ˈbəʊlstə/",
+        "pos": "v.",
+        "mean": "加强，巩固",
+        "def": "to support, strengthen, or fortify",
+        "ex": "Banks are bolstering core retail and wealth management franchises."
+      },
+      {
+        "w": "rattle",
+        "ipa": "/ˈræt.əl/",
+        "pos": "v.",
+        "mean": "使紧张，扰乱",
+        "def": "to make someone nervous or disturb stability",
+        "ex": "They avoid speculative risks that periodically rattle Wall Street."
+      },
+      {
+        "w": "trajectory",
+        "ipa": "/trəˈdʒektəri/",
         "pos": "n.",
-        "mean": "兼并整合",
-        "def": "the combining of separate commercial activities into a single unit",
-        "ex": "Domestic consolidation has allowed local banks to reduce operating costs."
+        "mean": "轨迹，发展趋势",
+        "def": "the path or progress followed by a process over time",
+        "ex": "European firms enjoy smoother earnings trajectories."
       },
       {
-        "w": "synergy",
-        "ipa": "/ˈsɪnədʒi/",
-        "pos": "n.",
-        "mean": "协同效应",
-        "def": "the combined power of a group of things when they work together that is greater than the total power achieved by each working separately",
-        "ex": "The executive team expects significant cost synergies from the proposed merger."
-      },
-      {
-        "w": "reluctance",
-        "ipa": "/rɪˈlʌktəns/",
-        "pos": "n.",
-        "mean": "不情愿 / 迟疑",
-        "def": "unwillingness or disinclination to do something",
-        "ex": "Investors showed reluctance to commit capital to high-risk international ventures."
-      },
-      {
-        "w": "fraught",
-        "ipa": "/frɔːt/",
+        "w": "stringent",
+        "ipa": "/ˈstrɪndʒənt/",
         "pos": "adj.",
-        "mean": "充满（困难/风险）的",
-        "def": "filled with or likely to result in something undesirable",
-        "ex": "Cross-border expansion is fraught with complex regulatory hurdles."
+        "mean": "严格的，严厉的",
+        "def": "strict, precise, and exacting",
+        "ex": "Stringent regulatory capital requirements were imposed after the crisis."
       },
       {
-        "w": "heft",
-        "ipa": "/heft/",
+        "w": "resilient",
+        "ipa": "/rɪˈzɪliənt/",
+        "pos": "adj.",
+        "mean": "有韧性的，抗挫折的",
+        "def": "able to withstand or recover quickly from difficult conditions",
+        "ex": "Regulations have rendered European balance sheets remarkably resilient."
+      },
+      {
+        "w": "outpace",
+        "ipa": "/ˌaʊtˈpeɪs/",
+        "pos": "v.",
+        "mean": "超过，胜过",
+        "def": "to go faster or achieve more than a competitor",
+        "ex": "They boast dividend yields that outpace their American rivals."
+      },
+      {
+        "w": "bravado",
+        "ipa": "/brəˈvɑːdəʊ/",
         "pos": "n.",
-        "mean": "重量 / 影响力和实力",
-        "def": "weight, importance, or influence in a particular setting",
-        "ex": "Regional banks often lack the financial heft needed to compete with international institutions."
-      },
-      {
-        "w": "underwrite",
-        "ipa": "/ˌʌndəˈraɪt/",
-        "pos": "v.",
-        "mean": "承销 / 担保资金",
-        "def": "to accept financial responsibility for something, such as issuing new stock or loans",
-        "ex": "Major financial institutions were chosen to underwrite the sovereign bond issue."
-      },
-      {
-        "w": "dismantle",
-        "ipa": "/dɪsˈmæntl/",
-        "pos": "v.",
-        "mean": "拆除 / 消除",
-        "def": "to take apart or gradually eliminate a system or structure",
-        "ex": "Governments must dismantle trade barriers to foster regional economic growth."
-      },
-      {
-        "w": "proliferate",
-        "ipa": "/prəˈlɪfəreɪt/",
-        "pos": "v.",
-        "mean": "激增 / 扩散",
-        "def": "to increase rapidly in numbers; multiply",
-        "ex": "Fintech startups continue to proliferate across the Southeast Asian market."
-      },
-      {
-        "w": "titan",
-        "ipa": "/ˈtaɪtn/",
-        "pos": "n.",
-        "mean": "巨头 / 领军者",
-        "def": "a person or organisation of exceptional size, strength, or power",
-        "ex": "The technology titan reported record quarterly revenues despite macroeconomic headwinds."
+        "mean": "虚张声势，盲目自负",
+        "def": "a bold manner or show of bravery intended to impress",
+        "ex": "Europe’s steady discipline can rival Wall Street’s bravado."
       }
     ],
     "gems": [
       {
-        "s": "Without a completed European banking union, cross-border mergers remain fraught with regulatory friction, capital fragmentation, and political interference from national governments eager to preserve local champions.",
-        "why": "This sentence employs a effective three-part parallel noun-phrase list to convey multi-faceted systemic obstacles smoothly. 本句使用了出色的三重平行名词短语结构，流畅地罗列出多方面的系统性障碍。"
+        "s": "Investors seeking reliable income rather than high-octane growth are increasingly turning back to European financial equities, recognizing that steady performance can trump spectacular volatility.",
+        "why": "This sentence contrasts two investment philosophies using vivid paired descriptors ('high-octane growth' vs 'steady performance', 'reliable income' vs 'spectacular volatility') linked by the active verb 'trump'. 本句通过使用生动的对比词组（“高额增长”对比“稳健表现”，“可靠收益”对比“剧烈波动”），并借由动词“trump（胜过）”将两者链接，清晰有力地传达了投资理念的转换。"
+      },
+      {
+        "s": "As global financial markets navigate economic uncertainty, Europe’s cautious, cash-generative banking titans are proving that steady discipline can rival Wall Street’s bravado.",
+        "why": "The sentence uses contrasting characterizations ('cautious, cash-generative' vs 'Wall Street's bravado') to craft a compelling concluding thesis. 句子通过鲜明的性格特质对比（“谨慎且具现金创收能力”对比“华尔街的虚张声势”），总结提炼出令人信服的结尾论点。"
       }
     ]
   }
