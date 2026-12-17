@@ -1,360 +1,70 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T11:48:56.868098+00:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T06:12:09.458192+00:00",
   "economist": {
-    "headline": "Europe’s banks measure up to America’s better than you might think",
-    "teaser": "Their Wall St envy is misplaced",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+    "headline": "How the Grinch stole China’s consumer spending",
+    "teaser": "A crackdown on fun is hurting the economy",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
     "vocab": [
       {
-        "word": "measure",
-        "phonetic": "/ˈmɛʒə/",
-        "def": "A prescribed quantity or extent."
+        "word": "consumer",
+        "phonetic": "/kənˈsjuːmə/",
+        "def": "One who, or that which, consumes."
       },
       {
-        "word": "misplaced",
-        "phonetic": "",
-        "def": "To put something somewhere and then forget its location; to mislay"
+        "word": "spending",
+        "phonetic": "/ˈspɛndɪŋ/",
+        "def": "Present participle of spend, expenditure."
       }
     ]
   },
   "st": {
-    "headline": "Waste management firm wins just $1,000 after suing ex-manager over alleged poaching of hotel clients",
-    "teaser": "Ex-staff kept copies of his employer's quotations, contracts and invoices after joining a rival firm",
-    "url": "https://www.straitstimes.com/business/waste-management-firm-wins-just-1000-after-suing-ex-manager-over-alleged-poaching-of-hotel-clients",
+    "headline": "DBS falls under $60 per share, all three local banks slide",
+    "teaser": "Shares of all three local banks have been in a sustained decline since November.",
+    "url": "https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide",
     "fullText": [
-      "SINGAPORE – A waste management company that accused its former manager of taking confidential business information to a competitor won only $1,000 in damages after failing to prove that he had used the information to poach four hotel clients.",
-      "Klerra had sued Danny Chew See Cheong, who worked as its sustainability specialist and business operations manager from January to July 2024.",
-      "He joined rival waste management company BNL Waste Management as a business development manager on Aug 1, 2024, just days after leaving Klerra.",
-      "Klerra alleged that Chew had downloaded or copied its customer information, pricing arrangements, service contract expiry dates and business strategies onto his personal storage device without permission.",
-      "It also accused him of using the information to help BNL win the business of four hotels – voco Orchard Singapore, Holiday Inn Singapore Orchard City Centre, InterContinental Singapore and Holiday Inn Express Singapore Clarke Quay.",
-      "Among other things, Klerra alleged that Chew had undercut its prices when preparing competing quotations for the hotels.",
-      "It sought $68,400 in lost profits, as well as injunctions to stop him from using its confidential information or soliciting its customers.",
-      "But in a judgment on Dec 16, District Judge Tay Jingxi found that Klerra had established only one of its claims – that Chew breached his employment contract by retaining copies of certain company documents after leaving.",
-      "The judge found that Chew had downloaded and retained copies of Klerra’s quotations, contracts and invoices on his personal external hard drive.",
-      "Chew had initially denied retaining any of Klerra’s information after leaving. His defence was later amended to say that he had deleted the information either on his last day of employment or sometime before Oct 10, 2024.",
-      "The judge found it probable that he had retained the documents even after starting work at BNL in August that year.",
-      "Under his employment contract with Klerra, departing employees were required to return all documents and materials belonging to the company or its clients and were not allowed to retain copies, including electronic ones.",
-      "Chew argued that the documents were redundant and that Klerra’s human resources personnel had not reminded him to delete them during the exit process.",
-      "But the judge rejected these explanations, saying they did not detract from his contractual obligation.",
-      "The judge added: “Any subsequent deletion of the documents only affects the period of the breach. It does not retrospectively cure it.”",
-      "However, the judge found that Klerra had failed to establish that the documents Chew retained necessarily qualified as confidential information.",
-      "The judge found that only Klerra’s customer pricing structures and the expiry dates of its service agreements could be considered confidential.",
-      "Such pricing information was commercially sensitive and could give competitors an advantage by allowing them to undercut Klerra, the judge said.",
-      "But the company still had to prove that Chew had subsequently used the information without authorisation to its detriment.",
-      "The judge found evidence of unauthorised use in relation to voco Orchard.",
-      "In particular, BNL’s quotation to the hotel contained “telling similarities” to Klerra’s earlier quotation, including the wording and presentation.",
-      "Chew had claimed that the wording was a standard format used by waste management companies.",
-      "But the judge did not find this explanation credible, noting that he had himself acknowledged that different companies had their own ways of describing and presenting their services.",
-      "The judge found that Chew had more likely than not prepared BNL’s quotation with reference to Klerra’s earlier one.",
-      "However, Klerra failed to prove that this misuse caused it to lose the hotel’s business.",
-      "The hotel had initially rejected BNL’s quotation because its prices were “not much different” from Klerra’s. It eventually accepted BNL’s offer only after negotiating a further reduction in the monthly fee, from $5,450 to $5,300.",
-      "The judge said there was insufficient evidence to conclude that the hotel would have renewed its contract with Klerra if Chew had not misused the information.",
-      "In relation to Holiday Inn Singapore Orchard City Centre, Klerra alleged that Chew had used his knowledge of its monthly service fee of $5,800 to prepare BNL’s competing quotation.",
-      "BNL had offered a discounted monthly fee of $5,568 at the hotel’s request, but the judge said that it cannot be inferred from the lower price alone that Chew had used his knowledge of Klerra’s pricing information to undercut his former employer and win the contract for BNL.",
-      "For InterContinental Singapore, the judge found that while Chew knew Klerra’s pricing arrangements and contract expiry date, there was no evidence that he had used this information to secure the hotel’s contract for BNL."
+      "SINGAPORE - DBS opened below $60 per share for the first time since May 2026 on Dec 17, as all three local banks extended their sell-off.",
+      "DBS opened at $59.90 on Dec 17, and slipped as low as $58.96 during morning trading.",
+      "At noon, it was down 2.35% compared with Dec 16’s closing price, to $59.37.",
+      "Meanwhile, OCBC opened at $24.96 and was down 2.22% at noon , to $24.20.",
+      "UOB also opened lower at $33.44 and was down 1.94% at noon, to $33.34 .",
+      "Shares of all three local banks have been in a sustained decline since November.",
+      "Part of the reason for the decline was the market’s anticipation of interest rate hikes by the United States Federal Reserve , which met expectations by raising the rate by 25 basis points to a range of 4% to 4.25%.",
+      "Higher interest rates raise the cost of borrowing, which puts pressure on stocks like banks and Real Estate Investment Trusts (REITS).",
+      "Analysts also expect two more rounds of rate hikes in 2027.",
+      "The Straits Times Index, of which the three local banks are its largest constituents, also slipped 1.3% at around 12.30pm on Dec 17, to around 4,693 points .",
+      "Citigroup downgraded DBS shares from “buy” to “neutral”, citing potential risks to earnings from a slowdown in wealth management and weaker loan demand.",
+      "Citi also cut its earnings forecasts for DBS and lowered its target price to $63, from its previous $78.",
+      "On Dec 17, brokerage CLSA also adjusted its price target downward for DBS to $71 from $75.",
+      "Earlier on Dec 14, Macquarie adjusted DBS’ price target to $71.26."
     ]
   },
   "cna": {
-    "headline": "Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study",
-    "teaser": "A new study from A*STAR GIS, NUS and Cancer Research Malaysia shows that most women aged 40 to 49 could potentially defer screening or undergo mammograms every two years instead of annually.",
-    "url": "https://www.channelnewsasia.com/singapore/personalised-breast-cancer-screening-fewer-mammograms-6720276",
+    "headline": "China hails US ties after G20 talks, despite tensions",
+    "teaser": "China hails US ties after G20 talks, despite tensions",
+    "url": "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426",
     "fullText": [
-      "SINGAPORE: Women in their forties could potentially undergo fewer mammograms under a personalised approach to breast cancer screening, a Singapore study has found.",
-      "The Agency for Science, Technology and Research Genome Institute of Singapore (A*STAR GIS) said in a media release on Wednesday (Dec 16) that nearly nine in 10 healthy women aged 40 to 49 could potentially defer screening or undergo mammograms every two years instead of annually by having their individual risk assessed.",
-      "This assessment would use genetic information, clinical risk factors and breast imaging findings.",
-      "Breast cancer is the most common cancer among women in Singapore, according to the Singapore Cancer Registry Annual Report 2023, published on Jan 5 this year.",
-      "The report, which presents trends in cancer incidence, mortality and survival from 1968 to 2023, stated that breast cancer was the leading cause of cancer mortality among women from 2019 to 2023.",
-      "It accounts for around 30 per cent of all female cancer diagnoses, and one in 12 women will develop breast cancer in her lifetime.",
-      "Singapore currently recommends annual mammography for women aged 40 to 49, but breast cancer risk varies substantially within the age group.",
-      "The media release said that many younger women also tend to have denser breast tissue, which can resemble cancer on a mammogram, making scans harder to read and potentially leading to false alarms, repeat visits and unnecessary biopsies.",
-      "Most breast cancer risk models and screening frameworks have been developed using predominantly European populations, the press release said.",
-      "\"The study is among the largest prospective evaluations of risk-based breast cancer screening in Asian women and provides important evidence supporting the development of population-specific precision screening strategies,\" it added.",
-      "For the study, data from 9,761 women in Singapore and Malaysia were analysed by researchers from A*STAR GIS in collaboration with the National University of Singapore's (NUS) Yong Loo Lin School of Medicine, and Cancer Research Malaysia.",
-      "The study was published in medical journal, BMC Medicine, on Oct 30, 2026.",
-      "The approach combines polygenic risk scoring - an assessment of hundreds of common genetic variants associated with breast cancer - with clinical risk factors and breast imaging insights.",
-      "Taken together, the measures provide a more comprehensive assessment of each woman's likelihood of developing breast cancer, the press release said.",
-      "The study found that nearly 87 per cent of healthy women aged 40 to 49 could potentially move away from annual mammograms under a personalised, risk-based screening approach.",
-      "Based on their individual risk profiles, more than 38 per cent could potentially defer screening while close to 48 per cent could undergo mammograms every two years instead of annually.",
-      "Combining genetic information with clinical risk factors improved the identification of women with breast cancer.",
-      "Among women aged 40 to 49 in two independent breast cancer cohorts from Singapore and Malaysia, the combined approach identified around 69 per cent of breast cancer cases, compared with around 54 per cent using genetic risk scores alone.",
-      "While the findings were encouraging, the study also identified limitations in existing breast cancer risk prediction models, the press release said.",
-      "The risk-based model did not identify all women who went on to develop breast cancer.",
-      "Of the 41 women who were diagnosed with breast cancer during follow up, the risk-based model classified 35 as eligible for screening, and six as lower risk.",
-      "Three of these six cases occurred in women under 40, who would not be invited for screening under the current age-based rules.",
-      "Cancers not identified by genetic risk scores alone were more likely to exhibit features associated with aggressive disease, including larger tumours and cancers associated with rare, harmful inherited changes in known breast cancer genes.",
-      "The risk models used in the study did not capture these rarer genetic causes, highlighting the need for additional approaches to identify women at risk, the press release stated.",
-      "While the study examined common genetic markers associated with breast cancer risk, future approaches may benefit from whole-genome sequencing, which could potentially identify rare inherited genetic variants that the study's risk models did not detect, it added.",
-      "Dr Li Jingmei, the principal scientist at A*STAR GIS and corresponding author of the study, said findings showed that breast cancer risk is not determined by age alone.",
-      "\"By combining genetic information with established clinical risk factors, we can move towards a more precise and personalised screening strategy that better reflects the actual risk faced by each woman,\" she said.",
-      "Associate Professor Mikael Hartman, the clinical principal investigator of the study and Josephine Tan, professor in breast cancer genomics at NUS Medicine, said improving the accuracy of breast cancer risk prediction would help identify women who need earlier or more intensive screening."
+      "BEIJING: China's top diplomat has hailed \"significant progress\" in relations with the United States, despite unresolved clashes over trade and critical technologies after a presidential meeting at the G20 summit in Miami .",
+      "Trade ties have been tumultuous between the world's two biggest economies in Donald Trump's second term, and a truce is due to expire in January just as possible new US curbs on chip exports and Chinese cars loom.",
+      "The fourth face-to-face talks this year between the US president and Chinese counterpart Xi Jinping \"sent a positive signal\" about bilateral ties, China's Foreign Minister Wang Yi said, according to comments published by the ministry late on Wednesday (Dec 16).",
+      "The leaders' latest meeting \"brought more confidence and hope to a turbulent world\", concluding a year of diplomatic exchanges in which \"China-US relations have made significant progress\", Wang said.",
+      "With the next expiry for that truce looming on Jan 10, Trump said before the G20 summit that another extension would be granted, allowing time for further negotiations.",
+      "However, Wang's lengthy comments on the Chinese foreign ministry website made no mention of the cessation of hostilities being prolonged.",
+      "Xi and Trump \"agreed to maintain consultations through economic and trade channels, address their respective legitimate concerns and expand the list of mutually beneficial cooperation, including cooperation in the semiconductor field\", Wang said.",
+      "Semiconductors have represented a major sticking point in recent years, with Washington seeking to restrict China's access to the most advanced US artificial intelligence chips .",
+      "After the scandal that has engulfed Nvidia CEO Jensen Huang, which involved his affair with a woman accused of spying for China, US authorities have sought to close gaps in their export curbs.",
+      "US Representative John Moolenaar, a prominent critic of Beijing, said in a letter on Sunday to Commerce Secretary Howard Lutnick that Congress was looking at legislation that would restrict China's remote access to US-based AI data centres.",
+      "In another blow to China, the Senate on Wednesday passed a sweeping ban on Chinese vehicles from being imported or sold in the United States.",
+      "The Bill still needs to be approved by the House of Representatives and signed by Trump in order to become law.",
+      "Lower-cost Chinese electric vehicles are increasingly popular in foreign markets, but they face a steep 100-per cent tariff in the United States that effectively blocks their sale in the country.",
+      "The foreign ministry statement also said that after Xi's talks with European leaders at the G20 that \"cooperation between China and Europe outweighs competition, and that consensus outweighs differences\".",
+      "Xi \"stressed that temporary difficulties and contradictions will not hinder the overall trend of China-EU relations moving forward\", the statement said.",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
     ]
   },
   "mom": {
     "headline": "New Pop-Up Spaces and Pilots to Give Migrant Community More Places to Connect and Learn on Rest Days",
     "teaser": "Migrant workers and migrant domestic workers will soon have more places to socialise, learn and pursue their interests outside of work, as part of MOM's ongoing efforts with community partners to support their well-being. Acting Minister for Manpower Jasmin Lau announced these initiatives at the International Migrants ",
     "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1213-new-pop-up-spaces-and-pilots-to-give-migrant-community-more-places-to-connect-and-learn"
-  },
-  "lifeVocab": [
-    {
-      "en": "registration fee",
-      "cn": "挂号费",
-      "def": "The charge required when signing up for a medical consultation.",
-      "ex": "Please pay the registration fee at the counter before seeing the doctor.",
-      "emoji": "🏥"
-    },
-    {
-      "en": "medical certificate",
-      "cn": "病假条 (MC)",
-      "def": "An official document issued by a doctor certifying illness.",
-      "ex": "The doctor gave me a two-day medical certificate so I could rest at home.",
-      "emoji": "📄"
-    },
-    {
-      "en": "dosage",
-      "cn": "剂量",
-      "def": "The measured amount of medicine to be taken at one time.",
-      "ex": "Make sure to follow the correct dosage indicated on the pill bottle.",
-      "emoji": "💊"
-    },
-    {
-      "en": "symptom",
-      "cn": "症状",
-      "def": "A physical or mental feature indicating a condition of disease.",
-      "ex": "Fever and a sore throat are common symptoms of a viral infection.",
-      "emoji": "🤒"
-    },
-    {
-      "en": "polyclinic",
-      "cn": "综合诊所",
-      "def": "A community health center offering subsidized medical care in Singapore.",
-      "ex": "I made an online appointment to see a general practitioner at the polyclinic.",
-      "emoji": "🏥"
-    },
-    {
-      "en": "drowsy",
-      "cn": "昏昏欲睡的",
-      "def": "Feeling sleepy or lethargic, often as a side effect of medication.",
-      "ex": "This medicine might make you feel drowsy, so avoid driving after taking it.",
-      "emoji": "😴"
-    },
-    {
-      "en": "consultation",
-      "cn": "问诊 / 咨询",
-      "def": "A formal meeting with a medical expert for advice or treatment.",
-      "ex": "The doctor answered all my health concerns during the medical consultation.",
-      "emoji": "🩺"
-    },
-    {
-      "en": "chronic condition",
-      "cn": "慢性病",
-      "def": "A long-term health issue that requires ongoing medical care.",
-      "ex": "Regular health check-ups help manage chronic conditions like high blood pressure.",
-      "emoji": "🩺"
-    },
-    {
-      "en": "pharmacy",
-      "cn": "药房",
-      "def": "A place where prescription drugs are dispensed and sold.",
-      "ex": "I picked up my prescription from the hospital pharmacy after the checkup.",
-      "emoji": "💊"
-    },
-    {
-      "en": "referral letter",
-      "cn": "转诊信",
-      "def": "A letter from a doctor directing a patient to a specialist.",
-      "ex": "You need a referral letter from your GP to visit a specialist at the public hospital.",
-      "emoji": "✉️"
-    }
-  ],
-  "levelVocab": [
-    {
-      "w": "subvert",
-      "ipa": "/səbˈvɜːt/",
-      "pos": "v.",
-      "cn": "颠覆，破坏",
-      "def": "to undermine the power and authority of an established system",
-      "ex": "The new digital platform threatens to subvert traditional banking practices."
-    },
-    {
-      "w": "equanimity",
-      "ipa": "/ˌekwəˈnɪməti/",
-      "pos": "n.",
-      "cn": "平静，镇定",
-      "def": "mental calmness and composure, especially in a difficult situation",
-      "ex": "She handled the sudden corporate crisis with remarkable equanimity."
-    },
-    {
-      "w": "obfuscate",
-      "ipa": "/ˈɒbfəskeɪt/",
-      "pos": "v.",
-      "cn": "混淆，使困惑",
-      "def": "to deliberately make something unclear or difficult to understand",
-      "ex": "The financial report was written in technical jargon designed to obfuscate losses."
-    },
-    {
-      "w": "contingent",
-      "ipa": "/kənˈtɪndʒənt/",
-      "pos": "adj.",
-      "cn": "依条件而定的",
-      "def": "dependent on certain circumstances or conditions occurring",
-      "ex": "The completion of the acquisition deal is contingent upon regulatory approval."
-    },
-    {
-      "w": "imperative",
-      "ipa": "/ɪmˈperətɪv/",
-      "pos": "n.",
-      "cn": "迫切之事，必要任务",
-      "def": "an essential or urgent thing or duty",
-      "ex": "Improving supply chain efficiency has become a strategic imperative for the firm."
-    },
-    {
-      "w": "salient",
-      "ipa": "/ˈseɪliənt/",
-      "pos": "adj.",
-      "cn": "显著的，突出的",
-      "def": "most noticeable or important",
-      "ex": "The consultant highlighted the salient points of the market research study."
-    },
-    {
-      "w": "acquiesce",
-      "ipa": "/ˌækwiˈes/",
-      "pos": "v.",
-      "cn": "默许，随顺",
-      "def": "to accept something reluctantly but without protest",
-      "ex": "Management decided to acquiesce to the auditors' recommendations."
-    },
-    {
-      "w": "concur",
-      "ipa": "/kənˈkɜːr/",
-      "pos": "v.",
-      "cn": "同意，赞同",
-      "def": "to agree with an opinion or decision",
-      "ex": "The board members unanimously concurred with the chief executive's plan."
-    },
-    {
-      "w": "coalesce",
-      "ipa": "/ˌkəʊəˈles/",
-      "pos": "v.",
-      "cn": "联合，合并",
-      "def": "to come together to form one mass or whole",
-      "ex": "Several tech startups coalesced to form a strong regional enterprise."
-    },
-    {
-      "w": "tenuous",
-      "ipa": "/ˈtenjuəs/",
-      "pos": "adj.",
-      "cn": "脆弱的，微弱的",
-      "def": "very weak, slight, or uncertain",
-      "ex": "The link between short-term profits and long-term sustainability remains tenuous."
-    }
-  ],
-  "listening": {
-    "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Green Transport Infrastructure",
-    "transcript": "Singapore is stepping up efforts to green its transport network by introducing more electric buses across major housing estates. Transport officials emphasized that switching to electric vehicles will significantly reduce urban carbon <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈmɪʃnz/ (n.) pollutants released into the air — 排放物\">emissions</span> over the next decade. <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/kəˈmjuːtəz/ (n.) people who travel regularly between home and work — 通勤者\">commuters</span> have generally welcomed the quiet operation and smooth ride of these new fleets. Meanwhile, charging hubs are being built rapidly near public car parks to support wider <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əˈdɒpʃn/ (n.) the act of starting to use something — 采纳，使用\">adoption</span>."
-  },
-  "economistArticle": {
-    "title": "Europe’s banks measure up to America’s better than you might think",
-    "paras": [
-      "For over a decade, European financiers have harboured a persistent sense of inferiority toward their counterparts across the Atlantic. While American titans like JPMorgan Chase and Goldman Sachs record stellar returns on equity, European lenders have been bogged down by <span class=\"voc\">sluggish</span> economic growth, negative interest rates, and fragmented capital markets. However, a closer look at recent corporate balance sheets suggests that Wall Street envy among European executives may be largely misplaced.",
-      "Driven by rising interest rates and prudent risk management, top-tier European banks are posting their highest profitability in fifteen years. Institutions such as BNP Paribas, UBS, and Banco Santander have quietly overhauled their operations, shedding underperforming divisions and bolstering core retail and wealth management franchises. Their domestic dominance allows them to capture stable net interest margins without taking on the speculative risks that periodically <span class=\"voc\">rattle</span> Wall Street.",
-      "Critics frequently point out that European investment banking has surrendered market share to American heavyweights. Yet this narrative overlooks the structural advantages of Europe's universal banking model. By focusing heavily on stable regional client networks rather than volatile trading desks, European firms enjoy smoother earnings trajectories. Furthermore, <span class=\"voc\">stringent</span> regulatory capital requirements imposed after the sovereign debt crisis have ultimately rendered European balance sheets remarkably <span class=\"voc\">resilient</span>.",
-      "Capital returns to shareholders provide further evidence of this understated strength. Many European banks are currently returning unprecedented volumes of cash through dividends and share buybacks, boasting dividend yields that <span class=\"voc\">outpace</span> their American rivals. <span class=\"gem\">Investors seeking reliable income rather than high-octane growth are increasingly turning back to European financial equities, recognizing that steady performance can trump spectacular volatility.</span>",
-      "To be sure, deep structural hurdles remain, including the lack of a fully integrated European banking union. Nevertheless, the notion that European banking is hopelessly uncompetitive is rapidly becoming outdated. <span class=\"gem\">As global financial markets navigate economic uncertainty, Europe’s cautious, cash-generative banking titans are proving that steady discipline can rival Wall Street’s <span class=\"voc\">bravado</span>.</span>"
-    ],
-    "cn": "十多年来，欧洲金融家对其大西洋彼岸的同行一直怀有一种挥之不去的自卑感。当摩根大通和高盛等美国金融巨头录得出色的净资产收益率时，欧洲借贷机构却深陷经济增长停滞、负利率以及资本市场碎片化的泥潭。然而，仔细审视近期企业资产负债表就会发现，欧洲高管对华尔街的羡慕可能在很大程度上是毫无必要的。\n在利率上升和审慎风险管理的推动下，欧洲顶级银行正录得十五年来的最高盈利能力。法国巴黎银行、瑞银集团和桑坦德银行等机构已悄然对其业务进行了全面改革，剥离了表现佳的部门，并巩固了核心零售及财富管理业务。它们在本土市场的统治地位使其能够在无需承担定期动摇华尔街的投机风险的前提下，获取稳定的净利息收益率。\n批评者经常指出，欧洲投资银行业务已将市场份额拱手让给了美国巨头。然而，这一说法忽视了欧洲全能银行模式的结构性优势。通过重点关注稳定的区域客户网络而非波动巨大的交易部门，欧洲企业拥有更平稳的盈利轨迹。此外，主权债务危机后实施的严格监管资本要求，最终使得欧洲银行的资产负债表具备了极强的韧性。\n向股东的资本回报进一步证明了这种被低估的实力。目前，许多欧洲银行正通过股息和股票回购向股东返还前所未有的现金量，其股息收益率超过了美国对手。寻找可靠收益而非高额增长的投资者正日益重新青睐欧洲金融股票，他们意识到稳健的表现可以胜过剧烈的波动。\n诚然，深层次的结构性障碍依然存在，包括缺乏一个完全一体化的欧洲银行联盟。尽管如此，认为欧洲银行业毫无竞争力且不可救药的观点正在迅速过时。在全球金融市场应对经济不确定性之际，欧洲谨慎且具备现金创收能力的金融巨头正在证明，稳健的纪律可以与华尔街的虚张声势相抗衡。",
-    "vocab": [
-      {
-        "w": "harbour",
-        "ipa": "/ˈhɑːbə/",
-        "pos": "v.",
-        "mean": "怀有，心怀",
-        "def": "to keep a thought or feeling in mind for a long time",
-        "ex": "European financiers have harboured a persistent sense of inferiority."
-      },
-      {
-        "w": "sluggish",
-        "ipa": "/ˈslʌɡɪʃ/",
-        "pos": "adj.",
-        "mean": "停滞不前的，缓慢的",
-        "def": "slow-moving or inactive",
-        "ex": "European lenders have been bogged down by sluggish economic growth."
-      },
-      {
-        "w": "overhaul",
-        "ipa": "/ˈəʊvəhɔːl/",
-        "pos": "v.",
-        "mean": "全面改革，检修",
-        "def": "to thoroughly examine and repair or renew a system or operation",
-        "ex": "Top European banks have quietly overhauled their operations."
-      },
-      {
-        "w": "bolster",
-        "ipa": "/ˈbəʊlstə/",
-        "pos": "v.",
-        "mean": "加强，巩固",
-        "def": "to support, strengthen, or fortify",
-        "ex": "Banks are bolstering core retail and wealth management franchises."
-      },
-      {
-        "w": "rattle",
-        "ipa": "/ˈræt.əl/",
-        "pos": "v.",
-        "mean": "使紧张，扰乱",
-        "def": "to make someone nervous or disturb stability",
-        "ex": "They avoid speculative risks that periodically rattle Wall Street."
-      },
-      {
-        "w": "trajectory",
-        "ipa": "/trəˈdʒektəri/",
-        "pos": "n.",
-        "mean": "轨迹，发展趋势",
-        "def": "the path or progress followed by a process over time",
-        "ex": "European firms enjoy smoother earnings trajectories."
-      },
-      {
-        "w": "stringent",
-        "ipa": "/ˈstrɪndʒənt/",
-        "pos": "adj.",
-        "mean": "严格的，严厉的",
-        "def": "strict, precise, and exacting",
-        "ex": "Stringent regulatory capital requirements were imposed after the crisis."
-      },
-      {
-        "w": "resilient",
-        "ipa": "/rɪˈzɪliənt/",
-        "pos": "adj.",
-        "mean": "有韧性的，抗挫折的",
-        "def": "able to withstand or recover quickly from difficult conditions",
-        "ex": "Regulations have rendered European balance sheets remarkably resilient."
-      },
-      {
-        "w": "outpace",
-        "ipa": "/ˌaʊtˈpeɪs/",
-        "pos": "v.",
-        "mean": "超过，胜过",
-        "def": "to go faster or achieve more than a competitor",
-        "ex": "They boast dividend yields that outpace their American rivals."
-      },
-      {
-        "w": "bravado",
-        "ipa": "/brəˈvɑːdəʊ/",
-        "pos": "n.",
-        "mean": "虚张声势，盲目自负",
-        "def": "a bold manner or show of bravery intended to impress",
-        "ex": "Europe’s steady discipline can rival Wall Street’s bravado."
-      }
-    ],
-    "gems": [
-      {
-        "s": "Investors seeking reliable income rather than high-octane growth are increasingly turning back to European financial equities, recognizing that steady performance can trump spectacular volatility.",
-        "why": "This sentence contrasts two investment philosophies using vivid paired descriptors ('high-octane growth' vs 'steady performance', 'reliable income' vs 'spectacular volatility') linked by the active verb 'trump'. 本句通过使用生动的对比词组（“高额增长”对比“稳健表现”，“可靠收益”对比“剧烈波动”），并借由动词“trump（胜过）”将两者链接，清晰有力地传达了投资理念的转换。"
-      },
-      {
-        "s": "As global financial markets navigate economic uncertainty, Europe’s cautious, cash-generative banking titans are proving that steady discipline can rival Wall Street’s bravado.",
-        "why": "The sentence uses contrasting characterizations ('cautious, cash-generative' vs 'Wall Street's bravado') to craft a compelling concluding thesis. 句子通过鲜明的性格特质对比（“谨慎且具现金创收能力”对比“华尔街的虚张声势”），总结提炼出令人信服的结尾论点。"
-      }
-    ]
   }
 }
