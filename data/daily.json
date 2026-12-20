@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:29:14.359188+00:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:21:37.613941+00:00",
   "economist": {
     "headline": "AI will redraw the boundaries of companies",
     "teaser": "But how, exactly?",
@@ -19,45 +19,60 @@
     ]
   },
   "st": {
-    "headline": "Stocks close higher for third day, but Micron weighs on chip rally",
-    "teaser": "The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63.",
-    "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+    "headline": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+    "teaser": "Chinese homegrown brands have become increasingly powerful draws for shoppers.",
+    "url": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
     "fullText": [
-      "NEW YORK - US stocks closed higher to extend their rally for a third straight day on Dec 18, led in part by gains in consumer discretionary stocks, although Micron Technology’s warning about demand headwinds blunted the recent surge in semiconductor stocks.",
-      "After the closing bell on Dec 17, Micron Technology reported first-quarter earnings that topped estimates, but flagged challenges from US export controls, weakness in China and stricter data-centre regulations. The chipmaker slumped 6.2% and weighed on the Philadelphia semiconductor index, which eked out a gain of 0.1% on the day.",
-      "The chip index had surged 15.2% over the prior two sessions, its largest two-day percentage gain since November 2002, as part of a broader market rally as investors jumped in to snap up stocks that have been beaten down during a two-month selloff.",
-      "“It’s all oversold... other things, sort of the non-AI things, a lot of these things have absolutely collapsed,” said Stephen Massocca, senior vice president at Wedbush Securities in San Francisco.",
-      "“So all of that stuff is bouncing as well because it just got very oversold, and quite frankly, is incredibly cheap.”",
-      "Massocca said a slowing in tax-loss selling, a strategy of selling investments at a loss to reduce tax payments, was also contributing to the rally.",
-      "The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63, the S&P 500 gained 104.73 points, or 1.46%, to 7,301.33 and the Nasdaq Composite gained 468.00 points, or 1.92%, to 24,888.18.",
-      "The S&P jumped 5.9% over the past three sessions while the Nasdaq rallied 7.7%, the biggest three-day percentage gains for each since late April 2025.",
-      "For the week, the S&P 500 gained 3.33%, the Nasdaq rose 5.51% and the Dow climbed 1.19%. The Dow and S&P 500 recorded their first weekly rise in three weeks.",
-      "Even with the drag from Micron, the S&P 500 information technology index still rose more than 1%, buoyed by gains in Microsoft and Apple.",
-      "Each of the 11 major S&P 500 sectors was higher on the day, with the consumer discretionary index up 2.1% as one of the biggest percentage gainers, as Carnival Corp surged 6.5% following the cruise operator’s quarterly results.",
-      "AI bellwether Nvidia erased early declines and closed higher, a day after recording its biggest one-day percentage gain since Nov 23, when Jensen Huang returned as the company’s CEO.",
-      "Heightened scrutiny over Nvidia’s export controls after revelations of Huang’s affair with a tech executive suspected of links to Chinese intelligence, and concerns over debt-funded AI spending and higher interest rates have pressured the chip sector lately.",
-      "Volatility from Dec 18’s quarterly “triple witching,” the simultaneous expiration of stock options, stock index options and index futures, did not appear to affect markets heading into the closing bell.",
-      "This year’s options expiration is the largest on record. Options contracts tied to roughly US$8.3 trillion (S$10.8 trillion) in equities expired at the end of the session, according to data from Asym Research, and led to a surge in trading volumes.",
-      "Volume on US exchanges was 26.99 billion shares, compared with the 20.23 billion average for the full session over the last 20 trading days.",
-      "The CBOE volatility index recorded a third straight daily decline to end at 17.39, its lowest close since Nov 4.",
-      "Markets are still pricing in more rate hikes from the Federal Reserve in 2027 as inflation remains problematic. New York Fed president John Williams told CNBC on Dec 18 that changing inflation drivers pointed to the need for tighter monetary policy.",
-      "On the economic front, US consumer sentiment improved in December, though uncertainty over the economic outlook lingered, the University of Michigan’s Surveys of Consumers said.",
-      "Nike dropped 6.7% after the sportswear maker missed estimates for second-quarter revenue and posted a steep slump in Chinese sales.",
-      "Advancing issues outnumbered decliners by a 2.62-to-1 ratio on the New York Stock Exchange and by a 1.69-to-1 ratio on the Nasdaq.",
-      "The S&P 500 posted 6 new 52-week highs and three new lows, while the Nasdaq Composite recorded 83 new highs and 126 new lows. REUTERS"
+      "SHANGHAI - Until recently, it was almost unheard of to find a Chinese label among the European houses like Hermès and Chanel that dominated the mainland’s most prestigious luxury malls. Now, landlords are competing to land homegrown brands, which have become increasingly powerful draws for shoppers.",
+      "At Hang Lung Properties’ Plaza 66, a quarter-century-old shrine to luxury on Shanghai’s West Nanjing Road, local fashion brand Icicle – known for minimalist designs in natural fibres – opened a boutique beside Milan’s Dolce & Gabbana in October.",
+      "Across the Huangpu River at Shanghai IFC, a high-end mall in the Lujiazui financial district, customers are as likely to browse for leather bags at 13-year-old Chinese label Songmont as at Paris’ 172-year-old Louis Vuitton.",
+      "The rise of domestic brands challenges a long-held assumption about the unassailability of the illustrious European labels in China’s luxury sector – among the last bastions of Western dominance after Chinese companies won substantial ground in markets from sportswear and food chains to smartphones and electric vehicles.",
+      "China’s shift in spending habits mirrors a change in economic fortunes. After a decade when Chinese shoppers were far and away the biggest engine of growth in global luxury sales, a property crisis that began in 2021 left consumers less secure and more selective.",
+      "High-end European names are now being supplanted by more affordable homegrown labels tailored to local tastes. Consultancy Bain said in November that for the first time since it began interviewing global luxury brands annually, they reported feeling competitive pressure from domestic rivals in China.",
+      "Local brands “offer stronger value propositions, not necessarily at the same price points but with better value for money”, often using the same materials and a high level of craftsmanship, said Bain senior partner Federica Levato.",
+      "“As a result, they are not only taking market share, but also increasingly capturing the loyalty and emotional attachment of Chinese consumers.”",
+      "Insurgent local brands offer the mainland’s mall developers an opportunity to pivot to an emerging premium segment.",
+      "In Hang Lung’s newest mall, Westlake 66 in the tech hub of Hangzhou, more than half the shops are Chinese brands, including understated leather goods retailer Truuzen, where a shoulder bag goes for about US$355 (S$462), and luxe cashmere purveyor Erdos 1436, where a short cardigan can be had for around US$1,000.",
+      "“Shoppers are increasingly seeking specialist brands that meet real everyday needs, rather than simply pursuing luxury,” said Derek Pang, Hang Lung’s senior director for mainland business operation.",
+      "“We identify promising brands early and move quickly to bring them into our malls... rather than waiting for them to approach us.”",
+      "That strategy marks a reversal from a decade ago, when landlords would balk at the idea of bringing in Chinese brands, said Zino Helmlinger, head of China retail at property consultancy CBRE.",
+      "Now, the homegrown brands “are eating some of the luxury revenue” of higher-priced European rivals, Helmlinger said.",
+      "“There’s a lot of landlords that are reconsidering their positioning from luxury to affordable luxury, which is behaving very well.”",
+      "Chinese shoppers have the option to buy US$390 handbags from Songmont, US$1,270 wool-and-cashmere coats from Icicle and US$125 leather sneakers from Shanghai upstart Pane, instead of laying out about US$16,800 for an Hermès Kelly bag, US$2,500 for a Brunello Cucinelli cashmere cardigan and US$1,500 for Chanel lace-ups.",
+      "The emergence of local luxury brands bears some of the hallmarks of the explosion in popularity of domestic jewellers – but with one important distinction.",
+      "Chinese shoppers have flocked to storied Chow Tai Fook and the much younger Laopu Gold even during the downturn, with their pure gold pieces seen as much investment as adornment.",
+      "But their appeal also rests on craftsmanship and traditional designs, such as dragons and phoenixes symbolising harmony and good fortune.",
+      "In Shanghai’s K11 mall on shopping thoroughfare Huaihai Road, Chow Tai Fook holds a prime ground-floor corner storefront once occupied by Cartier.",
+      "Laopu – dubbed the Hermès of gold by domestic media – upgraded its Plaza 66 store into its largest mainland outlet in September, and has emerged as a particularly powerful draw.",
+      "Shoppers camped outside its SKP mall location in Beijing at Lunar New Year to improve their chances of purchasing limited-edition zodiac pieces, local media reported. That store’s sales alone made up nearly a seventh of the mall’s total last year, one report said.",
+      "Browsing jewellery in Laopu’s shop in Beijing’s Oriental Plaza with the intention of buying herself a year-end gift, 41-year-old Zoey Zhu said a large part of what attracts her is an aesthetic that appeals to Chinese sensibilities.",
+      "“If it weren’t for Laopu, I wouldn’t have come to this mall today,” she said. REUTERS"
     ]
   },
   "cna": {
-    "headline": "Whitecaps defeat Revolution to capture first MLS Cup title",
-    "teaser": "Whitecaps defeat Revolution to capture first MLS Cup title",
-    "url": "https://www.channelnewsasia.com/sport/whitecaps-defeat-revolution-capture-first-mls-cup-title-6726796",
+    "headline": "China’s 'most handsome cleaner', who looks like actor Hu Ge, lands Luckin Coffee ad deal",
+    "teaser": "The 54-year-old cleaner, who went viral for his resemblance to Chinese actor Hu Ge, has netizens swooning over his suave CEO look in a new Luckin Coffee ad.",
+    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/most-handsome-cleaner-lands-luckin-coffee-ad-deal-6727606",
     "fullText": [
-      "Dec 18 : The Vancouver Whitecaps captured their first MLS Cup title on Friday, defeating the New England Revolution 1-0 at BC Place with heroics from a pair of substitutes.",
-      "It was a moment of redemption for the Whitecaps, who returned to the final with unfinished business after losing to Lionel Messi's Inter Miami in last year's Florida showdown.",
-      "Against the backdrop of a potential relocation, an electric crowd of 54,620 helped drive the home side up the pitch throughout the night.",
-      "Vancouver fired five shots on target in the first frame but New England goalkeeper Matt Turner came up big, making a brilliant diving save on a close-range header from Tristan Blackmon minutes before halftime to keep the game scoreless.",
-      "The Revolution pressed forward in the final minutes but were unable to find an equaliser as BC Place erupted into cheers and celebration when the final whistle was blown.",
-      "Vancouver's victory brings a long-awaited second MLS Cup to Canada after Toronto FC became the first Canadian side to win the title in 2017.",
+      "Looking like a celebrity certainly has its perks.",
+      "Chinese cleaner Chen Jingfu, 54, who went viral in October for his striking resemblance to actor Hu Ge, has landed an advertising deal with popular coffee chain Luckin Coffee.",
+      "Chen shot to fame after a passer-by filmed him operating a floor-cleaning machine at the upscale MixC shopping mall in Shenyang, Liaoning province.",
+      "With his chiselled features and smart work uniform comprising a white shirt, vest and bow tie, Chen was soon dubbed China’s “most handsome cleaner”.",
+      "In promotional photos and videos released last week, Chen looked every bit the suave CEO, posing in a sharp suit and sunglasses with a cup of coffee in hand.",
+      "He wouldn't look out of place on the cover of a fashion magazine.",
+      "Netizens were particularly amused by how he managed to make a 9.9 yuan (S$1.80) cup of coffee look like a luxury product.",
+      "Some joked that he looked like a billionaire CEO who had lost his memory and ended up working as a mall cleaner – a plot straight out of a Chinese micro-drama.",
+      "According to Luckin Coffee, the collaboration came about following suggestions from customers in Shenyang.",
+      "Interestingly, Chen reportedly declined to wear earrings for the shoot. He also took the opportunity to assess the cleanliness of the coffee outlet, praising its hygiene standards and saying they were worth learning from.",
+      "There were rumours that Chen was paid just 1,500 yuan (S$276) for the shoot, but the coffee chain has dismissed the claims.",
+      "While his newfound fame has opened doors for him, it has also come at a cost.",
+      "At the height of his popularity, hundreds of people would reportedly approach him for photos at work each day.",
+      "Chen, who earned 5,000 yuan (S$920) a month at the mall – about 1,000 yuan (S$184) more than the average cleaner – turned down offers to sign with influencer management agencies.",
+      "In November, he announced that he was quitting his job as the constant requests for photos, interviews and public appearances were making it increasingly difficult for him to carry out his duties.",
+      "He felt guilt about not being able to fulfil his duties and wanted to find a job closer to home so he could spend more time with his mother.",
+      "Chen has since taken up a job at a tourist attraction in his hometown of Benxi, Liaoning, where he said he would continue working as a cleaner.",
+      "This story was originally published in 8Days.",
+      "For more 8Days stories, visit https://www.8days.sg/ .",
       "A single handpicked story that we think you shouldn't miss. Just one a day."
     ]
   },
@@ -65,5 +80,263 @@
     "headline": "New Pop-Up Spaces and Pilots to Give Migrant Community More Places to Connect and Learn on Rest Days",
     "teaser": "Migrant workers and migrant domestic workers will soon have more places to socialise, learn and pursue their interests outside of work, as part of MOM's ongoing efforts with community partners to support their well-being. Acting Minister for Manpower Jasmin Lau announced these initiatives at the International Migrants ",
     "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1213-new-pop-up-spaces-and-pilots-to-give-migrant-community-more-places-to-connect-and-learn"
+  },
+  "lifeVocab": [
+    {
+      "en": "EZ-Link card",
+      "cn": "易通卡（新加坡无触点智能卡）",
+      "def": "a contactless smartcard used for paying public transit fares in Singapore",
+      "ex": "Remember to top up your EZ-Link card before boarding the bus.",
+      "emoji": "💳"
+    },
+    {
+      "en": "tap in / tap out",
+      "cn": "刷卡进站 / 刷卡出站",
+      "def": "to touch a smartcard or payment device on a reader when entering or exiting transit",
+      "ex": "You must tap out at the MRT gantry to ensure you are charged the correct fare.",
+      "emoji": "📲"
+    },
+    {
+      "en": "peak hours",
+      "cn": "高峰时段",
+      "def": "the busiest times of the day for public transport, usually during morning and evening commutes",
+      "ex": "Train frequencies increase significantly during peak hours to handle the crowd.",
+      "emoji": "⏰"
+    },
+    {
+      "en": "priority seat",
+      "cn": "爱心专座 / 优先座位",
+      "def": "seats designated for the elderly, pregnant women, or commuters with mobility needs",
+      "ex": "She kindly offered her priority seat to an elderly man carrying heavy groceries.",
+      "emoji": "👵"
+    },
+    {
+      "en": "interchange station",
+      "cn": "换乘地铁站",
+      "def": "a train station where commuters can transfer between different train lines",
+      "ex": "Dhoby Ghaut is a busy interchange station serving three different MRT lines.",
+      "emoji": "🚉"
+    },
+    {
+      "en": "platform screen doors",
+      "cn": "站台屏门",
+      "def": "safety barriers installed along train platforms to prevent passengers from falling onto tracks",
+      "ex": "The platform screen doors open automatically once the train comes to a complete stop.",
+      "emoji": "🚪"
+    },
+    {
+      "en": "commuter",
+      "cn": "通勤者",
+      "def": "a person who travels regularly between home and work using public transport",
+      "ex": "Thousands of commuters rely on the East-West Line every morning.",
+      "emoji": "🚶"
+    },
+    {
+      "en": "bus interchange",
+      "cn": "巴士总站",
+      "def": "a large terminal where multiple bus routes terminate or originate",
+      "ex": "Jurong East Bus Interchange provides seamless transfers between buses and the MRT.",
+      "emoji": "🚌"
+    },
+    {
+      "en": "first-mile / last-mile connection",
+      "cn": "首公里 / 最后一公里连接",
+      "def": "the beginning or end of an individual trip using secondary transit like feeder buses or walking",
+      "ex": "Sheltered walkways improve last-mile connections for residents during heavy downpours.",
+      "emoji": "☂️"
+    },
+    {
+      "en": "feeder bus",
+      "cn": "支线巴士",
+      "def": "a local bus service designed to pick up passengers in residential areas and bring them to a main transit hub",
+      "ex": "I take a feeder bus from my HDB block to the nearest train station every day.",
+      "emoji": "🚐"
+    }
+  ],
+  "levelVocab": [
+    {
+      "w": "delineate",
+      "ipa": "/dɪˈlɪn.i.eɪt/",
+      "pos": "v.",
+      "cn": "勾勒，明确阐明",
+      "def": "to describe or define something precisely",
+      "ex": "The project proposal clearly delineates the roles and responsibilities of each team member."
+    },
+    {
+      "w": "contingent",
+      "ipa": "/kənˈtɪn.dʒənt/",
+      "pos": "adj.",
+      "cn": "取决于……的，视情况而定的",
+      "def": "subject to chance or dependent on specific conditions",
+      "ex": "Final approval of the budget is contingent upon board review."
+    },
+    {
+      "w": "disparate",
+      "ipa": "/ˈdɪs.pər.ət/",
+      "pos": "adj.",
+      "cn": "截然不同的，迥异的",
+      "def": "essentially different in kind; not allowing comparison",
+      "ex": "The committee managed to synthesize feedback from highly disparate stakeholder groups."
+    },
+    {
+      "w": "imperative",
+      "ipa": "/ɪmˈper.ə.tɪv/",
+      "pos": "n./adj.",
+      "cn": "当务之急；必要的",
+      "def": "an essential or urgent thing; vital and crucial",
+      "ex": "Reducing cybersecurity risks has become a strategic imperative for financial institutions."
+    },
+    {
+      "w": "prevalent",
+      "ipa": "/ˈprev.əl.ənt/",
+      "pos": "adj.",
+      "cn": "普遍的，盛行的",
+      "def": "widespread or common in a particular area or at a particular time",
+      "ex": "Flexible working arrangements are increasingly prevalent across the tech sector."
+    },
+    {
+      "w": "stipulate",
+      "ipa": "/ˈstɪp.jə.leɪt/",
+      "pos": "v.",
+      "cn": "规定，约定",
+      "def": "to demand or specify a requirement as part of an agreement",
+      "ex": "The contract stipulates that payments must be settled within thirty days of invoicing."
+    },
+    {
+      "w": "subsequent",
+      "ipa": "/ˈsʌb.sɪ.kwənt/",
+      "pos": "adj.",
+      "cn": "随后的，后来的",
+      "def": "coming after something in time; following",
+      "ex": "The initial trial was successful, leading to rapid expansion in subsequent years."
+    },
+    {
+      "w": "tangible",
+      "ipa": "/ˈtæn.dʒə.bəl/",
+      "pos": "adj.",
+      "cn": "有形的，切实的",
+      "def": "perceptible by touch; clear and definite",
+      "ex": "The new training program yielded tangible improvements in employee productivity."
+    },
+    {
+      "w": "transgress",
+      "ipa": "/trænzˈɡres/",
+      "pos": "v.",
+      "cn": "违反，越界",
+      "def": "to go beyond the bounds of a moral principle or established rule",
+      "ex": "Companies that transgress regulatory compliance rules risk severe penalties."
+    },
+    {
+      "w": "vet",
+      "ipa": "/vet/",
+      "pos": "v.",
+      "cn": "审查，核查",
+      "def": "to make a careful and critical examination of something or someone",
+      "ex": "All third-party vendors are thoroughly vetted before granting system access."
+    }
+  ],
+  "listening": {
+    "source": "CNA style · Intermediate",
+    "title": "Singapore Expands Electric Taxi Fleet to Boost Green Mobility",
+    "transcript": "Singapore's Land Transport Authority announced a new <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈnɪʃ.ə.tɪv/ (n.) an official plan or action taken to solve a problem — 倡议；新举措\">initiative</span> today to accelerate the <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/iˌlek.trɪ.fɪˈkeɪ.ʃən/ (n.) the process of converting a system to operate using electricity — 电气化\">electrification</span> of public taxis across the island. By introducing targeted <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈsʌb.sɪ.diz/ (n.) financial grants provided by a government to support a public service or industry — 补贴；资助\">subsidies</span> for fleet operators and installing additional fast-charging infrastructure, officials hope to phase out diesel vehicles by 2030. Industry experts believe this move will significantly lower urban emissions while supporting the nation's broader sustainability goals."
+  },
+  "economistArticle": {
+    "title": "AI will redraw the boundaries of companies",
+    "paras": [
+      "For decades, corporate strategists relied on Ronald Coase’s classic economic framework to explain why firms exist. Transaction costs—the frictions associated with finding suppliers, negotiating contracts, and monitoring work—determined whether an activity was managed internally or bought on the open market. Today, artificial intelligence is rapidly driving down these transaction costs, forcing executive boards to rethink where their organization ends and the open market begins.",
+      "Historically, high coordination costs favored large, integrated conglomerates. Managers required employees under one roof to ensure quality control, align corporate culture, and safeguard intellectual property. However, modern AI tools can now draft complex contracts, evaluate vendor proposals, and audit software code in seconds. Consequently, business functions that once required dedicated internal departments can be efficiently outsourced to automated agents or <span class=\"voc\">nimble</span> external providers.",
+      "This structural shift implies that the firm of tomorrow may become considerably leaner at its core. Rather than managing sprawling administrative hierarchies, leading corporations might morph into digital orchestrators—small central units utilizing AI to manage dynamic networks of specialized contractors and automated tools. Such <span class=\"voc\">modular</span> operational models allow organizations to scale revenues rapidly without accumulating organizational <span class=\"voc\">bloat</span>.",
+      "Yet this corporate <span class=\"voc\">unbundling</span> introduces novel strategic vulnerabilities. When core competencies are delegated to external platforms and AI providers, retaining unique institutional knowledge and brand differentiation becomes markedly more difficult. Furthermore, as competitors gain access to the same off-the-shelf algorithmic capabilities, routine operational efficiencies will quickly cease to offer a durable competitive advantage.",
+      "Ultimately, the boundaries of the firm will not vanish, but they will become far more <span class=\"voc\">permeable</span>. Long-term commercial leadership in the AI era will belong not to those who build the largest corporate fortresses, but to those who master the art of dynamic orchestration—knowing precisely which strategic assets to safeguard inside and which to delegate to the broader digital ecosystem."
+    ],
+    "cn": "几十年来，企业战略家一直依托罗纳德·科斯的经典经济学框架来解释公司存在的原因。交易成本——包括寻找供应商、签署合同和监督工作相关的摩擦——决定了一项活动是由内部管理还是从公开市场采购。如今，人工智能正在迅速降低这些交易成本，迫使董事会重新思考企业的边界究竟止于何处，市场又从何处开始。\n\n在历史上，高昂的协调成本有利于大型一体化企业集团。管理者需要员工集中在同一屋檐下，以确保质量控制、统一企业文化并保护知识产权。然而，现代人工智能工具如今可以在几秒钟内起草复杂合同、评估供应商方案并审计软件代码。因此，曾经需要专门内部部门履行的业务职能，现在可以高效地外包给自动化智能体或敏捷的外部服务商。\n\n这种结构性变革意味着未来的企业核心可能会变得相当精简。领先的企业可能不会去管理庞大的行政层级，而是演变为数字协调者——由精干的中央团队利用人工智能来管理由专业承包商和自动化工具构成的动态网络。这种模块化的运营模式允许企业快速扩充营收，而不会积累组织膨胀导致的臃肿。\n\n然而，这种企业解构也带来了新的战略脆弱性。当核心能力被委派给外部平台和 AI 服务商时，保留独特的组织知识和品牌差异化变得困难得多。此外，随着竞争对手也能使用相同的现成算法能力，常规的运营效率将迅速不再提供持久的竞争优势。\n\n最终，企业的边界不会消失，但会变得更加具渗透性。在人工智能时代，长期的商业领袖地位不属于那些构建最大企业堡垒的人，而属于那些掌握动态调配艺术的人——即精准地知道哪些战略资产应在内部予以保护，哪些应委派给更广泛的数字生态系统。",
+    "vocab": [
+      {
+        "w": "friction",
+        "ipa": "/ˈfrɪk.ʃən/",
+        "pos": "n.",
+        "mean": "摩擦；阻碍",
+        "def": "conflict or resistance that slows down business processes or economic activity",
+        "ex": "High transaction costs create friction in international trade."
+      },
+      {
+        "w": "conglomerate",
+        "ipa": "/kənˈɡlɒm.ər.ət/",
+        "pos": "n.",
+        "mean": "企业集团；大型联合企业",
+        "def": "a large corporation formed by merging several diverse businesses",
+        "ex": "The global conglomerate announced plans to divest its non-core divisions."
+      },
+      {
+        "w": "outsource",
+        "ipa": "/ˈaʊt.sɔːs/",
+        "pos": "v.",
+        "mean": "外包",
+        "def": "to obtain goods or services from an outside supplier rather than internal sources",
+        "ex": "Many tech firms choose to outsource customer support to specialized agencies."
+      },
+      {
+        "w": "nimble",
+        "ipa": "/ˈnɪm.bəl/",
+        "pos": "adj.",
+        "mean": "敏捷的，灵活的",
+        "def": "quick and light in movement or action; agile in business operations",
+        "ex": "Small businesses are often more nimble than traditional industry giants."
+      },
+      {
+        "w": "orchestrator",
+        "ipa": "/ˈɔː.kɪ.streɪ.tər/",
+        "pos": "n.",
+        "mean": "协调者，统筹者",
+        "def": "an entity that coordinates and directs complex elements or network activities",
+        "ex": "The modern tech giant acts as an orchestrator of thousands of independent developers."
+      },
+      {
+        "w": "modular",
+        "ipa": "/ˈmɒd.jə.lər/",
+        "pos": "adj.",
+        "mean": "模块化的",
+        "def": "consisting of separate parts or units that can be combined or replaced easily",
+        "ex": "A modular architecture enables companies to adapt quickly to changing market needs."
+      },
+      {
+        "w": "bloat",
+        "ipa": "/bləʊt/",
+        "pos": "n.",
+        "mean": "臃肿；膨胀",
+        "def": "an excessive or undesirable accumulation of resources, costs, or bureaucracy",
+        "ex": "The restructuring aimed to eliminate corporate bloat and improve decision-making speed."
+      },
+      {
+        "w": "unbundling",
+        "ipa": "/ʌnˈbʌn.dəl.ɪŋ/",
+        "pos": "n.",
+        "mean": "解构；拆分",
+        "def": "the process of breaking down a business into smaller independent units or services",
+        "ex": "The unbundling of financial services has created opportunities for targeted fintech startups."
+      },
+      {
+        "w": "competency",
+        "ipa": "/ˈkɒm.pɪ.tən.si/",
+        "pos": "n.",
+        "mean": "核心胜任能力；专业能力",
+        "def": "an important skill or capability needed to execute a strategy effectively",
+        "ex": "Data analysis has become a vital core competency for marketing professionals."
+      },
+      {
+        "w": "permeable",
+        "ipa": "/ˈpɜː.mi.ə.bəl/",
+        "pos": "adj.",
+        "mean": "可渗透的",
+        "def": "allowing liquids or gas to pass through; open to outside influence",
+        "ex": "Organizational borders are becoming far more permeable due to remote work technology."
+      }
+    ],
+    "gems": [
+      {
+        "s": "Long-term commercial leadership in the AI era will belong not to those who build the largest corporate fortresses, but to those who master the art of dynamic orchestration.",
+        "why": "This sentence uses parallel contrast ('belong not to those who..., but to those who...') to create a memorable rhetorical punch that contrasts rigid scale with modern strategic flexibility. 句子运用了'belong not to... but to...'（不属于……而属于……）的并列修辞手法，形成鲜明的对比，突出了传统规模与现代敏捷调配能力之间的战略差异。"
+      }
+    ]
   }
 }
