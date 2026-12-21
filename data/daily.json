@@ -1,341 +1,336 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:21:37.613941+00:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:55:59.734636+00:00",
   "economist": {
-    "headline": "AI will redraw the boundaries of companies",
-    "teaser": "But how, exactly?",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+    "headline": "Which economy did best in 2026?",
+    "teaser": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
     "vocab": [
       {
-        "word": "boundaries",
-        "phonetic": "",
-        "def": "The dividing line or location between two areas."
+        "word": "economy",
+        "phonetic": "/iːˈkɒn.ə.mi/",
+        "def": "Effective management of a community or system, or especially its resources."
       },
       {
-        "word": "exactly",
-        "phonetic": "/ɪɡˈzæk(t)li/",
-        "def": "(manner) without approximation; precisely."
+        "word": "coveted",
+        "phonetic": "",
+        "def": "To wish for with eagerness; to desire possession of, often enviously."
       }
     ]
   },
   "st": {
-    "headline": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-    "teaser": "Chinese homegrown brands have become increasingly powerful draws for shoppers.",
-    "url": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
+    "headline": "Gold muted as markets await inflation data for Fed rate clues",
+    "teaser": "Investors now await the US Personal Consumption Expenditures price index, due on Dec 23.",
+    "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
     "fullText": [
-      "SHANGHAI - Until recently, it was almost unheard of to find a Chinese label among the European houses like Hermès and Chanel that dominated the mainland’s most prestigious luxury malls. Now, landlords are competing to land homegrown brands, which have become increasingly powerful draws for shoppers.",
-      "At Hang Lung Properties’ Plaza 66, a quarter-century-old shrine to luxury on Shanghai’s West Nanjing Road, local fashion brand Icicle – known for minimalist designs in natural fibres – opened a boutique beside Milan’s Dolce & Gabbana in October.",
-      "Across the Huangpu River at Shanghai IFC, a high-end mall in the Lujiazui financial district, customers are as likely to browse for leather bags at 13-year-old Chinese label Songmont as at Paris’ 172-year-old Louis Vuitton.",
-      "The rise of domestic brands challenges a long-held assumption about the unassailability of the illustrious European labels in China’s luxury sector – among the last bastions of Western dominance after Chinese companies won substantial ground in markets from sportswear and food chains to smartphones and electric vehicles.",
-      "China’s shift in spending habits mirrors a change in economic fortunes. After a decade when Chinese shoppers were far and away the biggest engine of growth in global luxury sales, a property crisis that began in 2021 left consumers less secure and more selective.",
-      "High-end European names are now being supplanted by more affordable homegrown labels tailored to local tastes. Consultancy Bain said in November that for the first time since it began interviewing global luxury brands annually, they reported feeling competitive pressure from domestic rivals in China.",
-      "Local brands “offer stronger value propositions, not necessarily at the same price points but with better value for money”, often using the same materials and a high level of craftsmanship, said Bain senior partner Federica Levato.",
-      "“As a result, they are not only taking market share, but also increasingly capturing the loyalty and emotional attachment of Chinese consumers.”",
-      "Insurgent local brands offer the mainland’s mall developers an opportunity to pivot to an emerging premium segment.",
-      "In Hang Lung’s newest mall, Westlake 66 in the tech hub of Hangzhou, more than half the shops are Chinese brands, including understated leather goods retailer Truuzen, where a shoulder bag goes for about US$355 (S$462), and luxe cashmere purveyor Erdos 1436, where a short cardigan can be had for around US$1,000.",
-      "“Shoppers are increasingly seeking specialist brands that meet real everyday needs, rather than simply pursuing luxury,” said Derek Pang, Hang Lung’s senior director for mainland business operation.",
-      "“We identify promising brands early and move quickly to bring them into our malls... rather than waiting for them to approach us.”",
-      "That strategy marks a reversal from a decade ago, when landlords would balk at the idea of bringing in Chinese brands, said Zino Helmlinger, head of China retail at property consultancy CBRE.",
-      "Now, the homegrown brands “are eating some of the luxury revenue” of higher-priced European rivals, Helmlinger said.",
-      "“There’s a lot of landlords that are reconsidering their positioning from luxury to affordable luxury, which is behaving very well.”",
-      "Chinese shoppers have the option to buy US$390 handbags from Songmont, US$1,270 wool-and-cashmere coats from Icicle and US$125 leather sneakers from Shanghai upstart Pane, instead of laying out about US$16,800 for an Hermès Kelly bag, US$2,500 for a Brunello Cucinelli cashmere cardigan and US$1,500 for Chanel lace-ups.",
-      "The emergence of local luxury brands bears some of the hallmarks of the explosion in popularity of domestic jewellers – but with one important distinction.",
-      "Chinese shoppers have flocked to storied Chow Tai Fook and the much younger Laopu Gold even during the downturn, with their pure gold pieces seen as much investment as adornment.",
-      "But their appeal also rests on craftsmanship and traditional designs, such as dragons and phoenixes symbolising harmony and good fortune.",
-      "In Shanghai’s K11 mall on shopping thoroughfare Huaihai Road, Chow Tai Fook holds a prime ground-floor corner storefront once occupied by Cartier.",
-      "Laopu – dubbed the Hermès of gold by domestic media – upgraded its Plaza 66 store into its largest mainland outlet in September, and has emerged as a particularly powerful draw.",
-      "Shoppers camped outside its SKP mall location in Beijing at Lunar New Year to improve their chances of purchasing limited-edition zodiac pieces, local media reported. That store’s sales alone made up nearly a seventh of the mall’s total last year, one report said.",
-      "Browsing jewellery in Laopu’s shop in Beijing’s Oriental Plaza with the intention of buying herself a year-end gift, 41-year-old Zoey Zhu said a large part of what attracts her is an aesthetic that appeals to Chinese sensibilities.",
-      "“If it weren’t for Laopu, I wouldn’t have come to this mall today,” she said. REUTERS"
+      "BENGALURU – Gold prices were subdued on Dec 21 as investors awaited key US inflation data this week for clues on the Federal Reserve’s interest rate outlook.",
+      "Spot gold was little changed at US$3,655.64 (S$4,757) per ounce by 0406 GMT, after falling nearly 2% last week.",
+      "US gold futures for February delivery fell 0.1% to US$3,672.80.",
+      "“The Fed’s expected rate hikes next year are still acting as a handbrake on any serious advance in gold... Broadly, gold is likely to operate in the US$3,550-US$3,800 range near term,” said Tim Waterer, chief market analyst at KCM Trade.",
+      "“Core PCE is the key data point this week. A flat or softer print would cast doubt on how sustainable the Fed’s current hawkish phase is and could lead the market to dial back expectations for two to three rate hikes next year. That would be constructive for gold from a yield standpoint.”",
+      "Although gold is considered a hedge against inflation, higher interest rates diminish the appeal of the non-yielding metal by increasing returns on interest-bearing assets.",
+      "Investors now await the US Personal Consumption Expenditures price index, due on Dec 23 .",
+      "Federal Reserve Bank of New York president John Williams said on Dec 18 that the forces driving high inflation are evolving in a way that points to a need for the central bank to pursue a tighter monetary policy stance.",
+      "Traders see an 85% chance of a US rate hike in January, according to CME’s FedWatch Tool. The US central bank last hiked rates by a quarter of a percentage point to the 4.00%-4.25% range on Dec 9.",
+      "Meanwhile, US consumer sentiment improved in December, although uncertainty over the economic outlook lingered, a survey showed on Dec 18 .",
+      "Among other metals, spot silver rose 0.3% to US$43.02, platinum gained 0.2% to US$1,327.93 and palladium climbed 0.7% to US$929.54 per ounce. REUTERS"
     ]
   },
   "cna": {
-    "headline": "China’s 'most handsome cleaner', who looks like actor Hu Ge, lands Luckin Coffee ad deal",
-    "teaser": "The 54-year-old cleaner, who went viral for his resemblance to Chinese actor Hu Ge, has netizens swooning over his suave CEO look in a new Luckin Coffee ad.",
-    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/most-handsome-cleaner-lands-luckin-coffee-ad-deal-6727606",
+    "headline": "Analysis:Another record wave of borrowing could shake global markets in 2027",
+    "teaser": "Analysis:Another record wave of borrowing could shake global markets in 2027",
+    "url": "https://www.channelnewsasia.com/business/analysisanother-record-wave-borrowing-could-shake-global-markets-in-2027-6729051",
     "fullText": [
-      "Looking like a celebrity certainly has its perks.",
-      "Chinese cleaner Chen Jingfu, 54, who went viral in October for his striking resemblance to actor Hu Ge, has landed an advertising deal with popular coffee chain Luckin Coffee.",
-      "Chen shot to fame after a passer-by filmed him operating a floor-cleaning machine at the upscale MixC shopping mall in Shenyang, Liaoning province.",
-      "With his chiselled features and smart work uniform comprising a white shirt, vest and bow tie, Chen was soon dubbed China’s “most handsome cleaner”.",
-      "In promotional photos and videos released last week, Chen looked every bit the suave CEO, posing in a sharp suit and sunglasses with a cup of coffee in hand.",
-      "He wouldn't look out of place on the cover of a fashion magazine.",
-      "Netizens were particularly amused by how he managed to make a 9.9 yuan (S$1.80) cup of coffee look like a luxury product.",
-      "Some joked that he looked like a billionaire CEO who had lost his memory and ended up working as a mall cleaner – a plot straight out of a Chinese micro-drama.",
-      "According to Luckin Coffee, the collaboration came about following suggestions from customers in Shenyang.",
-      "Interestingly, Chen reportedly declined to wear earrings for the shoot. He also took the opportunity to assess the cleanliness of the coffee outlet, praising its hygiene standards and saying they were worth learning from.",
-      "There were rumours that Chen was paid just 1,500 yuan (S$276) for the shoot, but the coffee chain has dismissed the claims.",
-      "While his newfound fame has opened doors for him, it has also come at a cost.",
-      "At the height of his popularity, hundreds of people would reportedly approach him for photos at work each day.",
-      "Chen, who earned 5,000 yuan (S$920) a month at the mall – about 1,000 yuan (S$184) more than the average cleaner – turned down offers to sign with influencer management agencies.",
-      "In November, he announced that he was quitting his job as the constant requests for photos, interviews and public appearances were making it increasingly difficult for him to carry out his duties.",
-      "He felt guilt about not being able to fulfil his duties and wanted to find a job closer to home so he could spend more time with his mother.",
-      "Chen has since taken up a job at a tourist attraction in his hometown of Benxi, Liaoning, where he said he would continue working as a cleaner.",
-      "This story was originally published in 8Days.",
-      "For more 8Days stories, visit https://www.8days.sg/ .",
-      "A single handpicked story that we think you shouldn't miss. Just one a day."
+      "LONDON, Dec 21 : Governments and companies will unleash another deluge of bonds in 2027 as they plug deficits and fund the AI boom, which may keep interest rates high across the global economy and pile pressure on weaker borrowers.",
+      "Investors will be asked to fund a record $22 trillion of global government and corporate bond issuance next year — worth about 17 per cent of global gross domestic product and up from $21 trillion in 2026 — according to estimates by data provider Debtwire.",
+      "If corporate loans are included, that number rises to $30 trillion.",
+      "The estimates underline how pressure to absorb hefty bond sales will persist after a year in which governments faced surging borrowing costs, driven mainly by the Iran war and by investors demanding higher returns to fund huge public and corporate borrowing.",
+      "Debtwire estimates governments will issue almost $15 trillion worth of bonds next year, excluding short-term bills, up around 5 per cent on 2026, while companies will sell more than $7 trillion.",
+      "\"The competition for capital is real, and I think it's going to affect the cost that borrowers, both in the AI space and outside the AI space, face in the marketplace,\" said RJ Gallo, chief investment officer of global fixed income at US asset manager Federated Hermes.",
+      "Governments are still borrowing heavily after the shocks of the COVID-19 pandemic and the Russia-Ukraine war.",
+      "Recent inflation and rate hikes, driven by the US-Iran conflict, have pushed up debt servicing costs and added to deficits, while governments face ageing populations and demands for more defence spending.",
+      "Euro zone benchmark issuer Germany has cast off its aversion to borrowing to spend on defence. It is expected to sell a record €405 billion ($434 billion) of bonds next year, Commerzbank estimates.",
+      "In the corporate sphere, the boom in debt-fuelled AI spending from tech companies to real estate firms is set to continue.",
+      "Goldman Sachs estimates companies will issue a record $2.4 trillion of US dollar investment-grade bonds in 2027, almost double the amount seen three years ago.",
+      "Estimates for supply are subject to many assumptions and some banks expect issuance to dip slightly in 2027, although all expect it to remain near this year's levels.",
+      "Goldman expects US hyperscalers, a group of five companies including Amazon and Alphabet, to issue $440 billion of bonds globally in 2027 after selling around $300 billion this year.",
+      "These companies have tapped markets around the world, adding to the pressure on borrowing costs.",
+      "\"The money that we're going to need to find to support net issuance levels remains substantial,\" said Lee Cumbes, head of EMEA debt capital markets at Barclays.",
+      "Redemptions — when bonds mature and money is repaid — could ease the pressure for investors in 2027.",
+      "Although the US government is expected to issue a record $4.5 trillion of bonds next year when excluding bills, according to Goldman Sachs estimates, the net debt to be absorbed by the market will be around $1.1 trillion once redemptions and buybacks are factored in. That’s less than this year and down from $1.8 trillion in 2025.",
+      "Goldman estimates the net supply of euro zone government bonds, with sales of central bank holdings factored in, will dip slightly to €930 billion.",
+      "Yet US dollar and euro corporate investment-grade bond issuance are projected to hit new highs even in net terms, at $1.2 trillion and €310 billion respectively.",
+      "Governments and companies have so far had few issues tapping bond markets.",
+      "But investors and regulators will be looking closely in 2027 at what costs the stronger borrowers will face — and whether any cracks or contagion start to show among weaker ones.",
+      "The premium the lowest-rated US companies have to pay to borrow has jumped in recent months to its highest since 2020.",
+      "Investors have so far been attracted by the high rates on offer on government and corporate debt, which provide a cushion of income even if prices should fall.",
+      "\"The health of the market has been good,\" said Cumbes. \"Even in some of the more difficult weeks for headlines, there have been very sizable, impressive deals being executed.\"",
+      "Sovereign bonds have also attracted safe-haven demand amid stock market wobbles.",
+      "\"Fixed income in a volatile world is becoming more attractive,\" said Ales Koutny, head of international rates at Vanguard.",
+      "\"That's why we think that there will be plenty of buyers for fixed income come next year.\"",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
     ]
   },
   "mom": {
-    "headline": "New Pop-Up Spaces and Pilots to Give Migrant Community More Places to Connect and Learn on Rest Days",
-    "teaser": "Migrant workers and migrant domestic workers will soon have more places to socialise, learn and pursue their interests outside of work, as part of MOM's ongoing efforts with community partners to support their well-being. Acting Minister for Manpower Jasmin Lau announced these initiatives at the International Migrants ",
-    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1213-new-pop-up-spaces-and-pilots-to-give-migrant-community-more-places-to-connect-and-learn"
+    "headline": "Labour Market Report – Third Quarter 2026",
+    "teaser": "The Ministry of Manpower's latest Labour Market Report shows that Singapore's labour market continued to grow in 3Q 2026. Amid sustained economic growth 1 , total employment 2 rose by 25,100, compared with an increase of 11,400 in 2Q 2026. The increase matched that recorded in 3Q 2025. Resident 3 employment grew by 4,1",
+    "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026"
   },
   "lifeVocab": [
     {
-      "en": "EZ-Link card",
-      "cn": "易通卡（新加坡无触点智能卡）",
-      "def": "a contactless smartcard used for paying public transit fares in Singapore",
-      "ex": "Remember to top up your EZ-Link card before boarding the bus.",
-      "emoji": "💳"
+      "en": "consultation fee",
+      "cn": "诊察费",
+      "def": "the charge for seeing a doctor or medical professional",
+      "ex": "The consultation fee at the polyclinic is subsidized for Singapore citizens.",
+      "emoji": "🩺"
     },
     {
-      "en": "tap in / tap out",
-      "cn": "刷卡进站 / 刷卡出站",
-      "def": "to touch a smartcard or payment device on a reader when entering or exiting transit",
-      "ex": "You must tap out at the MRT gantry to ensure you are charged the correct fare.",
-      "emoji": "📲"
+      "en": "medical certificate",
+      "cn": "病假条 (MC)",
+      "def": "an official note from a doctor certifying that someone is unfit for work or school",
+      "ex": "Remember to submit your medical certificate to human resources tomorrow morning.",
+      "emoji": "📄"
     },
     {
-      "en": "peak hours",
-      "cn": "高峰时段",
-      "def": "the busiest times of the day for public transport, usually during morning and evening commutes",
-      "ex": "Train frequencies increase significantly during peak hours to handle the crowd.",
-      "emoji": "⏰"
+      "en": "prescription",
+      "cn": "处方",
+      "def": "a doctor's official written instruction for medication",
+      "ex": "The hospital pharmacy filled my prescription within ten minutes.",
+      "emoji": "💊"
     },
     {
-      "en": "priority seat",
-      "cn": "爱心专座 / 优先座位",
-      "def": "seats designated for the elderly, pregnant women, or commuters with mobility needs",
-      "ex": "She kindly offered her priority seat to an elderly man carrying heavy groceries.",
-      "emoji": "👵"
+      "en": "referral",
+      "cn": "转诊单",
+      "def": "an official directing of a patient to a specialist or higher level of care",
+      "ex": "The general practitioner gave her a referral to see a cardiologist at NCCS.",
+      "emoji": "📋"
     },
     {
-      "en": "interchange station",
-      "cn": "换乘地铁站",
-      "def": "a train station where commuters can transfer between different train lines",
-      "ex": "Dhoby Ghaut is a busy interchange station serving three different MRT lines.",
-      "emoji": "🚉"
+      "en": "triage",
+      "cn": "分诊 / 预检",
+      "def": "the process of deciding the order of medical treatment based on urgency",
+      "ex": "A staff nurse performs triage at the entrance to prioritize critical patients.",
+      "emoji": "🏥"
     },
     {
-      "en": "platform screen doors",
-      "cn": "站台屏门",
-      "def": "safety barriers installed along train platforms to prevent passengers from falling onto tracks",
-      "ex": "The platform screen doors open automatically once the train comes to a complete stop.",
-      "emoji": "🚪"
+      "en": "chronic condition",
+      "cn": "慢性病",
+      "def": "a health condition that lasts for a long time and requires ongoing care",
+      "ex": "Regular health screenings help manage chronic conditions like high blood pressure.",
+      "emoji": "🩺"
     },
     {
-      "en": "commuter",
-      "cn": "通勤者",
-      "def": "a person who travels regularly between home and work using public transport",
-      "ex": "Thousands of commuters rely on the East-West Line every morning.",
-      "emoji": "🚶"
+      "en": "dosage",
+      "cn": "剂量",
+      "def": "the specified amount of medicine to be taken at one time",
+      "ex": "Always follow the exact dosage indicated on the prescription label.",
+      "emoji": "🥄"
     },
     {
-      "en": "bus interchange",
-      "cn": "巴士总站",
-      "def": "a large terminal where multiple bus routes terminate or originate",
-      "ex": "Jurong East Bus Interchange provides seamless transfers between buses and the MRT.",
-      "emoji": "🚌"
+      "en": "over-the-counter",
+      "cn": "非处方 (药)",
+      "def": "medicines sold directly to consumers without requiring a doctor's prescription",
+      "ex": "You can purchase basic pain relievers over-the-counter at Watsons or Guardian.",
+      "emoji": "💊"
     },
     {
-      "en": "first-mile / last-mile connection",
-      "cn": "首公里 / 最后一公里连接",
-      "def": "the beginning or end of an individual trip using secondary transit like feeder buses or walking",
-      "ex": "Sheltered walkways improve last-mile connections for residents during heavy downpours.",
-      "emoji": "☂️"
+      "en": "follow-up",
+      "cn": "复诊 / 后续跟进",
+      "def": "a subsequent consultation to evaluate progress after treatment",
+      "ex": "The physician scheduled a follow-up appointment for next month to monitor recovery.",
+      "emoji": "📅"
     },
     {
-      "en": "feeder bus",
-      "cn": "支线巴士",
-      "def": "a local bus service designed to pick up passengers in residential areas and bring them to a main transit hub",
-      "ex": "I take a feeder bus from my HDB block to the nearest train station every day.",
-      "emoji": "🚐"
+      "en": "subsidised",
+      "cn": "受津贴的",
+      "def": "supported financially by government funds to lower costs for patients",
+      "ex": "Singaporeans enjoy subsidised healthcare rates at public hospitals.",
+      "emoji": "💰"
     }
   ],
   "levelVocab": [
     {
-      "w": "delineate",
-      "ipa": "/dɪˈlɪn.i.eɪt/",
-      "pos": "v.",
-      "cn": "勾勒，明确阐明",
-      "def": "to describe or define something precisely",
-      "ex": "The project proposal clearly delineates the roles and responsibilities of each team member."
-    },
-    {
       "w": "contingent",
       "ipa": "/kənˈtɪn.dʒənt/",
       "pos": "adj.",
-      "cn": "取决于……的，视情况而定的",
-      "def": "subject to chance or dependent on specific conditions",
-      "ex": "Final approval of the budget is contingent upon board review."
+      "cn": "依情况而定的",
+      "def": "dependent on certain conditions occurring in the future",
+      "ex": "Our project launch date remains contingent on securing final regulatory approval."
     },
     {
-      "w": "disparate",
-      "ipa": "/ˈdɪs.pər.ət/",
+      "w": "efficacy",
+      "ipa": "/ˈef.ɪ.kə.si/",
+      "pos": "n.",
+      "cn": "功效 / 有效性",
+      "def": "the ability to produce a desired or intended result",
+      "ex": "The research team conducted extensive testing to demonstrate the product's efficacy."
+    },
+    {
+      "w": "trade-off",
+      "ipa": "/ˈtreɪd.ɒf/",
+      "pos": "n.",
+      "cn": "权衡 / 折衷",
+      "def": "a balance achieved between two desirable but opposing features",
+      "ex": "Selecting a lower-cost vendor involves a trade-off between price and delivery speed."
+    },
+    {
+      "w": "trajectory",
+      "ipa": "/trəˈdʒek.tər.i/",
+      "pos": "n.",
+      "cn": "发展轨迹",
+      "def": "the path or course of development followed by an idea, project, or market",
+      "ex": "The tech firm's revenue trajectory points toward profitability next quarter."
+    },
+    {
+      "w": "backlog",
+      "ipa": "/ˈbæk.lɒɡ/",
+      "pos": "n.",
+      "cn": "积压工作",
+      "def": "an accumulation of uncompleted work or matters waiting to be dealt with",
+      "ex": "Operations worked extra shifts to clear the backlog of unresolved client tickets."
+    },
+    {
+      "w": "overarching",
+      "ipa": "/ˌəʊ.vərˈɑː.tʃɪŋ/",
       "pos": "adj.",
-      "cn": "截然不同的，迥异的",
-      "def": "essentially different in kind; not allowing comparison",
-      "ex": "The committee managed to synthesize feedback from highly disparate stakeholder groups."
+      "cn": "首要的 / 包罗万象的",
+      "def": "comprehensive and central to everything else",
+      "ex": "Our overarching strategic goal is to establish a strong footprint in Southeast Asia."
     },
     {
-      "w": "imperative",
-      "ipa": "/ɪmˈper.ə.tɪv/",
-      "pos": "n./adj.",
-      "cn": "当务之急；必要的",
-      "def": "an essential or urgent thing; vital and crucial",
-      "ex": "Reducing cybersecurity risks has become a strategic imperative for financial institutions."
+      "w": "benchmark",
+      "ipa": "/ˈbentʃ.mɑːk/",
+      "pos": "n.",
+      "cn": "基准 / 标杆",
+      "def": "a standard or point of reference against which things may be compared",
+      "ex": "This quarter's operational efficiency set a new industry benchmark."
     },
     {
-      "w": "prevalent",
-      "ipa": "/ˈprev.əl.ənt/",
-      "pos": "adj.",
-      "cn": "普遍的，盛行的",
-      "def": "widespread or common in a particular area or at a particular time",
-      "ex": "Flexible working arrangements are increasingly prevalent across the tech sector."
-    },
-    {
-      "w": "stipulate",
-      "ipa": "/ˈstɪp.jə.leɪt/",
+      "w": "pivot",
+      "ipa": "/ˈpɪv.ət/",
       "pos": "v.",
-      "cn": "规定，约定",
-      "def": "to demand or specify a requirement as part of an agreement",
-      "ex": "The contract stipulates that payments must be settled within thirty days of invoicing."
+      "cn": "改变战略方向",
+      "def": "to shift strategy or business direction fundamentally in response to market conditions",
+      "ex": "The startup decided to pivot from physical retail to a digital subscription model."
     },
     {
-      "w": "subsequent",
-      "ipa": "/ˈsʌb.sɪ.kwənt/",
-      "pos": "adj.",
-      "cn": "随后的，后来的",
-      "def": "coming after something in time; following",
-      "ex": "The initial trial was successful, leading to rapid expansion in subsequent years."
+      "w": "mandate",
+      "ipa": "/ˈmæn.deɪt/",
+      "pos": "n.",
+      "cn": "授权 / 任务",
+      "def": "an official authority or directive given to carry out a specific policy",
+      "ex": "The committee received a clear mandate to streamline corporate governance."
     },
     {
-      "w": "tangible",
-      "ipa": "/ˈtæn.dʒə.bəl/",
-      "pos": "adj.",
-      "cn": "有形的，切实的",
-      "def": "perceptible by touch; clear and definite",
-      "ex": "The new training program yielded tangible improvements in employee productivity."
-    },
-    {
-      "w": "transgress",
-      "ipa": "/trænzˈɡres/",
-      "pos": "v.",
-      "cn": "违反，越界",
-      "def": "to go beyond the bounds of a moral principle or established rule",
-      "ex": "Companies that transgress regulatory compliance rules risk severe penalties."
-    },
-    {
-      "w": "vet",
-      "ipa": "/vet/",
-      "pos": "v.",
-      "cn": "审查，核查",
-      "def": "to make a careful and critical examination of something or someone",
-      "ex": "All third-party vendors are thoroughly vetted before granting system access."
+      "w": "alignment",
+      "ipa": "/əˈlaɪn.mənt/",
+      "pos": "n.",
+      "cn": "一致性 / 战略对齐",
+      "def": "agreement or cause of agreement among components of a plan or business unit",
+      "ex": "We need complete alignment between marketing and sales before launching the product."
     }
   ],
   "listening": {
-    "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Electric Taxi Fleet to Boost Green Mobility",
-    "transcript": "Singapore's Land Transport Authority announced a new <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈnɪʃ.ə.tɪv/ (n.) an official plan or action taken to solve a problem — 倡议；新举措\">initiative</span> today to accelerate the <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/iˌlek.trɪ.fɪˈkeɪ.ʃən/ (n.) the process of converting a system to operate using electricity — 电气化\">electrification</span> of public taxis across the island. By introducing targeted <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈsʌb.sɪ.diz/ (n.) financial grants provided by a government to support a public service or industry — 补贴；资助\">subsidies</span> for fleet operators and installing additional fast-charging infrastructure, officials hope to phase out diesel vehicles by 2030. Industry experts believe this move will significantly lower urban emissions while supporting the nation's broader sustainability goals."
+    "source": "CNA Style · Intermediate",
+    "title": "Singapore Expands Green Transport Infrastructure in 2026",
+    "transcript": "Singapore has officially launched its newest green transport corridor, connecting key industrial districts across the island. The <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈnɪʃ.ə.tɪv/ (n.) a new strategy or act intended to resolve a problem — 倡议 / 举措\">initiative</span> aims to reduce urban carbon emissions while <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əkˈsel.ə.reɪ.tɪŋ/ (v.) increasing in speed or rate of occurrence — 加速\">accelerating</span> the nationwide adoption of commercial electric vehicles. Industry analysts expect this infrastructure upgrade to <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈbəʊl.stər/ (v.) to strengthen, support, or reinforce — 巩固 / 加强\">bolster</span> regional supply chain resilience significantly."
   },
   "economistArticle": {
-    "title": "AI will redraw the boundaries of companies",
+    "title": "Which economy did best in 2026?",
     "paras": [
-      "For decades, corporate strategists relied on Ronald Coase’s classic economic framework to explain why firms exist. Transaction costs—the frictions associated with finding suppliers, negotiating contracts, and monitoring work—determined whether an activity was managed internally or bought on the open market. Today, artificial intelligence is rapidly driving down these transaction costs, forcing executive boards to rethink where their organization ends and the open market begins.",
-      "Historically, high coordination costs favored large, integrated conglomerates. Managers required employees under one roof to ensure quality control, align corporate culture, and safeguard intellectual property. However, modern AI tools can now draft complex contracts, evaluate vendor proposals, and audit software code in seconds. Consequently, business functions that once required dedicated internal departments can be efficiently outsourced to automated agents or <span class=\"voc\">nimble</span> external providers.",
-      "This structural shift implies that the firm of tomorrow may become considerably leaner at its core. Rather than managing sprawling administrative hierarchies, leading corporations might morph into digital orchestrators—small central units utilizing AI to manage dynamic networks of specialized contractors and automated tools. Such <span class=\"voc\">modular</span> operational models allow organizations to scale revenues rapidly without accumulating organizational <span class=\"voc\">bloat</span>.",
-      "Yet this corporate <span class=\"voc\">unbundling</span> introduces novel strategic vulnerabilities. When core competencies are delegated to external platforms and AI providers, retaining unique institutional knowledge and brand differentiation becomes markedly more difficult. Furthermore, as competitors gain access to the same off-the-shelf algorithmic capabilities, routine operational efficiencies will quickly cease to offer a durable competitive advantage.",
-      "Ultimately, the boundaries of the firm will not vanish, but they will become far more <span class=\"voc\">permeable</span>. Long-term commercial leadership in the AI era will belong not to those who build the largest corporate fortresses, but to those who master the art of dynamic orchestration—knowing precisely which strategic assets to safeguard inside and which to delegate to the broader digital ecosystem."
+      "At the end of every year, economic <span class=\"voc\">prognosticators</span> gather to evaluate performance across the globe. Our annual ranking assesses dynamic economies using five key metrics: inflation control, GDP growth, breadth of employment, stock-market returns, and public debt stability. In 2026, the global economy faced unexpected geopolitical friction alongside rapid AI-driven productivity gains, producing striking <span class=\"voc\">divergence</span> among major markets.",
+      "Surprising many analysts, several middle-income nations outperformed their wealthier peers. Countries that swiftly managed energy supply transitions and kept inflation under tight <span class=\"voc\">restraint</span> fared remarkably well. Meanwhile, traditional powerhouse economies struggled with stubborn core inflation and sluggish workforce expansion, illustrating that sheer scale does not guarantee economic <span class=\"voc\">agility</span>.",
+      "Equity markets told a similarly nuanced story throughout 2026. Stock exchanges in Southeast Asia and parts of Southern Europe delivered <span class=\"voc\">stellar</span> returns, fueled by foreign capital inflows seeking resilient yield. Investors rewarded nations that implemented <span class=\"voc\">prudent</span> structural reforms rather than relying on <span class=\"voc\">transient</span> fiscal stimulus.",
+      "Labour market dynamics also shifted significantly this past year. Nations that successfully integrated digital automation into traditional service sectors managed to maintain low unemployment without triggering wage-price spirals. Conversely, economies suffering from persistent skill <span class=\"voc\">bottlenecks</span> found themselves <span class=\"voc\">constrained</span> despite heavy capital expenditure.",
+      "Ultimately, taking top <span class=\"voc\">honours</span> in 2026 required a delicate balance of monetary restraint and structural innovation. <span class=\"gem\">The winners proved that sustainable growth is achieved not through lavish government spending, but through institutional stability and swift adaptability to global macroeconomic shocks.</span>"
     ],
-    "cn": "几十年来，企业战略家一直依托罗纳德·科斯的经典经济学框架来解释公司存在的原因。交易成本——包括寻找供应商、签署合同和监督工作相关的摩擦——决定了一项活动是由内部管理还是从公开市场采购。如今，人工智能正在迅速降低这些交易成本，迫使董事会重新思考企业的边界究竟止于何处，市场又从何处开始。\n\n在历史上，高昂的协调成本有利于大型一体化企业集团。管理者需要员工集中在同一屋檐下，以确保质量控制、统一企业文化并保护知识产权。然而，现代人工智能工具如今可以在几秒钟内起草复杂合同、评估供应商方案并审计软件代码。因此，曾经需要专门内部部门履行的业务职能，现在可以高效地外包给自动化智能体或敏捷的外部服务商。\n\n这种结构性变革意味着未来的企业核心可能会变得相当精简。领先的企业可能不会去管理庞大的行政层级，而是演变为数字协调者——由精干的中央团队利用人工智能来管理由专业承包商和自动化工具构成的动态网络。这种模块化的运营模式允许企业快速扩充营收，而不会积累组织膨胀导致的臃肿。\n\n然而，这种企业解构也带来了新的战略脆弱性。当核心能力被委派给外部平台和 AI 服务商时，保留独特的组织知识和品牌差异化变得困难得多。此外，随着竞争对手也能使用相同的现成算法能力，常规的运营效率将迅速不再提供持久的竞争优势。\n\n最终，企业的边界不会消失，但会变得更加具渗透性。在人工智能时代，长期的商业领袖地位不属于那些构建最大企业堡垒的人，而属于那些掌握动态调配艺术的人——即精准地知道哪些战略资产应在内部予以保护，哪些应委派给更广泛的数字生态系统。",
+    "cn": "每年年底，经济预测人员都会聚集在一起评估全球各地的经济表现。我们一年一度的排名通过五项关键指标评估充满活力的经济体：通胀控制、GDP增长、就业广度、股市回报率和公共债务稳定性。2026年，全球经济面临意想不到的地缘政治摩擦以及人工智能推动的生产力快速提升，导致主要市场之间出现了显著的分化。\n让许多分析师感到意外的是，几个中等收入国家表现超越了更富裕的同类国家。那些迅速管理能源供应转型并将通胀严格控制在较低水平的国家表现尤为亮眼。与此相对，传统经济强国则在顽固的核心通胀和缓慢的劳动力扩张中挣扎，这表明单纯的规模并不必然保证经济的灵活性。\n股票市场在2026年全年中也展现出同样微妙的格局。东南亚和南欧部分地区的证券交易所交出了亮眼的成绩单，受寻求稳定收益的外资流入所推动。投资者赏识的是那些实施了稳健结构性改革的国家，而不是依赖短暂财政刺激的国家。\n过去一年中，劳动力市场动态也发生了显著变化。成功将数字自动化融入传统服务业的国家，在不引发工资-物价螺旋式上升的情况下保持了低失业率。相反，面临持续技能瓶颈的经济体即使拥有巨额资本支出，也发现自己受到了制约。\n最终，在2026年荣登榜首需要货币紧缩与结构创新之间的微妙平衡。获胜者证明，可持续增长并非通过挥霍无度的政府支出实现，而是通过制度稳定性和对全球宏观经济冲击的快速适应力来实现。",
     "vocab": [
       {
-        "w": "friction",
-        "ipa": "/ˈfrɪk.ʃən/",
+        "w": "prognosticators",
+        "ipa": "/prɒɡˈnɒs.tɪ.keɪ.təz/",
         "pos": "n.",
-        "mean": "摩擦；阻碍",
-        "def": "conflict or resistance that slows down business processes or economic activity",
-        "ex": "High transaction costs create friction in international trade."
+        "mean": "预测者",
+        "def": "people who foretell or predict future events based on data",
+        "ex": "Financial prognosticators struggled to anticipate the sharp turn in market sentiment."
       },
       {
-        "w": "conglomerate",
-        "ipa": "/kənˈɡlɒm.ər.ət/",
+        "w": "divergence",
+        "ipa": "/daɪˈvɜː.dʒəns/",
         "pos": "n.",
-        "mean": "企业集团；大型联合企业",
-        "def": "a large corporation formed by merging several diverse businesses",
-        "ex": "The global conglomerate announced plans to divest its non-core divisions."
+        "mean": "分歧 / 差异",
+        "def": "the process of separating or growing apart in condition or direction",
+        "ex": "We observed a growing divergence in economic performance between regional hubs."
       },
       {
-        "w": "outsource",
-        "ipa": "/ˈaʊt.sɔːs/",
-        "pos": "v.",
-        "mean": "外包",
-        "def": "to obtain goods or services from an outside supplier rather than internal sources",
-        "ex": "Many tech firms choose to outsource customer support to specialized agencies."
+        "w": "restraint",
+        "ipa": "/rɪˈstreɪnt/",
+        "pos": "n.",
+        "mean": "克制 / 限制",
+        "def": "unemotional or calculated control over actions or spending",
+        "ex": "Central banks exercised monetary restraint to keep price increases under control."
       },
       {
-        "w": "nimble",
-        "ipa": "/ˈnɪm.bəl/",
+        "w": "agility",
+        "ipa": "/əˈdʒɪl.ə.ti/",
+        "pos": "n.",
+        "mean": "敏捷性 / 灵活性",
+        "def": "the ability to think, understand, and adapt quickly to changing circumstances",
+        "ex": "Corporate agility was essential for firms navigating supply chain disruptions."
+      },
+      {
+        "w": "stellar",
+        "ipa": "/ˈstel.ər/",
         "pos": "adj.",
-        "mean": "敏捷的，灵活的",
-        "def": "quick and light in movement or action; agile in business operations",
-        "ex": "Small businesses are often more nimble than traditional industry giants."
+        "mean": "出色的 / 卓越的",
+        "def": "exceptionally high in quality; outstanding",
+        "ex": "The tech sector posted stellar revenue growth despite global head winds."
       },
       {
-        "w": "orchestrator",
-        "ipa": "/ˈɔː.kɪ.streɪ.tər/",
-        "pos": "n.",
-        "mean": "协调者，统筹者",
-        "def": "an entity that coordinates and directs complex elements or network activities",
-        "ex": "The modern tech giant acts as an orchestrator of thousands of independent developers."
-      },
-      {
-        "w": "modular",
-        "ipa": "/ˈmɒd.jə.lər/",
+        "w": "prudent",
+        "ipa": "/ˈpruː.dənt/",
         "pos": "adj.",
-        "mean": "模块化的",
-        "def": "consisting of separate parts or units that can be combined or replaced easily",
-        "ex": "A modular architecture enables companies to adapt quickly to changing market needs."
+        "mean": "审慎的 / 稳健的",
+        "def": "acting with care and thought for the future",
+        "ex": "Adopting a prudent fiscal policy helped shield the country from market volatility."
       },
       {
-        "w": "bloat",
-        "ipa": "/bləʊt/",
-        "pos": "n.",
-        "mean": "臃肿；膨胀",
-        "def": "an excessive or undesirable accumulation of resources, costs, or bureaucracy",
-        "ex": "The restructuring aimed to eliminate corporate bloat and improve decision-making speed."
-      },
-      {
-        "w": "unbundling",
-        "ipa": "/ʌnˈbʌn.dəl.ɪŋ/",
-        "pos": "n.",
-        "mean": "解构；拆分",
-        "def": "the process of breaking down a business into smaller independent units or services",
-        "ex": "The unbundling of financial services has created opportunities for targeted fintech startups."
-      },
-      {
-        "w": "competency",
-        "ipa": "/ˈkɒm.pɪ.tən.si/",
-        "pos": "n.",
-        "mean": "核心胜任能力；专业能力",
-        "def": "an important skill or capability needed to execute a strategy effectively",
-        "ex": "Data analysis has become a vital core competency for marketing professionals."
-      },
-      {
-        "w": "permeable",
-        "ipa": "/ˈpɜː.mi.ə.bəl/",
+        "w": "transient",
+        "ipa": "/ˈtræn.zi.ənt/",
         "pos": "adj.",
-        "mean": "可渗透的",
-        "def": "allowing liquids or gas to pass through; open to outside influence",
-        "ex": "Organizational borders are becoming far more permeable due to remote work technology."
+        "mean": "短暂的",
+        "def": "lasting only for a short time; impermanent",
+        "ex": "The sharp rise in commodity prices turned out to be transient."
+      },
+      {
+        "w": "bottlenecks",
+        "ipa": "/ˈbɒt.əl.neks/",
+        "pos": "n.",
+        "mean": "瓶颈",
+        "def": "points of congestion or blockage that slow down progress",
+        "ex": "Skill bottlenecks in software engineering hampered business expansion."
+      },
+      {
+        "w": "constrained",
+        "ipa": "/kənˈstreɪnd/",
+        "pos": "adj.",
+        "mean": "受约束的 / 受限制的",
+        "def": "severely restricted or limited in movement or action",
+        "ex": "Public spending remained constrained by rising sovereign debt levels."
+      },
+      {
+        "w": "honours",
+        "ipa": "/ˈɒn.əz/",
+        "pos": "n.",
+        "mean": "荣誉 / 奖项",
+        "def": "high distinctions or top positions awarded for outstanding achievement",
+        "ex": "The small open economy took top honours for economic resilience."
       }
     ],
     "gems": [
       {
-        "s": "Long-term commercial leadership in the AI era will belong not to those who build the largest corporate fortresses, but to those who master the art of dynamic orchestration.",
-        "why": "This sentence uses parallel contrast ('belong not to those who..., but to those who...') to create a memorable rhetorical punch that contrasts rigid scale with modern strategic flexibility. 句子运用了'belong not to... but to...'（不属于……而属于……）的并列修辞手法，形成鲜明的对比，突出了传统规模与现代敏捷调配能力之间的战略差异。"
+        "s": "The winners proved that sustainable growth is achieved not through lavish government spending, but through institutional stability and swift adaptability to global macroeconomic shocks.",
+        "why": "This sentence employs a effective 'not A, but B' contrasting structure to emphasize institutional fundamentals over short-term stimulus. 该句采用了鲜明的“非A，而是B”对比结构，突出了制度基础相比于短期刺激措施的优越性。"
       }
     ]
   }
