@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:17:56.304828+00:00",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T06:05:28.366508+00:00",
   "economist": {
     "headline": "How private credit toughed out its annus horribilis",
     "teaser": "Rising defaults threaten a sequel",
@@ -19,302 +19,55 @@
     ]
   },
   "st": {
-    "headline": "Which is better for retirement: Rental income or high CPF LIFE payouts",
-    "teaser": "Rental income is not a given because landlords still face risks when the economy is down.",
-    "url": "https://www.straitstimes.com/business/invest/which-is-better-for-retirement-rental-income-or-high-cpf-life-payouts",
+    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+    "teaser": "The two companies are major suppliers of critical components for AI data centres.",
+    "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
     "fullText": [
-      "Sign up for ST InvestMe so that you can keep up-to-date with important rules governing properties in the financial literacy course on Jan 16.",
-      "SINGAPORE – Many people think that having an extra property guarantees a good retirement because the second home can be rented out to earn a monthly income ."
+      "SEOUL – South Korea’s SK Hynix said on Dec 27 that it had started production of its next-generation eight-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for AI data centres.",
+      "SK Hynix said the next-generation high-bandwidth memory (HBM) chips offer major improvements in both performance and power efficiency, enabling artificial intelligence processors to handle complex workloads faster and more efficiently.",
+      "“By starting mass production early, we can supply production-grade units for qualification to multiple global customers,” said Justin Kim, president and chief marketing officer at SK Hynix, without specifying when the company would begin supplying the chips to customers.",
+      "“The production appears to be aimed at supplying commercial samples to multiple customers rather than large-volume shipments,” said M.S. Song, a senior principal analyst at Omdia.",
+      "“Actual mass production will depend on the timing of the later version of Rubin Ultra, which is likely to begin as early as the second half of 2027,” he said, referring to Nvidia’s next-generation Vera Rubin Ultra platform.",
+      "SK Hynix, long the dominant supplier of HBM chips, has been facing growing competition from Samsung Electronics, which has been quickly narrowing the gap in 2026.",
+      "Song expects Samsung’s HBM shipments to be comparable to those of SK Hynix in 2027.",
+      "SK Hynix’s HBM4E chips use more advanced sixth-generation 10-nanometre-class (1c) DRAM technology, enabling 32GB dies that offer more memory capacity than their predecessors used in its HBM4 chips. REUTERS"
     ]
   },
   "cna": {
-    "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
-    "teaser": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia’s 114 immigration checkpoints on Saturday morning.",
-    "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391",
+    "headline": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+    "teaser": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
+    "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
     "fullText": [
-      "SINGAPORE: Tens of thousands of travellers faced long queues at immigration checkpoints across Malaysia, including at the Johor-Singapore land border, on Saturday (Dec 26) morning after a major technical glitch disrupted the country's immigration clearance system.",
-      "Immigration officers had to clear both Malaysian and foreign travellers manually after computer-based clearance systems were believed to have gone down at about 9.30am, Malaysian news outlet The Star reported.",
-      "The technical issue was resolved at about 11.30am, with immigration clearance systems resuming normal operations, Berita Harian reported.",
-      "The New Straits Times reported that the Malaysian Border Control and Protection Agency (MCBA) activated manual immigration clearance after all autogates at the affected Johor checkpoints became unusable.",
-      "Johor's works, transportation, infrastructure and communications committee chairman Mohamad Fazli Mohamad Salleh said the disruption at the state's land checkpoints was reported at 9.40am.",
-      "He said the authorities immediately opened manual counters to manage the movement of travellers at both the Bangunan Sultan Iskandar and Sultan Abu Bakar CIQ complexes, the New Straits Times reported.",
-      "An official from Malaysia’s Home Ministry told The Star that the disruption affected almost all of the country’s 114 immigration checkpoints – comprising 56 sea, 30 land and 28 airport checkpoints – including Kuala Lumpur International Airport.",
-      "The outage could have been caused by a breakdown at the main immigration data centre in Putrajaya, added the official, who was not named.",
-      "Among the systems affected were MyBorderPass, which uses QR codes for immigration clearance, the National Integrated Immigration System (NIISe) and the Malaysian Immigration System (myIMMs), according to the Home Ministry official.",
-      "“Sarawak has the highest number of checkpoints with 34, followed by Johor (16) and Sabah (14),” the official said, adding that the disruption on Saturday affected not only foreigners but locals as well, The Star reported.",
-      "Describing the incident as a major disruption, the official said efforts were under way to restore the systems.",
-      "Immigration officers and Malaysian Volunteer Corps personnel have been deployed to manage the large crowds at both Johor land checkpoints as well as other major checkpoints nationwide, The Star reported.",
-      "Saturday’s incident marks the sixth major breakdown involving autogates at both Malaysia’s land checkpoints with Singapore in the past three years, according to The Star.",
-      "The Home Ministry official, cited by The Star, said that the outage could not have come at a worse time, with passenger movement at its peak during the Christmas holidays.",
-      "\"We hope travellers plan their journeys and check our social media channels before travelling,\" the official said.",
-      "An automated curation of our top stories to start your day."
+      "SINGAPORE: The recent spate of data breaches affecting organisations in Singapore involved the use of artificial intelligence-enabled tools, including agentic offensive frameworks (AOFs), the Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA) said on Sunday (Dec 27).",
+      "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said in a joint advisory.",
+      "They added that the police have established the identities of individuals who may have been linked to certain attacks.",
+      "“AOFs are software frameworks that can integrate artificial intelligence models and agents with cybersecurity tools,” the authorities said, pointing to ARTEX, CyberStrikeAI and Cairn as examples of AOFs.",
+      "AOFs can automate a wide range of offensive cybersecurity activities.",
+      "These include searching for and abusing default or compromised credentials, scanning for exposed systems, exploiting vulnerabilities and security misconfigurations and exploiting weaknesses in system design and application programming interfaces (APIs), moving within networks and extracting data, SPF and CSA said.",
+      "“While AOFs are largely designed for legitimate cybersecurity testing, they can also be misused by cybercriminals to plan attack sequences, execute tools against targets, analyse results and adapt their approaches,” the authorities said.",
+      "“By using AOFs, cybercriminals can launch cyberattacks at greater speed and scale, through the automation of attack steps and concurrently target multiple organisations.",
+      "“AOFs can also systematically search for potential security weaknesses and adapt their actions based on review of previous attacks.”",
+      "A wide range of cyber threat actors can make use of these capabilities. These range from cybercriminals seeking financial gain to state-sponsored advanced persistent threat actors pursuing objectives such as cyber espionage or disruption of critical services.",
+      "SPF and CSA investigations revealed that cybercriminals used AOFs, particularly ARTEX, in the recent spate of cyber incidents.",
+      "“These AOFs have been used to discover and exploit fundamental security weaknesses, including credentials or secrets exposed in publicly accessible assets, misconfigured systems, and inadequately secured internet-facing applications and APIs,” the authorities said.",
+      "According to an article on the website of cybersecurity technology company CrowdStrike, ARTEX is an open-source, multi-agent AI framework that was originally developed for autonomous penetration testing.",
+      "It involves the use of AI to identify and assess security weaknesses in authorised environments with limited human intervention. The police have established the identities of individuals who may be linked to select attacks, SPF and CSA said.",
+      "“While cybercrimes may be difficult to solve, especially when these actors are based overseas, the SPF has sought assistance from the relevant foreign law enforcement counterparts,” they added.",
+      "“SPF will spare no effort to pursue cybercriminals who commit crimes in Singapore, including those based overseas, working closely with our partners to do so.",
+      "“As investigations are ongoing, no further details can be disclosed at this juncture.”",
+      "On Wednesday, CSA said it had raised the National Cyber Threat Alert Level to a heightened state of alert amid intensifying cyber threats.",
+      "CSA earlier reported that the average monthly number of reported cyber incidents from September to mid-November was triple the January to August average.",
+      "The Personal Data Protection Commission also said on Wednesday that it would step up enforcement against organisations that fail to protect personal data , amid the surge in cyber incidents in Singapore.",
+      "With AOFs accelerating cyberattacks, there is great urgency for organisations to put security fundamentals in place and identify and address weaknesses before they are exploited, SPF and CSA said.",
+      "The authorities urged all organisations to take several actions to achieve this.",
+      "First, they should harden systems and reduce attack surfaces.",
+      "Second, they should discover vulnerabilities before they are exploited.",
+      "Third, they should shorten the time it takes to mitigate the risks posed by vulnerabilities."
     ]
   },
   "mom": {
     "headline": "Labour Market Report – Third Quarter 2026",
     "teaser": "The Ministry of Manpower's latest Labour Market Report shows that Singapore's labour market continued to grow in 3Q 2026. Amid sustained economic growth 1 , total employment 2 rose by 25,100, compared with an increase of 11,400 in 2Q 2026. The increase matched that recorded in 3Q 2025. Resident 3 employment grew by 4,1",
     "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026"
-  },
-  "lifeVocab": [
-    {
-      "en": "SimplyGo / Transit card",
-      "cn": "SimplyGo 支付系统 / 易通卡",
-      "def": "a contactless smart card or mobile payment system used to pay for public transportation fares in Singapore",
-      "ex": "I forgot to top up my SimplyGo account before tapping into the MRT station.",
-      "emoji": "💳"
-    },
-    {
-      "en": "MRT peak hours",
-      "cn": "地铁高峰时段",
-      "def": "the busiest times of day for subway travel, typically during morning and evening rush hours",
-      "ex": "Commuters are advised to travel slightly earlier to avoid the crowded MRT peak hours.",
-      "emoji": "🚇"
-    },
-    {
-      "en": "Priority seat",
-      "cn": "优先座位 / 关爱座",
-      "def": "a designated seat on public buses or trains reserved for elderly, pregnant, or mobility-impaired passengers",
-      "ex": "He immediately stood up to offer his priority seat to an expectant mother.",
-      "emoji": "🪑"
-    },
-    {
-      "en": "Interchange station",
-      "cn": "转换站 / 换乘站",
-      "def": "a railway station that connects multiple transit lines, allowing passengers to switch trains easily",
-      "ex": "Dhoby Ghaut is one of the busiest interchange stations connecting three different MRT lines.",
-      "emoji": "🚉"
-    },
-    {
-      "en": "Passenger service centre",
-      "cn": "乘客服务中心",
-      "def": "a customer service booth at transit stations providing travel assistance, fare top-ups, and lost item reports",
-      "ex": "If your card fails to scan at the gantry, ask the staff at the passenger service centre for help.",
-      "emoji": "ℹ️"
-    },
-    {
-      "en": "Platform screen doors",
-      "cn": "月台屏蔽门",
-      "def": "glass barriers at train platforms that remain closed until the train arrives safely at the station",
-      "ex": "Passengers should stand behind the yellow safety line until the platform screen doors open.",
-      "emoji": "🚪"
-    },
-    {
-      "en": "Feeder bus service",
-      "cn": "支线巴士服务",
-      "def": "a local bus route designed to shuttle residents between housing estates and major transit hubs",
-      "ex": "Taking the feeder bus service makes getting from home to the nearest MRT station very convenient.",
-      "emoji": "🚌"
-    },
-    {
-      "en": "Tap in / Tap out",
-      "cn": "刷卡进站 / 刷卡出站",
-      "def": "the action of scanning a smart card or mobile device at fare gates when entering or exiting transit",
-      "ex": "Always remember to tap out properly at the fare gate to ensure you are charged the correct fare.",
-      "emoji": "📲"
-    },
-    {
-      "en": "Ride-hailing service",
-      "cn": "网约车服务",
-      "def": "an on-demand transportation service booked through smartphone applications like Grab or Tada",
-      "ex": "During heavy downpours, booking a ride-hailing service can take longer than usual.",
-      "emoji": "🚗"
-    },
-    {
-      "en": "Off-peak discount",
-      "cn": "非高峰期票价优惠",
-      "def": "a reduced transit fare offered to commuters who travel outside peak rush hours",
-      "ex": "Early commuters can enjoy an off-peak discount if they tap in before 7:45 in the morning.",
-      "emoji": "🏷️"
-    }
-  ],
-  "levelVocab": [
-    {
-      "w": "acquiesce",
-      "ipa": "/ˌæk.wiˈes/",
-      "pos": "v.",
-      "cn": "默许；勉强同意",
-      "def": "to accept something reluctantly but without open protest",
-      "ex": "The management team decided to acquiesce to the auditors' demands for structural changes."
-    },
-    {
-      "w": "benchmark",
-      "ipa": "/ˈbentʃ.mɑːrk/",
-      "pos": "n.",
-      "cn": "基准；标杆",
-      "def": "a standard or point of reference against which other things may be evaluated or measured",
-      "ex": "The new customer satisfaction target set a higher benchmark for regional branches."
-    },
-    {
-      "w": "contingency",
-      "ipa": "/kənˈtɪn.dʒən.si/",
-      "pos": "n.",
-      "cn": "应急预案；突发事件",
-      "def": "a future event or circumstance that is possible but cannot be predicted with certainty",
-      "ex": "Finance managers set aside additional capital as a contingency for potential trade disruptions."
-    },
-    {
-      "w": "delineate",
-      "ipa": "/dɪˈlɪn.i.eɪt/",
-      "pos": "v.",
-      "cn": "勾勒；明确阐述",
-      "def": "to describe, portray, or define something with precision",
-      "ex": "The project proposal should clearly delineate the scope of work and core deliverables."
-    },
-    {
-      "w": "expedient",
-      "ipa": "/ɪkˈspiː.di.ənt/",
-      "pos": "adj.",
-      "cn": "权宜之计的；方便的",
-      "def": "convenient and practical for achieving a goal, though potentially lacking principle",
-      "ex": "Implementing temporary budget cuts was an expedient solution to offset immediate revenue shortfalls."
-    },
-    {
-      "w": "impediment",
-      "ipa": "/ɪmˈped.ə.mənt/",
-      "pos": "n.",
-      "cn": "障碍；阻碍",
-      "def": "a hindrance or obstruction in making progress or achieving an objective",
-      "ex": "Strict regulatory compliance rules remain the primary impediment to rapid expansion in foreign markets."
-    },
-    {
-      "w": "judicious",
-      "ipa": "/dʒuːˈdɪʃ.əs/",
-      "pos": "adj.",
-      "cn": "明智的；审慎的",
-      "def": "having, showing, or done with good judgment and careful thought",
-      "ex": "The CFO advocated for a judicious allocation of resources during economic uncertainty."
-    },
-    {
-      "w": "lucrative",
-      "ipa": "/ˈluː.krə.tɪv/",
-      "pos": "adj.",
-      "cn": "获利丰厚的；赚钱的",
-      "def": "producing a significant amount of profit or monetary gain",
-      "ex": "Securing the government tender turned out to be a highly lucrative opportunity for the startup."
-    },
-    {
-      "w": "stipulate",
-      "ipa": "/ˈstɪp.jə.leɪt/",
-      "pos": "v.",
-      "cn": "规定；明确要求",
-      "def": "to demand or specify a requirement as part of an official agreement or contract",
-      "ex": "The terms of the contract stipulate that payment must be finalized within thirty calendar days."
-    },
-    {
-      "w": "unilateral",
-      "ipa": "/ˌjuː.nəˈlæt.ər.əl/",
-      "pos": "adj.",
-      "cn": "单方面的",
-      "def": "performed by or affecting only one group or party involved in a situation without consensus",
-      "ex": "The company's unilateral decision to modify working hours sparked pushback from employee representatives."
-    }
-  ],
-  "listening": {
-    "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Green Fleet Subsidies for Urban Logistics",
-    "transcript": "Singapore has announced a new <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈnɪʃ.ə.tɪv/ (n.) an official new plan or action taken to solve a problem — 新举措 / 倡议\">initiative</span> to accelerate the electrification of urban delivery fleets across commercial centers. Under the expanded grant framework, local logistics operators can receive subsidies to purchase electric commercial vehicles and adopt smart route planning systems. Transport officials noted that reducing <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/iˈmɪʃ.ənz/ (n.) substances, especially greenhouse gases, released into the air — 排放物\">emissions</span> in middle-mile delivery is vital for reaching Singapore's net-zero climate goals. Small and medium-sized logistics <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈen.tə.praɪ.zɪz/ (n.) businesses or business organizations — 企业 / 商业组织\">enterprises</span> are expected to benefit most from the newly installed charging hubs."
-  },
-  "economistArticle": {
-    "title": "Private Credit Survived Its Horrible Year, But Rising Defaults Threaten a Sequel",
-    "paras": [
-      "Private credit asset managers spent much of the past year convincing skeptics that their rapidly expanding asset class could weather steep interest-rate hikes. For a while, non-bank lenders appeared <span class=\"voc\">triumphant</span>, as high benchmark yields bolstered cash returns while corporate borrower defaults remained surprisingly muted. However, direct lenders now confront a far more <span class=\"voc\">treacherous</span> terrain as prolonged elevated borrowing costs gradually erode the balance sheets of mid-sized corporate borrowers.",
-      "The sector's <span class=\"voc\">resilience</span> during its self-proclaimed annus horribilis rested largely on flexible loan restructuring and payment-in-kind arrangements. Lenders routinely permitted struggling corporate borrowers to defer cash interest payments by adding unpaid sums directly to their total debt principal. <span class=\"gem\">While this mechanism <span class=\"voc\">insulated</span> funds from immediate write-downs, financial critics argue that it merely disguised underlying credit distress and deferred inevitable corporate <span class=\"voc\">insolvencies</span>.</span>",
-      "As high interest rates persist longer than central bank policymakers initially signaled, middle-market borrowers face severely <span class=\"voc\">deteriorating</span> debt-service coverage ratios. Many private equity sponsors, having acquired mid-sized firms at peak valuations during the ultra-low-interest era, now hesitate to inject fresh equity capital into distressed portfolio companies. Consequently, credit rating analysts project a creeping wave of defaults across software, healthcare, and consumer sectors where leverage metrics remain excessively strained.",
-      "Furthermore, liquidity constraints among private debt vehicles could exacerbate systemic vulnerability if investor redemptions begin to accelerate. Institutional investors, already burdened by broader portfolio illiquidity, are scrutinizing non-performing private credit assets far more closely than before. The inherent <span class=\"voc\">opacity</span> of private asset valuations makes assessing true balance sheet <span class=\"voc\">impairments</span> difficult, prompting regulatory agencies across major financial hubs to demand greater operational transparency.",
-      "Private credit has undoubtedly proven its staying power as an essential structural alternative to traditional <span class=\"voc\">syndicated</span> bank loans. Yet, the upcoming economic cycle will test whether direct lenders possess the operational expertise required to navigate workouts and asset foreclosures. <span class=\"gem\">If corporate defaults rise sharply, the industry's touted resilience could swiftly yield to an <span class=\"voc\">arduous</span> period of painful financial restructuring.</span>"
-    ],
-    "cn": "在过去一年的大部分时间里，私人信贷资产管理公司都在向怀疑者证明，他们快速扩张的资产类别能够抵御大幅加息的冲击。有一段时间，非银行贷款机构似乎胜券在握，因为高基准收益率推高了现金回报，而企业借款人的违约率依然出奇地低。然而，随着长期高企的借贷成本逐步侵蚀中型企业的资产负债表，直接贷款机构正面临着一个要危险得多的局面。\n\n该行业在其自称的“灾难之年”中展现出的韧性，主要得益于灵活的贷款重组和实物支付安排。贷款机构定期允许陷入困境的企业借款人延期支付现金利息，只需将未付金额直接计入总债务本金即可。尽管这种机制使基金免受即时资产减值的影响，但金融批评人士指出，这仅仅掩盖了潜在的信贷危机，并推迟了不可避免的企业无力偿付局面的爆发。\n\n随着高利率持续的时间超过各国央行最初给出的信号，中型市场借款人正面临严重恶化的债务偿付保障比率。许多私募股权赞助商在超低利率时代以估值顶峰收购了中型公司，如今却犹豫是否要向陷入困境的投资组合资产注入新的股本资金。因此，信贷评级分析师预计，在杠杆率指标过于紧张的软件、医疗保健和面向消费者的领域，将掀起一轮渐进式的违约潮。\n\n此外，如果投资者赎回开始加速，私人债务工具的流动性限制可能会加剧系统性脆弱性。机构投资者本身已被更广泛的资产组合流动性不足所累，目前正在比以往更严格地审查不良私人信贷资产。私人资产估值天然的透明度不足，使得评估真实的资产负债表减值变得极为困难，这也促使各大金融中心监管机构要求提高业务透明度。\n\n毫无疑问，私人信贷已经证明了其作为传统银团贷款重要替代方案的持久生命力。然而，接下来的经济周期将考验直接贷款机构是否具备应对债务重组和资产处置所需的专业操作能力。如果企业违约率大幅上升，该行业被广泛吹捧的韧性可能会迅速演变成一段痛苦且艰难的金融重组期。",
-    "vocab": [
-      {
-        "w": "triumphant",
-        "ipa": "/traɪˈʌm.fənt/",
-        "pos": "adj.",
-        "mean": "胜券在握的；得胜的",
-        "def": "feeling or showing great happiness or pride because of a success or victory",
-        "ex": "Non-bank lenders appeared triumphant despite broader macroeconomic turbulence."
-      },
-      {
-        "w": "treacherous",
-        "ipa": "/ˈtretʃ.ər.əs/",
-        "pos": "adj.",
-        "mean": "危险的；变幻莫测的",
-        "def": "presenting hidden, unpredictable, or dangerous hazards",
-        "ex": "Lenders face a far more treacherous terrain as borrowing costs remain elevated."
-      },
-      {
-        "w": "resilience",
-        "ipa": "/rɪˈzɪl.jəns/",
-        "pos": "n.",
-        "mean": "韧性；恢复力",
-        "def": "the capacity to recover quickly from difficulties or withstand hardship",
-        "ex": "The asset class demonstrated unexpected resilience during the initial interest rate hikes."
-      },
-      {
-        "w": "insulated",
-        "ipa": "/ˈɪn.syə.leɪ.tɪd/",
-        "pos": "v.",
-        "mean": "免受影响的；隔离的",
-        "def": "protected from unpleasant financial consequences or unfavorable influences",
-        "ex": "Payment terms insulated fund managers from reporting immediate mark-to-market losses."
-      },
-      {
-        "w": "insolvencies",
-        "ipa": "/ɪnˈsɒl.vən.siz/",
-        "pos": "n.",
-        "mean": "无力偿付；破产状态",
-        "def": "instances of being unable to pay debts owed to creditors",
-        "ex": "Delaying interest payments merely deferred inevitable corporate insolvencies."
-      },
-      {
-        "w": "deteriorating",
-        "ipa": "/dɪˈtɪə.ri.ə.reɪ.tɪŋ/",
-        "pos": "adj.",
-        "mean": "恶化的；变差的",
-        "def": "becoming progressively worse in quality or financial strength",
-        "ex": "Middle-market companies are contending with deteriorating debt-service ratios."
-      },
-      {
-        "w": "opacity",
-        "ipa": "/oʊˈpæs.ə.ti/",
-        "pos": "n.",
-        "mean": "不透明；晦涩",
-        "def": "the quality of being difficult to understand, observe, or evaluate",
-        "ex": "The opacity of private valuation models prompted calls for stricter regulatory oversight."
-      },
-      {
-        "w": "impairments",
-        "ipa": "/ɪmˈpeə.mənts/",
-        "pos": "n.",
-        "mean": "减值；损伤",
-        "def": "reductions in the recorded financial value of assets on balance sheets",
-        "ex": "Regulators are attempting to gauge true balance sheet impairments among direct lenders."
-      },
-      {
-        "w": "syndicated",
-        "ipa": "/ˈsɪn.dɪ.keɪ.tɪd/",
-        "pos": "adj.",
-        "mean": "银团的；联合提供的",
-        "def": "finance or loans provided jointly by a group of financial institutions",
-        "ex": "Private credit grew rapidly as an alternative to traditional syndicated bank loans."
-      },
-      {
-        "w": "arduous",
-        "ipa": "/ˈɑːdʒ.u.əs/",
-        "pos": "adj.",
-        "mean": "艰难的；费力的",
-        "def": "involving or requiring strenuous effort and persistent energy",
-        "ex": "Lenders may soon enter an arduous period of complex debt restructuring."
-      }
-    ],
-    "gems": [
-      {
-        "s": "While this mechanism insulated funds from immediate write-downs, financial critics argue that it merely disguised underlying credit distress and deferred inevitable corporate insolvencies.",
-        "why": "This sentence effectively uses a subordinate contrast clause starting with 'While' to balance short-term accounting protection against long-term systemic risk. 这句话巧妙地利用以 While 开头的让步从句，将短期账面保护与长期系统性风险进行了有力的对比。"
-      },
-      {
-        "s": "If corporate defaults rise sharply, the industry's touted resilience could swiftly yield to an arduous period of painful financial restructuring.",
-        "why": "The sentence combines a conditional structure with evocative phrasing like 'touted resilience' and 'swiftly yield to' to deliver a clear and forceful analytical forecast. 该句运用条件句结构，配合 touted resilience 与 swiftly yield to 等生动的表达，构筑了观点鲜明且具说服力的分析预测。"
-      }
-    ]
   }
 }
