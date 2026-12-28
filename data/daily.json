@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T06:05:28.366508+00:00",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:01:04.434239+00:00",
   "economist": {
     "headline": "How private credit toughed out its annus horribilis",
     "teaser": "Rising defaults threaten a sequel",
@@ -19,50 +19,35 @@
     ]
   },
   "st": {
-    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-    "teaser": "The two companies are major suppliers of critical components for AI data centres.",
-    "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+    "headline": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+    "teaser": "The higher output came on the back of sustained demand for AI- and semiconductor-related products.",
+    "url": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
     "fullText": [
-      "SEOUL – South Korea’s SK Hynix said on Dec 27 that it had started production of its next-generation eight-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for AI data centres.",
-      "SK Hynix said the next-generation high-bandwidth memory (HBM) chips offer major improvements in both performance and power efficiency, enabling artificial intelligence processors to handle complex workloads faster and more efficiently.",
-      "“By starting mass production early, we can supply production-grade units for qualification to multiple global customers,” said Justin Kim, president and chief marketing officer at SK Hynix, without specifying when the company would begin supplying the chips to customers.",
-      "“The production appears to be aimed at supplying commercial samples to multiple customers rather than large-volume shipments,” said M.S. Song, a senior principal analyst at Omdia.",
-      "“Actual mass production will depend on the timing of the later version of Rubin Ultra, which is likely to begin as early as the second half of 2027,” he said, referring to Nvidia’s next-generation Vera Rubin Ultra platform.",
-      "SK Hynix, long the dominant supplier of HBM chips, has been facing growing competition from Samsung Electronics, which has been quickly narrowing the gap in 2026.",
-      "Song expects Samsung’s HBM shipments to be comparable to those of SK Hynix in 2027.",
-      "SK Hynix’s HBM4E chips use more advanced sixth-generation 10-nanometre-class (1c) DRAM technology, enabling 32GB dies that offer more memory capacity than their predecessors used in its HBM4 chips. REUTERS"
+      "SINGAPORE – Singapore’s manufacturing output expanded in November on the back of sustained demand for AI- and semiconductor-related products that support the electronics and precision engineering sectors.",
+      "Factory output grew 10.8% year on year, up from October’s revised pace of 6.2%, according to data released by the Economic Development Board (EDB) on Dec 28. The precision engineering, electronics and chemicals clusters recorded year-on-year output growth, while output in the remaining clusters declined.",
+      "The figure marginally exceeded the 10% forecast by economists in a Bloomberg poll. Excluding the highly volatile biomedical manufacturing sector, output increased 14.3%.",
+      "The precision engineering cluster saw output increase by 54.7%, keeping pace with the 55.3% growth recorded in October. The expansion was led by higher production of semiconductor equipment in the machinery and systems segment, which grew by 69.6%.",
+      "The precision modules and components segment also expanded by 6.7%, with higher output of metal precision components, dies, moulds, tools, jigs and fixtures , and electric motors.",
+      "The electronics cluster grew 14.4%, higher than the 6.3% growth recorded in the previous month, with all segments expanding on the back of sustained AI-related demand that has driven the cluster’s growth for most of 2026. In particular, output from the infocommunications and consumer electronics segment grew the most at 53.2%.",
+      "The chemicals cluster expanded marginally by 0.8%, with the other chemicals segment recording 10.5% growth with higher output of fragrances. Meanwhile, the specialities segment expanded 7.5% as it saw higher output of industrial gases and basic chemicals. Petroleum output also rose 3.1%, partly due to the low base a year ago arising from plant maintenance shutdowns.",
+      "But the growth was offset by a steep decline in the petrochemicals segment, which contracted 22.8%, as soft demand and continued feedstock supply disruptions continued to weigh on production. The segment has contracted over 20% for the last three months.",
+      "General manufacturing industries declined 1.8%, reflecting lower output of commercial printing in the printing segment, which contracted 8.1%. Beverage products, cocoa and animal feeds also saw lower output in the food, beverages and tobacco segment, which declined by 2.4%.",
+      "Despite a significant expansion of 34.5% in the land transport engineering segment, the transport engineering segment still declined 1.9% overall, marking the second straight month that the industry has contracted.",
+      "The growth was outweighed by a decline of 16.3% in the marine and offshore engineering cluster, with lower shipyard activity and weak production of oil and gas field equipment.",
+      "Biomedical manufacturing declined 15.4%. The pharmaceuticals segment contracted 29.8%, largely due to a different mix of active pharmaceutical ingredients produced compared with a year ago. The medical technology segment also contracted 5.9% amid softer export demand."
     ]
   },
   "cna": {
-    "headline": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
-    "teaser": "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said.",
-    "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+    "headline": "Philippines extends pork import ban, allows limited exemptions",
+    "teaser": "Philippines extends pork import ban, allows limited exemptions",
+    "url": "https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
     "fullText": [
-      "SINGAPORE: The recent spate of data breaches affecting organisations in Singapore involved the use of artificial intelligence-enabled tools, including agentic offensive frameworks (AOFs), the Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA) said on Sunday (Dec 27).",
-      "The tools are believed to have been deployed by threat actors based overseas, SPF and CSA said in a joint advisory.",
-      "They added that the police have established the identities of individuals who may have been linked to certain attacks.",
-      "“AOFs are software frameworks that can integrate artificial intelligence models and agents with cybersecurity tools,” the authorities said, pointing to ARTEX, CyberStrikeAI and Cairn as examples of AOFs.",
-      "AOFs can automate a wide range of offensive cybersecurity activities.",
-      "These include searching for and abusing default or compromised credentials, scanning for exposed systems, exploiting vulnerabilities and security misconfigurations and exploiting weaknesses in system design and application programming interfaces (APIs), moving within networks and extracting data, SPF and CSA said.",
-      "“While AOFs are largely designed for legitimate cybersecurity testing, they can also be misused by cybercriminals to plan attack sequences, execute tools against targets, analyse results and adapt their approaches,” the authorities said.",
-      "“By using AOFs, cybercriminals can launch cyberattacks at greater speed and scale, through the automation of attack steps and concurrently target multiple organisations.",
-      "“AOFs can also systematically search for potential security weaknesses and adapt their actions based on review of previous attacks.”",
-      "A wide range of cyber threat actors can make use of these capabilities. These range from cybercriminals seeking financial gain to state-sponsored advanced persistent threat actors pursuing objectives such as cyber espionage or disruption of critical services.",
-      "SPF and CSA investigations revealed that cybercriminals used AOFs, particularly ARTEX, in the recent spate of cyber incidents.",
-      "“These AOFs have been used to discover and exploit fundamental security weaknesses, including credentials or secrets exposed in publicly accessible assets, misconfigured systems, and inadequately secured internet-facing applications and APIs,” the authorities said.",
-      "According to an article on the website of cybersecurity technology company CrowdStrike, ARTEX is an open-source, multi-agent AI framework that was originally developed for autonomous penetration testing.",
-      "It involves the use of AI to identify and assess security weaknesses in authorised environments with limited human intervention. The police have established the identities of individuals who may be linked to select attacks, SPF and CSA said.",
-      "“While cybercrimes may be difficult to solve, especially when these actors are based overseas, the SPF has sought assistance from the relevant foreign law enforcement counterparts,” they added.",
-      "“SPF will spare no effort to pursue cybercriminals who commit crimes in Singapore, including those based overseas, working closely with our partners to do so.",
-      "“As investigations are ongoing, no further details can be disclosed at this juncture.”",
-      "On Wednesday, CSA said it had raised the National Cyber Threat Alert Level to a heightened state of alert amid intensifying cyber threats.",
-      "CSA earlier reported that the average monthly number of reported cyber incidents from September to mid-November was triple the January to August average.",
-      "The Personal Data Protection Commission also said on Wednesday that it would step up enforcement against organisations that fail to protect personal data , amid the surge in cyber incidents in Singapore.",
-      "With AOFs accelerating cyberattacks, there is great urgency for organisations to put security fundamentals in place and identify and address weaknesses before they are exploited, SPF and CSA said.",
-      "The authorities urged all organisations to take several actions to achieve this.",
-      "First, they should harden systems and reduce attack surfaces.",
-      "Second, they should discover vulnerabilities before they are exploited.",
-      "Third, they should shorten the time it takes to mitigate the risks posed by vulnerabilities."
+      "MANILA, Dec 28 : The Philippines' ban on pork imports will remain in place until February 25 after the agriculture ministry said on Monday that it had extended the restriction by 30 days to protect the domestic hog industry from foreign competition.",
+      "• The Department of Agriculture also said in a statement it would allow qualified meat processors to import limited volumes of pork to ensure supplies were sufficient for their operations",
+      "• The exemption will cover up to 9,100 metric tons of pork imports between December 26 and February 25, with shipments restricted to processing and not to be sold directly to consumers",
+      "• Agriculture Secretary Francisco Tiu Laurel said the government needed to strike a balance between protecting local hog raisers and ensuring that its food processors had enough raw materials",
+      "• The ministry imposed the original 60-day restriction in November, saying local producers had lost 27.9 billion pesos ($435.52 million) in the first seven months of 2026",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
     ]
   },
   "mom": {
