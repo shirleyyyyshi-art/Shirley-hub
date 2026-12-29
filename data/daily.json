@@ -1,53 +1,84 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T07:01:04.434239+00:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:26:43.872358+00:00",
   "economist": {
-    "headline": "How private credit toughed out its annus horribilis",
-    "teaser": "Rising defaults threaten a sequel",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+    "headline": "AI is making recruiters return to old talent-hunting ways",
+    "teaser": "Bot-generated CVs are eroding the value of digital applications",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
     "vocab": [
       {
-        "word": "toughed",
+        "word": "recruiters",
         "phonetic": "",
-        "def": "To endure."
+        "def": "Agent noun of recruit; one who recruits, particularly one employed to recruit others."
       },
       {
-        "word": "defaults",
-        "phonetic": "",
-        "def": "The condition of failing to meet an obligation."
+        "word": "hunting",
+        "phonetic": "/ˈhʌntɪŋ/",
+        "def": "The act of finding and killing a wild animal, either for sport or with the intention of using its parts to make food, clothes, etc."
       }
     ]
   },
   "st": {
-    "headline": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
-    "teaser": "The higher output came on the back of sustained demand for AI- and semiconductor-related products.",
-    "url": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
+    "headline": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
+    "teaser": "Hackers are shifting their attention to compromising the technology infrastructure that moves money.",
+    "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
     "fullText": [
-      "SINGAPORE – Singapore’s manufacturing output expanded in November on the back of sustained demand for AI- and semiconductor-related products that support the electronics and precision engineering sectors.",
-      "Factory output grew 10.8% year on year, up from October’s revised pace of 6.2%, according to data released by the Economic Development Board (EDB) on Dec 28. The precision engineering, electronics and chemicals clusters recorded year-on-year output growth, while output in the remaining clusters declined.",
-      "The figure marginally exceeded the 10% forecast by economists in a Bloomberg poll. Excluding the highly volatile biomedical manufacturing sector, output increased 14.3%.",
-      "The precision engineering cluster saw output increase by 54.7%, keeping pace with the 55.3% growth recorded in October. The expansion was led by higher production of semiconductor equipment in the machinery and systems segment, which grew by 69.6%.",
-      "The precision modules and components segment also expanded by 6.7%, with higher output of metal precision components, dies, moulds, tools, jigs and fixtures , and electric motors.",
-      "The electronics cluster grew 14.4%, higher than the 6.3% growth recorded in the previous month, with all segments expanding on the back of sustained AI-related demand that has driven the cluster’s growth for most of 2026. In particular, output from the infocommunications and consumer electronics segment grew the most at 53.2%.",
-      "The chemicals cluster expanded marginally by 0.8%, with the other chemicals segment recording 10.5% growth with higher output of fragrances. Meanwhile, the specialities segment expanded 7.5% as it saw higher output of industrial gases and basic chemicals. Petroleum output also rose 3.1%, partly due to the low base a year ago arising from plant maintenance shutdowns.",
-      "But the growth was offset by a steep decline in the petrochemicals segment, which contracted 22.8%, as soft demand and continued feedstock supply disruptions continued to weigh on production. The segment has contracted over 20% for the last three months.",
-      "General manufacturing industries declined 1.8%, reflecting lower output of commercial printing in the printing segment, which contracted 8.1%. Beverage products, cocoa and animal feeds also saw lower output in the food, beverages and tobacco segment, which declined by 2.4%.",
-      "Despite a significant expansion of 34.5% in the land transport engineering segment, the transport engineering segment still declined 1.9% overall, marking the second straight month that the industry has contracted.",
-      "The growth was outweighed by a decline of 16.3% in the marine and offshore engineering cluster, with lower shipyard activity and weak production of oil and gas field equipment.",
-      "Biomedical manufacturing declined 15.4%. The pharmaceuticals segment contracted 29.8%, largely due to a different mix of active pharmaceutical ingredients produced compared with a year ago. The medical technology segment also contracted 5.9% amid softer export demand."
+      "SINGAPORE – The cyberattack on Maybank Singapore that resulted in unauthorised fund transfers has raised a bigger question for the banking industry: What happens when the systems that customers and banks trust to move money become the target of hackers?",
+      "The incident, which affected about 1,160 customers, including 138 who experienced unauthorised fund transfers totalling $227,000, comes as Singapore’s financial sector faces warnings of increasingly sophisticated cyber threats powered by artificial intelligence.",
+      "While the method used in the Maybank attack has yet to be publicly established, cybersecurity experts said the broader threat landscape is shifting.",
+      "Rather than targeting individual customers to steal passwords or trick them into approving payments, attackers are increasingly looking for weaknesses in the technology infrastructure that financial institutions depend on.",
+      "“The most worrying development is not that hackers are using AI, but that they are increasingly targeting the tech infrastructure that financial institutions trust to move money,” said Raju Chellam, chairman of cloud and data standards at the IT Standards Committee.",
+      "“Customers can protect their passwords, avoid phishing links and use multi-factor authentication, yet lose money if the underlying payment infrastructure is compromised,” he added.",
+      "There is also a secondary risk that warrants attention.",
+      "Nicky Choo, vice-president and general manager for Asia-Pacific at Mimecast, a cybersecurity firm, said a cyberattack could create a second window of opportunity for criminals to scam bank customers.",
+      "When customers are waiting for updates from their bank, scammers may send fake messages claiming to help restore banking access, verify transactions or arrange refunds.",
+      "These messages can seem genuine because they refer to a real cyberincident and exploit customers’ trust in their bank. Criminals may not even need information stolen in the original attack to make their scams convincing, Choo said.",
+      "Other experts warned that while the amount of money stolen may seem small, the attack could be a test by criminals to probe the bank’s infrastructure, identify weaknesses and assess how far they can penetrate its systems.",
+      "Cyberattacks are becoming harder to detect because they increasingly resemble legitimate activity, experts said.",
+      "AI has made attacks more convincing by helping criminals personalise phishing messages and imitate communication styles across e-mails, phone calls and messaging platforms.",
+      "Newer agentic AI tools can also automate parts of an attack, allowing criminals to launch attacks faster and on a much larger scale, experts said.",
+      "With attackers increasingly targeting the systems that process, approve and execute transactions, instead of merely stealing passwords, banks face a growing challenge.",
+      "Weaknesses may be found in external software providers, payment gateways, cloud infrastructure or digital connections between banks and other organisations.",
+      "The Bybit heist illustrates this shift in which hackers exploit trusted technology infrastructure, rather than attack individual account holders.",
+      "In February 2025, hackers stole about US$1.5 billion (S$1.95 billion) in Ethereum after compromising a developer’s computer linked to Safe, a cryptocurrency wallet infrastructure provider. They manipulated the transaction-signing interface so that a fraudulent transfer appeared legitimate.",
+      "Similar methods have been reported in corporate enterprise resource planning systems in China. Attackers penetrated systems, modified software code and generated fraudulent payment instructions.",
+      "In both cases, the aim was to manipulate transactions rather than simply steal login credentials.",
+      "“Criminals don’t always need to break through the front door. They can use legitimate employee access to get where they want to go,” said Andrew Kay, cloud security company Illumio’s director of systems engineering for Asia-Pacific and Japan.",
+      "“That’s a very real risk for traditional banks too. What’s important is limiting what that access allows someone to reach, so a compromised employee account or device doesn’t provide a pathway into critical banking systems.”",
+      "Chellam, who teaches AI and cybersecurity at the Singapore University of Technology and Design, said attackers are discovering that compromising systems responsible for approving and executing transactions can be more profitable than attacking thousands of individual customers.",
+      "The interconnectivity of the banking ecosystem means a weakness in one component could expose multiple institutions or customers to vulnerability in their payment processes.",
+      "AI has added another dimension to potential threats by making hacking techniques faster, cheaper and easier to deploy even without expertise, experts said.",
+      "AI tools can now help attackers analyse software code for vulnerabilities, write or modify malicious scripts, produce convincing phishing communications, and troubleshoot malware.",
+      "Kay said: “We’re seeing more challenges emerge with AI. Illumio research found that 41% of Singapore organisations have had an AI tool or agent connect to systems without security approval, compared with 26% globally.",
+      "“For Singapore, as a major regional financial hub, that’s a concern. Banks need to know exactly what can access their critical systems and be able to cut those connections quickly when something goes wrong.”",
+      "Traditional fraud detection systems may miss the warning signs as banks typically monitor unusual login locations, transaction patterns and deviations from customers’ normal behaviour.",
+      "But when attackers compromise a trusted system, payment instructions can originate from authorised interfaces and pass through security controls without triggering the usual alerts."
     ]
   },
   "cna": {
-    "headline": "Philippines extends pork import ban, allows limited exemptions",
-    "teaser": "Philippines extends pork import ban, allows limited exemptions",
-    "url": "https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
+    "headline": "For first time in decades, South Korea’s foreign adoptions are at zero",
+    "teaser": "The government has approved one cross-border adoption this year, for a child expected to join an aunt in the United States.",
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-foreign-adoptions-zero-first-time-decades-6740776",
     "fullText": [
-      "MANILA, Dec 28 : The Philippines' ban on pork imports will remain in place until February 25 after the agriculture ministry said on Monday that it had extended the restriction by 30 days to protect the domestic hog industry from foreign competition.",
-      "• The Department of Agriculture also said in a statement it would allow qualified meat processors to import limited volumes of pork to ensure supplies were sufficient for their operations",
-      "• The exemption will cover up to 9,100 metric tons of pork imports between December 26 and February 25, with shipments restricted to processing and not to be sold directly to consumers",
-      "• Agriculture Secretary Francisco Tiu Laurel said the government needed to strike a balance between protecting local hog raisers and ensuring that its food processors had enough raw materials",
-      "• The ministry imposed the original 60-day restriction in November, saying local producers had lost 27.9 billion pesos ($435.52 million) in the first seven months of 2026",
-      "Our chief editor shares analysis and picks of the week's biggest news every Saturday."
+      "SEOUL: South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said on Tuesday (Dec 29), as it moves to shut down a foreign adoption programme tarnished by widespread fraud and wrongful family separations .",
+      "Yoon Jang-yeol, director of the Health and Welfare Ministry’s adoption policy team, told The Associated Press that South Korea has not approved any foreign adoption by non-relatives since July 2025, when the government took over adoption and post-adoption services from private agencies that had largely controlled them for decades.",
+      "The government has approved one cross-border adoption this year, for a child expected to join an aunt in the United States. Yoon said the handling of that case aligned with the principles of the Hague Adoption Convention, which sets safeguards for international adoptions and gives preference to placing children with relatives. South Korea ratified the treaty in June 2025, after years of delay.",
+      "No country has sent its children abroad for adoption longer than South Korea has. For more than seven decades, beginning after the 1950 to 1953 Korean War, the country has sent about 200,000 children to adoptive families in the United States, Europe and other Western nations, creating what’s believed to be the world’s largest diaspora of adoptees.",
+      "The country was then ruled by military governments that saw adoption as a way to reduce the number of mouths to feed, remove children they deemed socially undesirable, including those born to unwed mothers or poor families, and deepen relations with the West.",
+      "After years of reforms aimed at strengthening oversight and helping struggling families keep their children, South Korea announced in December 2025 that it plans to phase out foreign adoptions by 2029.",
+      "South Korea approved foreign adoptions of 79 children in 2023, 58 in 2024 and 24 children in 2025, down from about 2,000 a year in the 1990s and 2000s, and more than 8,300 a year during the mid-1980s.",
+      "“While the goal is to completely end (foreign adoptions) by 2029, the government’s intent is to keep the number at zero even before then, if possible,” said Yoon.",
+      "“Realistically, sending children abroad for adoption has become very difficult under our current adoption system.”",
+      "During the height of adoptions, thousands of children were then falsely registered as abandoned to make them eligible for adoption under Western laws, even though records suggest most had known relatives.",
+      "Competing for profit, private adoption agencies paid hospitals and orphanages for newborns and other children, sometimes switching their identities to keep adoptions on track when a child died, fell too ill to travel or was reclaimed by relatives.",
+      "Western governments, eager to meet domestic demand for adoptable children, ignored widespread signs of fraud and at times pressed Seoul to keep the children coming.",
+      "A South Korean truth-finding commission in 2025 concluded that the government was responsible for facilitating an adoption program plagued by fraud and abuse as it sought to reduce welfare costs. The findings broadly aligned with earlier reporting by the AP in collaboration with Frontline (PBS).",
+      "Following a recommendation by the commission, President Lee Jae Myung last year apologised to adoptees and their families, saying in a Facebook post that he felt “heavy-hearted” over their suffering, and urging officials to find better ways to help adoptees locate their birth families.",
+      "Lee’s government is considering major changes to how South Korea handles adoptees’ requests for access to adoption records and help finding their birth families, efforts often derailed by inaccurate or falsified records.",
+      "The process is currently overseen by the National Center for the Rights of the Child, an agency under the Health Ministry. Officials are considering giving a larger role to the Overseas Koreans Agency, which falls under the Foreign Ministry and is seen as better equipped to streamline services for adoptees and coordinate with Western countries that received Korean children for adoption.",
+      "Lawmakers are also debating several bills to improve adoptees’ access to birth-family information, including by easing privacy restrictions.",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday.",
+      "An automated curation of our top stories to start your day."
     ]
   },
   "mom": {
