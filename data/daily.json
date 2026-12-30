@@ -1,82 +1,44 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T07:26:43.872358+00:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T06:53:00.660908+00:00",
   "economist": {
-    "headline": "AI is making recruiters return to old talent-hunting ways",
-    "teaser": "Bot-generated CVs are eroding the value of digital applications",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+    "headline": "Will the stock market crash at last in 2027?",
+    "teaser": "Not necessarily. But growth in profits looks unsustainably hot",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
     "vocab": [
       {
-        "word": "recruiters",
-        "phonetic": "",
-        "def": "Agent noun of recruit; one who recruits, particularly one employed to recruit others."
+        "word": "necessarily",
+        "phonetic": "/ˌnɛsəˈsɛɹəli/",
+        "def": "Inevitably; of necessity."
       },
       {
-        "word": "hunting",
-        "phonetic": "/ˈhʌntɪŋ/",
-        "def": "The act of finding and killing a wild animal, either for sport or with the intention of using its parts to make food, clothes, etc."
+        "word": "profits",
+        "phonetic": "/ˈpɹɒfɪts/",
+        "def": "Total income or cash flow minus expenditures. The money or other benefit a non-governmental organization or individual receives in exchange for products and services sold at an advertised price."
       }
     ]
   },
   "st": {
-    "headline": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
-    "teaser": "Hackers are shifting their attention to compromising the technology infrastructure that moves money.",
-    "url": "https://www.straitstimes.com/business/maybank-breach-raises-bigger-questions-about-singapore-banks-cyberdefences",
-    "fullText": [
-      "SINGAPORE – The cyberattack on Maybank Singapore that resulted in unauthorised fund transfers has raised a bigger question for the banking industry: What happens when the systems that customers and banks trust to move money become the target of hackers?",
-      "The incident, which affected about 1,160 customers, including 138 who experienced unauthorised fund transfers totalling $227,000, comes as Singapore’s financial sector faces warnings of increasingly sophisticated cyber threats powered by artificial intelligence.",
-      "While the method used in the Maybank attack has yet to be publicly established, cybersecurity experts said the broader threat landscape is shifting.",
-      "Rather than targeting individual customers to steal passwords or trick them into approving payments, attackers are increasingly looking for weaknesses in the technology infrastructure that financial institutions depend on.",
-      "“The most worrying development is not that hackers are using AI, but that they are increasingly targeting the tech infrastructure that financial institutions trust to move money,” said Raju Chellam, chairman of cloud and data standards at the IT Standards Committee.",
-      "“Customers can protect their passwords, avoid phishing links and use multi-factor authentication, yet lose money if the underlying payment infrastructure is compromised,” he added.",
-      "There is also a secondary risk that warrants attention.",
-      "Nicky Choo, vice-president and general manager for Asia-Pacific at Mimecast, a cybersecurity firm, said a cyberattack could create a second window of opportunity for criminals to scam bank customers.",
-      "When customers are waiting for updates from their bank, scammers may send fake messages claiming to help restore banking access, verify transactions or arrange refunds.",
-      "These messages can seem genuine because they refer to a real cyberincident and exploit customers’ trust in their bank. Criminals may not even need information stolen in the original attack to make their scams convincing, Choo said.",
-      "Other experts warned that while the amount of money stolen may seem small, the attack could be a test by criminals to probe the bank’s infrastructure, identify weaknesses and assess how far they can penetrate its systems.",
-      "Cyberattacks are becoming harder to detect because they increasingly resemble legitimate activity, experts said.",
-      "AI has made attacks more convincing by helping criminals personalise phishing messages and imitate communication styles across e-mails, phone calls and messaging platforms.",
-      "Newer agentic AI tools can also automate parts of an attack, allowing criminals to launch attacks faster and on a much larger scale, experts said.",
-      "With attackers increasingly targeting the systems that process, approve and execute transactions, instead of merely stealing passwords, banks face a growing challenge.",
-      "Weaknesses may be found in external software providers, payment gateways, cloud infrastructure or digital connections between banks and other organisations.",
-      "The Bybit heist illustrates this shift in which hackers exploit trusted technology infrastructure, rather than attack individual account holders.",
-      "In February 2025, hackers stole about US$1.5 billion (S$1.95 billion) in Ethereum after compromising a developer’s computer linked to Safe, a cryptocurrency wallet infrastructure provider. They manipulated the transaction-signing interface so that a fraudulent transfer appeared legitimate.",
-      "Similar methods have been reported in corporate enterprise resource planning systems in China. Attackers penetrated systems, modified software code and generated fraudulent payment instructions.",
-      "In both cases, the aim was to manipulate transactions rather than simply steal login credentials.",
-      "“Criminals don’t always need to break through the front door. They can use legitimate employee access to get where they want to go,” said Andrew Kay, cloud security company Illumio’s director of systems engineering for Asia-Pacific and Japan.",
-      "“That’s a very real risk for traditional banks too. What’s important is limiting what that access allows someone to reach, so a compromised employee account or device doesn’t provide a pathway into critical banking systems.”",
-      "Chellam, who teaches AI and cybersecurity at the Singapore University of Technology and Design, said attackers are discovering that compromising systems responsible for approving and executing transactions can be more profitable than attacking thousands of individual customers.",
-      "The interconnectivity of the banking ecosystem means a weakness in one component could expose multiple institutions or customers to vulnerability in their payment processes.",
-      "AI has added another dimension to potential threats by making hacking techniques faster, cheaper and easier to deploy even without expertise, experts said.",
-      "AI tools can now help attackers analyse software code for vulnerabilities, write or modify malicious scripts, produce convincing phishing communications, and troubleshoot malware.",
-      "Kay said: “We’re seeing more challenges emerge with AI. Illumio research found that 41% of Singapore organisations have had an AI tool or agent connect to systems without security approval, compared with 26% globally.",
-      "“For Singapore, as a major regional financial hub, that’s a concern. Banks need to know exactly what can access their critical systems and be able to cut those connections quickly when something goes wrong.”",
-      "Traditional fraud detection systems may miss the warning signs as banks typically monitor unusual login locations, transaction patterns and deviations from customers’ normal behaviour.",
-      "But when attackers compromise a trusted system, payment instructions can originate from authorised interfaces and pass through security controls without triggering the usual alerts."
-    ]
+    "headline": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
+    "teaser": "In the final trading session of 2026, the Nikkei 225 rose 0.31% to 60,945.36, putting it on course for a record year-end close.",
+    "url": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble"
   },
   "cna": {
-    "headline": "For first time in decades, South Korea’s foreign adoptions are at zero",
-    "teaser": "The government has approved one cross-border adoption this year, for a child expected to join an aunt in the United States.",
-    "url": "https://www.channelnewsasia.com/east-asia/south-korea-foreign-adoptions-zero-first-time-decades-6740776",
+    "headline": "China blames Taiwan for betraying its own interests over US chip bill",
+    "teaser": "China said that the US' export controls on advanced AI chips will also hit Taiwan's chip supply chain.",
+    "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
     "fullText": [
-      "SEOUL: South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said on Tuesday (Dec 29), as it moves to shut down a foreign adoption programme tarnished by widespread fraud and wrongful family separations .",
-      "Yoon Jang-yeol, director of the Health and Welfare Ministry’s adoption policy team, told The Associated Press that South Korea has not approved any foreign adoption by non-relatives since July 2025, when the government took over adoption and post-adoption services from private agencies that had largely controlled them for decades.",
-      "The government has approved one cross-border adoption this year, for a child expected to join an aunt in the United States. Yoon said the handling of that case aligned with the principles of the Hague Adoption Convention, which sets safeguards for international adoptions and gives preference to placing children with relatives. South Korea ratified the treaty in June 2025, after years of delay.",
-      "No country has sent its children abroad for adoption longer than South Korea has. For more than seven decades, beginning after the 1950 to 1953 Korean War, the country has sent about 200,000 children to adoptive families in the United States, Europe and other Western nations, creating what’s believed to be the world’s largest diaspora of adoptees.",
-      "The country was then ruled by military governments that saw adoption as a way to reduce the number of mouths to feed, remove children they deemed socially undesirable, including those born to unwed mothers or poor families, and deepen relations with the West.",
-      "After years of reforms aimed at strengthening oversight and helping struggling families keep their children, South Korea announced in December 2025 that it plans to phase out foreign adoptions by 2029.",
-      "South Korea approved foreign adoptions of 79 children in 2023, 58 in 2024 and 24 children in 2025, down from about 2,000 a year in the 1990s and 2000s, and more than 8,300 a year during the mid-1980s.",
-      "“While the goal is to completely end (foreign adoptions) by 2029, the government’s intent is to keep the number at zero even before then, if possible,” said Yoon.",
-      "“Realistically, sending children abroad for adoption has become very difficult under our current adoption system.”",
-      "During the height of adoptions, thousands of children were then falsely registered as abandoned to make them eligible for adoption under Western laws, even though records suggest most had known relatives.",
-      "Competing for profit, private adoption agencies paid hospitals and orphanages for newborns and other children, sometimes switching their identities to keep adoptions on track when a child died, fell too ill to travel or was reclaimed by relatives.",
-      "Western governments, eager to meet domestic demand for adoptable children, ignored widespread signs of fraud and at times pressed Seoul to keep the children coming.",
-      "A South Korean truth-finding commission in 2025 concluded that the government was responsible for facilitating an adoption program plagued by fraud and abuse as it sought to reduce welfare costs. The findings broadly aligned with earlier reporting by the AP in collaboration with Frontline (PBS).",
-      "Following a recommendation by the commission, President Lee Jae Myung last year apologised to adoptees and their families, saying in a Facebook post that he felt “heavy-hearted” over their suffering, and urging officials to find better ways to help adoptees locate their birth families.",
-      "Lee’s government is considering major changes to how South Korea handles adoptees’ requests for access to adoption records and help finding their birth families, efforts often derailed by inaccurate or falsified records.",
-      "The process is currently overseen by the National Center for the Rights of the Child, an agency under the Health Ministry. Officials are considering giving a larger role to the Overseas Koreans Agency, which falls under the Foreign Ministry and is seen as better equipped to streamline services for adoptees and coordinate with Western countries that received Korean children for adoption.",
-      "Lawmakers are also debating several bills to improve adoptees’ access to birth-family information, including by easing privacy restrictions.",
+      "HONG KONG: China accused Taiwan on Wednesday (Dec 30) of betraying its own interests for a US export-control bill aimed at restricting Beijing's access to advanced AI chips, saying that the US move will \"inevitably\" impact Taiwan's semiconductor supply chain too.",
+      "\"Rather than opposing actions that harm Taiwan’s interests, the Democratic Progressive Party authorities have instead emphasised the need to comply with them,\" the spokesperson for China's Taiwan Affairs Office, Zhu Fenglian, said.",
+      "\"This is entirely driven by their unscrupulous pursuit of independence, pandering to the US and betraying the interests of Taiwan’s industry,\" she said at a weekly news briefing.",
+      "China labels Taiwan's ruling party, the DPP, as a separatist force that threatens peace in the Taiwan Strait.",
+      "Beijing has opposed the legislation that US President Donald Trump said he will allow to become law without his signature , saying that would disrupt the global semiconductor industry and warned it would take countermeasures if implemented.",
+      "Trump has also warned that the Bill could lead to an \"inevitable\" Chinese invasion of Taiwan, which is home to Taiwan Semiconductor Manufacturing Co (TSMC), the world's biggest contract chipmaker.",
+      "Taipei called Trump's remarks \"erroneous\" and unhelpful to Taiwan, but stressed that their long-standing and close partnership was \"the most vital deterrent\" against what it said was Beijing's \"authoritarian expansionism\".",
+      "Any push for Taiwan's independence is at a \"dead end\", Zhu added, accusing the DPP of disregarding historical and legal facts that it forms part of China.",
+      "The comments was in response to the DPP dismissing as false Trump's remarks that Taiwan is regarded as part of China.",
+      "Trump's comments have raised concern in Taipei over a possible shift in Washington's policy.",
+      "Formally, the US takes no position on Taiwan's sovereignty but maintains close unofficial ties with the island and has been its main arms supplier and international backer.",
       "Our chief editor shares analysis and picks of the week's biggest news every Saturday.",
       "An automated curation of our top stories to start your day."
     ]
@@ -85,5 +47,267 @@
     "headline": "Labour Market Report – Third Quarter 2026",
     "teaser": "The Ministry of Manpower's latest Labour Market Report shows that Singapore's labour market continued to grow in 3Q 2026. Amid sustained economic growth 1 , total employment 2 rose by 25,100, compared with an increase of 11,400 in 2Q 2026. The increase matched that recorded in 3Q 2025. Resident 3 employment grew by 4,1",
     "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026"
+  },
+  "lifeVocab": [
+    {
+      "en": "Medical Certificate (MC)",
+      "cn": "病假条",
+      "def": "An official document issued by a doctor certifying that a patient is unfit for work or school.",
+      "ex": "Make sure you submit your MC to human resources by tomorrow morning.",
+      "emoji": "📄"
+    },
+    {
+      "en": "Polyclinic",
+      "cn": "综合诊所",
+      "def": "A subsidized public clinic in Singapore providing primary medical care and health screenings.",
+      "ex": "I booked an appointment at the nearest polyclinic for my routine health checkup.",
+      "emoji": "🏥"
+    },
+    {
+      "en": "Referral letter",
+      "cn": "转诊信",
+      "def": "A document written by a primary doctor directing a patient to see a specialist.",
+      "ex": "The GP gave me a referral letter to see a cardiologist at the national hospital.",
+      "emoji": "✉️"
+    },
+    {
+      "en": "Teleconsultation",
+      "cn": "线上问诊",
+      "def": "A virtual medical appointment conducted over the phone or through a video app.",
+      "ex": "Since I only had mild flu symptoms, I used teleconsultation to get medication delivered.",
+      "emoji": "📱"
+    },
+    {
+      "en": "Prescription",
+      "cn": "处方",
+      "def": "An official note from a doctor authorizing a patient to collect specific medicine.",
+      "ex": "You can collect your antibiotic prescription at the clinic's pharmacy counter.",
+      "emoji": "💊"
+    },
+    {
+      "en": "Subsidy",
+      "cn": "医疗津贴",
+      "def": "Financial support provided by the government to reduce healthcare costs for citizens.",
+      "ex": "Singaporeans receive a heavy subsidy for basic treatments at public institutions.",
+      "emoji": "💰"
+    },
+    {
+      "en": "Triage",
+      "cn": "分诊/初步评估",
+      "def": "The process of determining the priority of patients' treatments based on the severity of their condition.",
+      "ex": "The triage nurse measured my blood pressure and assigned me a priority queue ticket.",
+      "emoji": "🩺"
+    },
+    {
+      "en": "Queue number",
+      "cn": "排队号码",
+      "def": "A ticket number issued to patients to indicate their position in line for consultation.",
+      "ex": "Please monitor the digital screen until your queue number is displayed.",
+      "emoji": "🔢"
+    },
+    {
+      "en": "Fasting blood test",
+      "cn": "空腹抽血检查",
+      "def": "A blood test requiring the patient to avoid food and drink for a specified duration prior to blood collection.",
+      "ex": "Remember not to eat anything after midnight before your fasting blood test tomorrow.",
+      "emoji": "🩸"
+    },
+    {
+      "en": "Chronic illness",
+      "cn": "慢性病",
+      "def": "A long-lasting health condition that requires ongoing medical attention and management.",
+      "ex": "Conditions like hypertension and diabetes are classified as chronic illnesses.",
+      "emoji": "🩺"
+    }
+  ],
+  "levelVocab": [
+    {
+      "w": "preempt",
+      "ipa": "/prɪˈɛmpt/",
+      "pos": "v.",
+      "cn": "预先阻止；先发制人",
+      "def": "To act in advance of someone else to prevent an anticipated event.",
+      "ex": "The management decided to preempt potential worker strikes by improving safety benefits."
+    },
+    {
+      "w": "unilateral",
+      "ipa": "/ˌjuːnɪˈlætərəl/",
+      "pos": "adj.",
+      "cn": "单方面的",
+      "def": "Done or undertaken by one person or party without the agreement of others.",
+      "ex": "The director made a unilateral decision to alter the project timeline."
+    },
+    {
+      "w": "recalibrate",
+      "ipa": "/ˌriːˈkælɪbreɪt/",
+      "pos": "v.",
+      "cn": "重新调整；重新审视",
+      "def": "To adjust or alter something again in order to make it more precise or suitable.",
+      "ex": "Firms must recalibrate their long-term strategies in response to volatile inflation rates."
+    },
+    {
+      "w": "efficacy",
+      "ipa": "/ˈɛfɪkəsi/",
+      "pos": "n.",
+      "cn": "功效；效力",
+      "def": "The ability to produce a desired or intended result.",
+      "ex": "Recent trial data demonstrated the impressive efficacy of the new vaccine."
+    },
+    {
+      "w": "injunction",
+      "ipa": "/ɪnˈʤʌŋkʃən/",
+      "pos": "n.",
+      "cn": "法院禁令",
+      "def": "An authoritative warning or official order restraining someone from an action.",
+      "ex": "The court issued an injunction to halt construction near the protected wetland."
+    },
+    {
+      "w": "outlay",
+      "ipa": "/ˈaʊtleɪ/",
+      "pos": "n.",
+      "cn": "支出；开支",
+      "def": "An amount of money spent on something, especially as an initial investment.",
+      "ex": "The initial capital outlay for the solar installation was recouped within five years."
+    },
+    {
+      "w": "transgress",
+      "ipa": "/trænzˈɡrɛs/",
+      "pos": "v.",
+      "cn": "违反；侵犯",
+      "def": "To go beyond the bounds of a moral principle or established standard.",
+      "ex": "Companies that transgress regulatory compliance rules face severe administrative penalties."
+    },
+    {
+      "w": "paramount",
+      "ipa": "/ˈpærəmaʊnt/",
+      "pos": "adj.",
+      "cn": "至关重要的；首要的",
+      "def": "More important than anything else; supreme.",
+      "ex": "Maintaining public trust remains of paramount importance to the financial institution."
+    },
+    {
+      "w": "contingency",
+      "ipa": "/kənˈtɪnʤənsi/",
+      "pos": "n.",
+      "cn": "突发事件；应急预案",
+      "def": "A future event or circumstance that is possible but cannot be predicted with certainty.",
+      "ex": "The project leader developed a clear contingency plan in case supplier delivery stalled."
+    },
+    {
+      "w": "stringent",
+      "ipa": "/ˈstrɪnʤənt/",
+      "pos": "adj.",
+      "cn": "严格的；严厉的",
+      "def": "Strict, precise, and exacting.",
+      "ex": "Financial institutions must adhere to stringent anti-money laundering frameworks."
+    }
+  ],
+  "listening": {
+    "source": "CNA Style · Intermediate",
+    "title": "Singapore Expands Green Public Transport Network",
+    "transcript": "The Land Transport Authority has announced the <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/dɪˈplɔɪmənt/ (n.) the movement of resources or equipment into effective action — 部署；调配\">deployment</span> of another two hundred electric buses across major routes in Singapore by the end of this year. <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/kəˈmjuːtəz/ (n.) people who travel regularly between home and work — 通勤者\">commuters</span> can expect quieter rides and reduced carbon emissions as part of the nation's Green Plan 2030. Officials emphasized that charging infrastructure at key depots has been upgraded to support this transition <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈsiːmləsli/ (adv.) smoothly and continuously, without any noticeable stops or problems — 无缝地；顺畅地\">seamlessly</span>."
+  },
+  "economistArticle": {
+    "title": "The Coming Earnings Chill",
+    "paras": [
+      "For three years, global equities have defied gravity, propelled by booming corporate profits and an <span class=\"voc\">insatiable</span> appetite for artificial intelligence technology. Investors have brushed off soaring interest rates, geopolitical friction, and stubborn inflation, treating every dip as a buying opportunity. <span class=\"gem\">Yet behind the <span class=\"voc\">exuberant</span> headlines, a subtler <span class=\"voc\">vulnerability</span> is taking shape: profit margins are reaching levels that historical precedent suggests cannot endure indefinitely.</span>",
+      "The current rally relies heavily on a handful of mega-cap tech giants whose earnings growth has hovered near double digits. These firms have successfully passed higher input costs onto consumers while trimming operational <span class=\"voc\">overhead</span>. However, maintaining this velocity requires an environment of <span class=\"voc\">relentless</span> demand and minimal wage pressures—a combination that is increasingly difficult to sustain as global growth moderates.",
+      "Moreover, equity valuations are stretched to levels rarely seen outside of genuine asset bubbles. Price-to-earnings multiples reflect an <span class=\"voc\">implicit</span> expectation that high margins will persist forever, ignoring cyclical gravity. If revenue growth falters even slightly, corporate earnings could contract far more sharply than the broader economy, triggering a repricing that leaves latecomers exposed.",
+      "A dramatic market crash is by no means guaranteed; central banks retain considerable monetary firepower to <span class=\"voc\">cushion</span> potential fallouts. Nevertheless, investors who assume that corporate profit expansion can continue unchecked are ignoring fundamental economic friction. A shift toward earnings <span class=\"voc\">stagnation</span>, rather than a catastrophic bust, may well be the defining narrative of the coming financial cycle.",
+      "Navigating this altered terrain requires a return to fundamental scrutiny rather than speculative momentum. Investors must distinguish between companies with genuine pricing power and those merely coasting on sector-wide <span class=\"voc\">tailwinds</span>. <span class=\"gem\">As macroeconomic reality catches up with market optimism, disciplined capital allocation will once again outweigh uncritical enthusiasm.</span>"
+    ],
+    "cn": "三年来，在企业利润强劲增长和对人工智能技术无比热情的推动下，全球股市打破常理持续攀升。投资者对高企的利率、地缘政治摩擦以及顽固的通胀置之不理，将每一次回调都视为买入良机。然而，在热烈的头条新闻背后，一种更为隐蔽的脆弱性正在显现：企业利润率正处于历史规律表明无法持续保持的高度。\n本轮反弹高度依赖少数几家利润增速维持在两位数附近的超大型科技巨头。这些企业成功地将更高的成本转嫁给了消费者，同时削减了运营开支。然而，要保持这一增长速度，必须依赖持续旺盛的需求和极低的工资压力——随着全球经济增长放缓，这种组合正变得越来越难以为继。\n此外，股票估值已膨胀至除真实资产泡沫时期外罕见的水准。市盈率倍数隐含着一种预期，即高利润率将永远持续下去，却忽略了经济周期规律。如果收入增长稍有闪失，企业盈利的萎缩幅度可能会远超整体经济的下滑幅度，从而引发资产重新定价，让后知后觉的投资者暴露于风险之中。\n一场剧烈的市场暴跌绝非必然发生；中央银行仍掌握着相当大的货币政策工具来缓冲潜在冲击。然而，那些假设企业利润扩张可以无休止继续的投资者，忽视了基本经济法则的制约。转走向盈利停滞——而非灾难性的崩盘——很可能成为下一个金融周期的核心主线。\n应对这一变化了的新格局，需要回归基本面分析，而非盲目追逐投机势头。投资者必须甄别哪些公司拥有真正的定价权，哪些公司仅仅是在依靠行业顺风顺水而偷懒借力。随着宏观经济现实逐步赶上市场乐观情绪，有纪律的资本配置将再次胜过毫无批判性的追捧狂热。",
+    "vocab": [
+      {
+        "w": "exuberant",
+        "ipa": "/ɪɡˈzjuːbərənt/",
+        "pos": "adj.",
+        "mean": "热烈的；繁荣的",
+        "def": "Full of energy, excitement, and cheerfulness; excessively abundant.",
+        "ex": "Market sentiment remained exuberant despite warning signs from economic indicators."
+      },
+      {
+        "w": "insatiable",
+        "ipa": "/ɪnˈseɪʃəbl/",
+        "pos": "adj.",
+        "mean": "不知足的；极度渴望的",
+        "def": "Impossible to satisfy.",
+        "ex": "The market demonstrated an insatiable demand for semiconductor hardware."
+      },
+      {
+        "w": "vulnerability",
+        "ipa": "/ˌvʌlnərəˈbɪlɪti/",
+        "pos": "n.",
+        "mean": "脆弱性",
+        "def": "The quality or state of being exposed to the possibility of being attacked or harmed.",
+        "ex": "High debt levels increased the company's vulnerability to rate hikes."
+      },
+      {
+        "w": "overhead",
+        "ipa": "/ˈəʊvəhɛd/",
+        "pos": "n.",
+        "mean": "日常运营开支",
+        "def": "An accounting term referring to ongoing business expenses not directly attributed to creating a product.",
+        "ex": "Cutting administrative overhead helped improve net operational margins."
+      },
+      {
+        "w": "relentless",
+        "ipa": "/rɪˈlɛntləs/",
+        "pos": "adj.",
+        "mean": "持续不断的；无情的",
+        "def": "Unceasingly intense or harsh.",
+        "ex": "The relentless rise in borrowing costs weighed on commercial real estate."
+      },
+      {
+        "w": "implicit",
+        "ipa": "/ɪmˈplɪsɪt/",
+        "pos": "adj.",
+        "mean": "含蓄的；隐性的",
+        "def": "Implied though not plainly expressed.",
+        "ex": "Current stock pricing contains an implicit assumption of double-digit earnings growth."
+      },
+      {
+        "w": "falter",
+        "ipa": "/ˈfɔːltə/",
+        "pos": "v.",
+        "mean": "衰退；动摇",
+        "def": "To lose strength or momentum.",
+        "ex": "If consumer spending falters, quarterly profit guidance will be revised downward."
+      },
+      {
+        "w": "stagnation",
+        "ipa": "/stæɡˈneɪʃən/",
+        "pos": "n.",
+        "mean": "停滞",
+        "def": "A prolonged period of little or no growth in an economy or business.",
+        "ex": "Prolonged earnings stagnation often leads to severe valuation multiple compression."
+      },
+      {
+        "w": "cushion",
+        "ipa": "/ˈkʊʃən/",
+        "pos": "v.",
+        "mean": "缓冲",
+        "def": "To protect against the force or impact of an adverse shock.",
+        "ex": "Monetary easing helped cushion the banking sector against systemic fallout."
+      },
+      {
+        "w": "tailwinds",
+        "ipa": "/ˈteɪlwɪndz/",
+        "pos": "n.",
+        "mean": "顺风；有利因素",
+        "def": "Conditions that make progress easier or faster.",
+        "ex": "Government subsidies provided strong sector-wide tailwinds for clean energy firms."
+      }
+    ],
+    "gems": [
+      {
+        "s": "Yet behind the exuberant headlines, a subtler vulnerability is taking shape: profit margins are reaching levels that historical precedent suggests cannot endure indefinitely.",
+        "why": "Uses contrasting transition ('Yet behind...') and refined diction to set up a counter-argument against market consensus. 运用转折衔接词与精炼用词，构建反驳市场主流共识的深刻观点。"
+      },
+      {
+        "s": "As macroeconomic reality catches up with market optimism, disciplined capital allocation will once again outweigh uncritical enthusiasm.",
+        "why": "Employs an elegant cause-and-effect balance ('As... will once again outweigh...') that delivers a memorable concluding takeaway. 使用优雅的因果对照句式，总结出兼具警示意义与哲理的结论。"
+      }
+    ]
   }
 }
