@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T06:55:14.555560+00:00",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:18:48.268971+00:00",
   "economist": {
     "headline": "In praise of pessimistic newspapers",
     "teaser": "Why do the media report more bad news than good?",
@@ -19,36 +19,33 @@
     ]
   },
   "st": {
-    "headline": "Shareholders gain more clout in a year of sweeping changes to Singapore’s stock market",
-    "teaser": "Easier IPOs, caps on board seats and stricter disclosures on pay and dividends are among the new rules.",
-    "url": "https://www.straitstimes.com/business/companies-markets/shareholders-gain-more-clout-in-a-year-of-sweeping-changes-to-singapores-stock-market"
+    "headline": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
+    "teaser": "The company also expects \"limited\" impact from the US semiconductor export controls.",
+    "url": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo"
   },
   "cna": {
-    "headline": "About 2,100 clients have potentially identifiable data in Action for AIDS system amid suspected breach",
-    "teaser": "AfA said the potentially identifiable data on the 2,100 people include mobile phone numbers and email addresses, but its remaining client records do not contain such identifying information.",
-    "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-suspected-data-breach-6744336",
+    "headline": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+    "teaser": "US President Donald Trump signed legislation earlier this week banning the sale of Chinese vehicles in the domestic market until at least 2042.",
+    "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
     "fullText": [
-      "SINGAPORE: About 2,100 individuals have potentially identifiable information recorded in a system involved in a suspected data breach at Action for AIDS Singapore (AfA), the organisation said on Thursday (Dec 31).",
-      "This includes mobile phone numbers or email addresses, while the remaining client records do not contain such identifying information, AfA said, citing its preliminary assessment.",
-      "The rest of the information potentially involved includes HIV and sexually transmitted infection test results, demographic details as well as information relating to sexual health and behaviour.",
-      "AfA said that its HIV testing services are anonymous and it does not routinely collect clients' names or NRIC numbers.",
-      "\"The number of individuals actually affected, if any, has not been established,\" it added.",
-      "\"We recognise that the possibility of such sensitive information being exposed is deeply concerning and are treating the matter with the utmost seriousness.\"",
-      "The organisation said on Tuesday that it received a ransom demand from an anonymous sender on Monday afternoon, who claimed to have extracted data from its anonymous testing service and mobile testing service registration system without authorisation.",
-      "The sender threatened to expose the data if payment was not made.",
-      "AfA said that it has lodged a police report and is working with its IT service provider to investigate the incident.",
-      "As a precautionary measure, it has also temporarily suspended the collection of clients' contact information.",
-      "It added that its testing services remain operational, with results provided in person or by telephone when clients contact AfA directly.",
-      "\"We are also reaching out to clients whose information may potentially have been affected and will provide further updates as verified information becomes available,\" the organisation said.",
-      "\"We understand that news of this incident may cause considerable anxiety and distress, particularly among individuals who have used our testing services,\" it added.",
-      "AfA assured clients that their privacy, dignity and well-being remain its priority and it is committed to providing information and support as investigations progress.",
-      "The organisation urged members of the public not to access, download, share or repost any personal or health information that may have been obtained or disclosed without authorisation.",
-      "\"Seeking HIV or STI testing is a responsible step towards protecting one's health and that of others. No one should face stigma, discrimination or judgment for doing so,\" AfA said.",
-      "\"Above all, we must not let this incident lead to further stigma or discrimination against people living with HIV,\" it added.",
-      "In response to CNA's queries, the Communicable Diseases Agency (CDA) said on Thursday that it was notified by AfA on Tuesday of the suspected data breach.",
-      "CDA said that it takes the security and confidentiality of individuals’ health information seriously.",
-      "The IT system used by AfA to operate these services is separate from CDA’s systems, which remain unaffected, it said.",
-      "CDA is following up with AfA to assess the implications of the incident, and has advised AfA to work closely with the police and its IT provider to put in appropriate measures to ensure the security and integrity of its IT system."
+      "BEIJING: China vowed on Friday (Jan 1) to take retaliatory measures after Washington banned the sale of its vehicles in the United States , slamming the move as \"vile\".",
+      "President Donald Trump signed legislation this week, banning the sale of Chinese vehicles in the domestic market until at least 2042.",
+      "The move came more than a year into a fragile trade war truce between Beijing and Washington, and after Trump and his Chinese counterpart Xi Jinping met in person four times throughout 2026.",
+      "\"We will take resolute countermeasures to firmly safeguard national sovereignty, security and development interests,\" an unnamed commerce ministry spokesperson said.",
+      "\"The US action is a quintessential example of unilateralism and protectionism, severely violating fundamental World Trade Organization principles,\" the commerce ministry statement said.",
+      "It is \"extremely vile in nature\", and China \"firmly opposes the US Congress's insistence on pushing this legislation forward\", it added.",
+      "On Thursday, foreign ministry spokeswoman Mao Ning said that China would \"stand firm in protecting its legitimate and lawful rights\", though she stopped short of using the word \"countermeasures\".",
+      "The US Connected Vehicle Security Act of 2026 bans the import, manufacture and sale of vehicles linked to China and also prohibits Chinese-linked vehicle technologies for at least 15 years.",
+      "Backers of the legislation argue that American companies face impossible odds in competing against lower-cost Chinese electric and hybrid vehicles, which have become increasingly popular in foreign markets.",
+      "The bill was passed by Congress on Dec 17 with overwhelming bipartisan support.",
+      "While vehicles imported from China are already essentially banned from sale in the United States due to lofty tariffs, lawmakers from Michigan and other states with a heavy auto industry presence described the potential arrival of Chinese cars as an existential threat.",
+      "The US move is the second major piece of legislation targeting China in recent weeks.",
+      "Trump said in December that he would not sign a bill to tighten chip export rules but that he would allow it to become law.",
+      "The legislation tightens export controls for semiconductors that are vital to the development of artificial intelligence technology - an area of fierce competition between Beijing and Washington.",
+      "That development also drew ire from Beijing, which said that it would retaliate against the restrictions, warning that they would cause \"chaos\" in global supply chains.",
+      "The rows over cars and chips add to longstanding trade disputes between China and the United States, as Trump seeks to rebalance global trade and boost American manufacturing prowess.",
+      "Our chief editor shares analysis and picks of the week's biggest news every Saturday.",
+      "An automated curation of our top stories to start your day."
     ]
   },
   "mom": {
@@ -58,263 +55,263 @@
   },
   "lifeVocab": [
     {
-      "en": "barcode scanner",
-      "cn": "条形码扫描仪",
-      "def": "an electronic device used to read optical codes on products",
-      "ex": "Please place the item near the barcode scanner at the self-checkout counter.",
-      "emoji": "📱"
+      "en": "consultation fee",
+      "cn": "诊费 / 就诊费",
+      "def": "the payment required for seeing a medical professional",
+      "ex": "The general practitioner's consultation fee is covered by my company's medical insurance.",
+      "emoji": "🩺"
     },
     {
-      "en": "aisle",
-      "cn": "走廊，通道",
-      "def": "a passage between shelves of goods in a supermarket",
-      "ex": "You can find canned soup in aisle four, next to the condiments.",
-      "emoji": "🛒"
+      "en": "medical certificate",
+      "cn": "病假条 (MC)",
+      "def": "an official note from a doctor stating that a patient is unfit for work or school",
+      "ex": "Please remember to submit your medical certificate to the HR department after your sick leave.",
+      "emoji": "📄"
     },
     {
-      "en": "perishable",
-      "cn": "易腐烂的食物",
-      "def": "food that spoils or decays quickly if not stored in a cold place",
-      "ex": "Fresh milk and berries are perishable items that require immediate refrigeration.",
-      "emoji": "🥛"
+      "en": "prescription",
+      "cn": "处方 / 药方",
+      "def": "an official piece of paper or electronic order from a doctor for medicine",
+      "ex": "You can collect your antibiotic medication at the polyclinic pharmacy with this prescription.",
+      "emoji": "💊"
     },
     {
-      "en": "bulk discount",
-      "cn": "批量折扣",
-      "def": "a reduced price offered when buying large quantities of an item",
-      "ex": "The store offers a bulk discount if you purchase three boxes of laundry detergent.",
-      "emoji": "📦"
+      "en": "referral letter",
+      "cn": "转诊信",
+      "def": "a document from a primary doctor directing a patient to a specialist for further care",
+      "ex": "The clinic doctor gave me a referral letter to visit an orthopaedic surgeon at the hospital.",
+      "emoji": "✉️"
     },
     {
-      "en": "impulse buy",
-      "cn": "冲动消费物品",
-      "def": "an unplanned purchase made on a sudden decision",
-      "ex": "Chocolate bars near the cash register are designed to encourage an impulse buy.",
-      "emoji": "🍫"
+      "en": "chronic condition",
+      "cn": "慢性病",
+      "def": "a human health condition or disease that is long-lasting or recurrent",
+      "ex": "Regular check-ups help patients manage chronic conditions like high blood pressure and diabetes.",
+      "emoji": "🏥"
     },
     {
-      "en": "receipt",
-      "cn": "收据",
-      "def": "a printed paper showing that money has been paid for goods",
-      "ex": "Don't forget to keep your receipt in case you need to exchange the item.",
-      "emoji": "🧾"
+      "en": "dosage",
+      "cn": "剂量 / 服用量",
+      "def": "the specified amount of medicine to be taken at one time or over a given period",
+      "ex": "Make sure to follow the recommended dosage indicated on the medicine label.",
+      "emoji": "🥄"
     },
     {
-      "en": "express lane",
-      "cn": "快速通道",
-      "def": "a checkout counter reserved for shoppers buying only a few items",
-      "ex": "You can use the express lane if you have ten items or fewer.",
-      "emoji": "⚡"
+      "en": "side effect",
+      "cn": "副作用",
+      "def": "an secondary, typically undesirable effect of a drug or medical treatment",
+      "ex": "Drowsiness is a common side effect of this allergy medication.",
+      "emoji": "⚠️"
     },
     {
-      "en": "loyalty points",
-      "cn": "会员积分",
-      "def": "rewards earned by frequent shoppers that can be redeemed later",
-      "ex": "She redeemed her loyalty points to get five dollars off her total supermarket bill.",
-      "emoji": "💳"
+      "en": "follow-up appointment",
+      "cn": "复诊预约",
+      "def": "a scheduled doctor's visit to evaluate the progress of an ongoing treatment",
+      "ex": "The nurse scheduled a follow-up appointment for next month to check my recovery progress.",
+      "emoji": "📅"
     },
     {
-      "en": "organic produce",
-      "cn": "有机农产品",
-      "def": "fruits and vegetables grown without synthetic pesticides or fertilizers",
-      "ex": "Organic produce is usually priced higher than conventionally grown crops.",
-      "emoji": "🥗"
+      "en": "allergy",
+      "cn": "过敏",
+      "def": "a damaging immune response by the body to a substance to which it has become hypersensitive",
+      "ex": "Inform the nurse immediately if you have any drug allergies before receiving an injection.",
+      "emoji": "🤧"
     },
     {
-      "en": "out of stock",
-      "cn": "缺货",
-      "def": "currently unavailable for purchase in the store",
-      "ex": "The staff member mentioned that fresh eggs are temporarily out of stock.",
-      "emoji": "🚫"
+      "en": "symptom",
+      "cn": "症状",
+      "def": "a physical or mental feature indicating a condition of disease",
+      "ex": "Fever, coughing, and sore throat are typical symptoms of an upper respiratory infection.",
+      "emoji": "🌡️"
     }
   ],
   "levelVocab": [
     {
-      "w": "circumvent",
-      "ipa": "/sɜːkəmˈvent/",
+      "w": "acquiesce",
+      "ipa": "/ˌæk.wiˈes/",
       "pos": "v.",
-      "cn": "规避，绕过",
-      "def": "to find a way around an obstacle or rule",
-      "ex": "The company sought to circumvent stricter trade tariffs by routing shipments through third countries."
+      "cn": "顺从 / 默许",
+      "def": "to accept something reluctantly but without protest",
+      "ex": "The management decided to acquiesce to the union's demands after lengthy negotiations."
+    },
+    {
+      "w": "bottleneck",
+      "ipa": "/ˈbɒt.əl.nek/",
+      "pos": "n.",
+      "cn": "瓶颈 / 阻碍",
+      "def": "a point of congestion or obstruction in a system or process",
+      "ex": "Delays in raw material shipments created a severe bottleneck in our production line."
+    },
+    {
+      "w": "contingency",
+      "ipa": "/kənˈtɪn.dʒən.si/",
+      "pos": "n.",
+      "cn": "应急预案 / 突发事件",
+      "def": "a future event or circumstance that is possible but cannot be predicted with certainty",
+      "ex": "The finance team set aside ten percent of the budget as a contingency fund."
     },
     {
       "w": "delineate",
-      "ipa": "/dɪˈlɪnieɪt/",
+      "ipa": "/dɪˈlɪn.i.eɪt/",
       "pos": "v.",
-      "cn": "勾勒，阐明",
-      "def": "to describe or portray something precisely",
-      "ex": "The project proposal clearly delineates the roles and responsibilities of each team member."
+      "cn": "勾勒 / 明确界定",
+      "def": "to describe, portray, or mark out precisely",
+      "ex": "The project plan clearly delineates the roles and duties of each team member."
     },
     {
-      "w": "accentuate",
-      "ipa": "/əkˈsentʃueɪt/",
-      "pos": "v.",
-      "cn": "强调，突出",
-      "def": "to make something more prominent or noticeable",
-      "ex": "The report accentuates the urgent need for digital transformation across traditional business sectors."
-    },
-    {
-      "w": "corroboration",
-      "ipa": "/kəˌrɒbəˈreɪʃn/",
+      "w": "efficacy",
+      "ipa": "/ˈef.ɪ.kə.si/",
       "pos": "n.",
-      "cn": "证实，确证",
-      "def": "evidence that confirms or supports a statement or theory",
-      "ex": "Independent audit reports provided the necessary corroboration for the financial claims."
+      "cn": "功效 / 效力",
+      "def": "the ability to produce a desired or intended result",
+      "ex": "Recent clinical trials demonstrated the high efficacy of the new pharmaceutical treatment."
     },
     {
-      "w": "premise",
-      "ipa": "/ˈpremɪs/",
+      "w": "impediment",
+      "ipa": "/ɪmˈped.ɪ.mənt/",
       "pos": "n.",
-      "cn": "前提",
-      "def": "a previous statement or proposition from which another is inferred",
-      "ex": "The business model relies on the premise that consumer demand for eco-friendly products will double."
+      "cn": "阻碍 / 障碍",
+      "def": "a hindrance or obstruction in doing something",
+      "ex": "Lack of capital remains the main impediment to small business expansion."
     },
     {
-      "w": "volatile",
-      "ipa": "/ˈvɒlətaɪl/",
-      "pos": "adj.",
-      "cn": "易变的，动荡的",
-      "def": "liable to change rapidly and unpredictably",
-      "ex": "Investors remained cautious due to the highly volatile nature of the global energy market."
+      "w": "preponderance",
+      "ipa": "/prɪˈpɒn.dər.əns/",
+      "pos": "n.",
+      "cn": "优势 / 占多数",
+      "def": "the quality or fact of being greater in number, quantity, or importance",
+      "ex": "The preponderance of evidence suggests that remote working improves employee retention."
     },
     {
-      "w": "synthesize",
-      "ipa": "/ˈsɪnθəsaɪz/",
+      "w": "reciprocate",
+      "ipa": "/rɪˈsɪp.rə.keɪt/",
       "pos": "v.",
-      "cn": "综合，合成",
-      "def": "to combine different ideas, styles, or information into a single whole",
-      "ex": "Analysts were asked to synthesize customer feedback into actionable strategic recommendations."
+      "cn": "回报 / 报答",
+      "def": "to respond to a gesture, action, or favor with a corresponding one",
+      "ex": "Our firm aims to reciprocate the trust our regional partners have placed in us."
     },
     {
       "w": "stagnate",
       "ipa": "/stæɡˈneɪt/",
       "pos": "v.",
-      "cn": "停滞，不前",
+      "cn": "停滞 / 不前",
       "def": "to cease developing, progressing, or flowing",
-      "ex": "Without continuous innovation, market share in the tech industry tends to stagnate rapidly."
+      "ex": "Without continuous innovation, product sales tend to stagnate in competitive markets."
     },
     {
-      "w": "precedent",
-      "ipa": "/ˈpresɪdənt/",
-      "pos": "n.",
-      "cn": "先例",
-      "def": "an earlier event or action that is regarded as an example or guide",
-      "ex": "Establishing a clear regulatory precedent will help guide future fintech ventures in the region."
-    },
-    {
-      "w": "advocacy",
-      "ipa": "/ˈædvəkəsi/",
-      "pos": "n.",
-      "cn": "倡导，拥护",
-      "def": "public support for or recommendation of a particular cause or policy",
-      "ex": "Her persistent advocacy for workplace wellness led to flexible working hours across the firm."
+      "w": "transgress",
+      "ipa": "/trænzˈɡres/",
+      "pos": "v.",
+      "cn": "违反 / 越界",
+      "def": "to go beyond the bounds of a moral principle, law, or established rule",
+      "ex": "Companies that transgress regulatory compliance guidelines risk incurring heavy fines."
     }
   ],
   "listening": {
     "source": "CNA style · Intermediate",
-    "title": "Singapore Expands Electric Bus Fleet for Greener Public Transport",
-    "transcript": "Singapore has launched a fresh batch of electric buses to <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/əkˈseləreɪt/ (v.) to increase speed or rate of progress — 加速\">accelerate</span> its transition toward a fully green public transport network by 2040. Commuters will enjoy quieter rides and reduced carbon emissions across key residential routes. Authorities noted that upgrading depot <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈɪnfrəstrʌktʃə/ (n.) basic physical structures needed for operation — 基础设施\">infrastructure</span> remains essential to support high-capacity charging requirements."
+    "title": "Singapore Expands Green Canopy in Urban Renewal Project",
+    "transcript": "Singapore's National Parks Board has announced a new <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ɪˈnɪʃ.ə.tɪv/ (n.) a new plan or action to achieve a particular aim — 新倡议/新计划\">initiative</span> to plant over one hundred thousand native trees along major expressways over the next five years. The ambitious project aims to reduce <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˈæm.bi.ənt/ (adj.) relating to the immediate surroundings of something — 周围的/环境的\">ambient</span> temperatures in high-density urban areas while enhancing biodiversity. Officials emphasized that community volunteers will play a crucial role in monitoring plant growth and supporting local <span class=\"dict-word\" data-action=\"lookup-word\" data-def=\"/ˌriː.fɒr.ɪˈsteɪ.ʃən/ (n.) the act of planting new trees in an area where there used to be a forest — 重新造林\">reforestation</span> efforts."
   },
   "economistArticle": {
-    "title": "The Case for Gloom: Why Bleak Headlines Serve the Public Interest",
+    "title": "In praise of pessimistic newspapers",
     "paras": [
-      "Readers often complain that daily newspapers paint a <span class=\"voc\">relentlessly</span> grim picture of human affairs. Front pages overflow with reports of economic <span class=\"voc\">turbulence</span>, geopolitical friction, and ecological decay, prompting critics to accuse editors of peddling sensationalism for profit. Yet this persistent emphasis on bad news is not merely a commercial <span class=\"voc\">ploy</span>; it reflects a fundamental evolutionary mechanism designed to alert citizens to <span class=\"voc\">impending</span> risks.",
-      "Psychologists have long documented the phenomenon of negativity bias, wherein human attention naturally gravitates toward threats rather than blessings. An ancestor who ignored a potential danger faced swift elimination, whereas one who overlooked a pleasant orchard merely missed lunch. Modern journalism mirrors this cognitive architecture by illuminating systemic failures, corporate misdeeds, and institutional neglect before they snowball into catastrophic crises.",
-      "When investigative journalists probe policy missteps or environmental negligence, their gloomy <span class=\"voc\">dispatches</span> serve a corrective function. <span class=\"gem\">Optimistic commentary may bolster public morale, but it rarely compels powerful institutions to <span class=\"voc\">rectify</span> hidden flaws.</span> By scrutinizing vulnerabilities, pessimistic reporting acts as an indispensable mechanism for social accountability and structural reform.",
-      "Furthermore, the belief that good news is deliberately suppressed ignores the reality of newsroom priorities. Smoothly functioning systems generate little actionable insight; a bridge that remains standing requires no structural overhaul, whereas a collapsing span demands immediate investigation. Coverage of adversity directs resources and political energy where <span class=\"voc\">remediation</span> is most urgently required.",
-      "<span class=\"gem\">A purely cheerful press would yield a <span class=\"voc\">complacent</span> electorate, blind to structural defects until collapse becomes inevitable.</span> Embracing the gloomy cadence of modern journalism does not imply wallowing in despair, but rather acknowledging that <span class=\"voc\">vigilance</span> precedes progress. Pessimistic news is ultimately a constructive endeavor disguised as bad news."
+      "A quick glance at any morning news summary leaves most readers with a lingering sense of <span class=\"voc\">foreboding</span>. Headlines detail economic slumps, geopolitical friction, and climate catastrophes, while stories of quiet human progress rarely make the front page. Critics frequently <span class=\"voc\">chastise</span> media outlets for this <span class=\"voc\">pervasive</span> negativity bias, accusing journalists of sensationalism designed merely to capture fleeting attention.",
+      "Yet, blaming the messenger misinterprets the vital democratic function that bleak reporting performs. <span class=\"gem\">Journalism is not meant to be a comfort blanket; it is an early-warning system.</span> By <span class=\"voc\">systematically</span> exposing institutional failures and <span class=\"voc\">looming</span> crises, grim coverage compels public authorities to act before minor administrative oversights escalate into unmanageable catastrophes.",
+      "Furthermore, cognitive science suggests that human evolutionary biology is inherently wired to prioritize bad news. Our ancestors survived not by dwelling on pleasant scenery, but by remaining acutely <span class=\"voc\">vigilant</span> toward potential threats. News organizations, far from inventing this inclination, merely mirror our ingrained survival instincts.",
+      "Sanitizing the news to paint a relentlessly sunny picture would invite <span class=\"voc\">complacency</span>. When citizens are lulled into believing that societal systems are functioning flawlessly, public scrutiny wanes and accountability suffers. A healthy democracy requires a degree of institutional <span class=\"voc\">paranoia</span>, fueled by rigorous reporting that uncovers what power-holders would prefer to conceal.",
+      "Ultimately, optimism is best sustained not through ignorance of world troubles, but through the deliberate correction of the vulnerabilities that pessimistic reporting brings to light. <span class=\"gem\">Bad news, though unpleasant to consume, remains an indispensable <span class=\"voc\">catalyst</span> for genuine social improvement.</span>"
     ],
-    "cn": "读者常抱怨日报总是把人类事务描绘得极度阴暗。头条新闻充满了关于经济动荡、地缘政治冲突和生态恶化的报道，引发批评者指责编辑为了利润推销煽情主义。然而，这种对坏新闻的持久强调不仅是一种商业手段，它还反映了一种旨在提醒公民注意即将来临之风险的根本演化机制。\n心理学家很久以前就记录了“负面偏见”这一现象，即人类注意力自然会向威胁倾斜，而不是向祝福倾斜。忽略潜在危险的祖先面临着迅速被淘汰的命运，而忽略一片宜人果园的祖先仅仅是错过了午餐。现代新闻业反映了这种认知结构，在系统性失误、企业不当行为和机构疏忽雪球般演变成灾难性危机之前，对它们加以揭示。\n当调查记者调查政策失误或环境疏忽时，他们暗淡的报道发挥着矫正功能。乐观的评论可能会提高公众士气，但它很少能促使有权势的机构纠正隐藏的缺陷。通过审查脆弱性，悲观的报道成为了社会问责和结构性改革不可或缺的机制。\n此外，认为好新闻被刻意压制的观点忽略了新闻编辑室优先事项的现实。运转良好的系统几乎无法提供可操作的洞察；一座完好无损的桥梁不需要结构大修，而一座正在坍塌的大桥则需要立即调查。对逆境的报道将资源和政治精力导向最需要补救的地方。\n一个纯粹乐观的媒体会产生自满的选民，使其在崩溃变得不可避免之前对结构性缺陷视而不见。接受现代新闻业的阴暗节奏并不意味着沉溺于绝望，而是承认警惕先于进步。悲观的新闻归根结底是在坏新闻掩盖下的建设性努力。",
+    "cn": "只要浏览一下晨报摘要，大多数读者就会油然而生一种隐隐的不安感。头条新闻详述了经济衰退、地缘政治摩擦和气候灾难，而关于人类平静进步的故事却鲜少登上头版。批评者经常指责媒体存在这种普遍的消极偏见，指责记者仅仅为了吸引短暂的注意力而进行耸人听闻的报道。然而，归咎于新闻传播者误解了阴暗报道所承担的至关重要的民主功能。新闻业本就不应是一张安慰毯；它是一个预警系统。通过系统地揭露体制失灵和迫在眉睫的危机，严峻的报道迫使公共当局在轻微的行政疏忽升级为无法控制的灾难之前采取行动。此外，认知科学表明，人类的进化生物学本质上更倾向于优先处理坏新闻。我们的祖先之所以能够生存下来，不是因为沉湎于宜人的风景，而是因为对潜在威胁保持着高度的警惕。新闻机构远非发明了这种倾向，它们只是反射了我们根深蒂固的生存本能。将新闻洗白以描绘出一幅持续晴朗的景象会引发自满。当公民被蒙蔽并相信社会体系正在完美运转时，公众监督就会减弱，问责制也会受到损害。一个健康的民主国家需要一定程度的体制隐忧，而这种隐忧是由揭露掌权者企图隐瞒之事的严谨报道所驱动的。归根结底，保持乐观的最佳方式不是无视世界的动荡，而是通过有意识地纠正悲观报道所揭示的漏洞。坏新闻虽然令人不快，但依然是推动真正社会进步不可或缺的催化剂。",
     "vocab": [
       {
-        "w": "relentlessly",
-        "ipa": "/rɪˈlentləsli/",
+        "w": "foreboding",
+        "ipa": "/fɔːrˈboʊ.dɪŋ/",
+        "pos": "n.",
+        "mean": "预感 / 凶兆",
+        "def": "a feeling that something bad will happen",
+        "ex": "He woke up with a strange sense of foreboding about the outcome of the meeting."
+      },
+      {
+        "w": "chastise",
+        "ipa": "/tʃæsˈtaɪz/",
+        "pos": "v.",
+        "mean": "严厉批评 / 责备",
+        "def": "to criticize someone severely for doing something wrong",
+        "ex": "The editorial chastised the government for its slow response to the economic crisis."
+      },
+      {
+        "w": "pervasive",
+        "ipa": "/pɚˈveɪ.sɪv/",
+        "pos": "adj.",
+        "mean": "普遍存在的 / 弥漫的",
+        "def": "spreading widely throughout an area or a group of people",
+        "ex": "There is a pervasive belief that technology will solve all ecological problems."
+      },
+      {
+        "w": "systematically",
+        "ipa": "/ˌsɪs.təˈmæt̬.ɪ.kəl.i/",
         "pos": "adv.",
-        "mean": "持续不断地，残酷地",
-        "def": "in an unceasingly intense or harsh manner",
-        "ex": "Front pages overflow with relentlessly grim reports of human affairs."
+        "mean": "有系统地 / 规整地",
+        "def": "according to a fixed plan or system; methodically",
+        "ex": "Researchers systematically documented every error found in the financial database."
       },
       {
-        "w": "turbulence",
-        "ipa": "/ˈtɜːbjələns/",
-        "pos": "n.",
-        "mean": "动荡，混乱",
-        "def": "a state of conflict, confusion, or disorder",
-        "ex": "The country faced severe economic turbulence after the sudden market drop."
-      },
-      {
-        "w": "ploy",
-        "ipa": "/plɔɪ/",
-        "pos": "n.",
-        "mean": "策略，计谋",
-        "def": "a cunning plan or action to turn a situation to one's advantage",
-        "ex": "The discount was merely a marketing ploy to attract new subscribers."
-      },
-      {
-        "w": "impending",
-        "ipa": "/ɪmˈpendɪŋ/",
+        "w": "looming",
+        "ipa": "/ˈluː.mɪŋ/",
         "pos": "adj.",
-        "mean": "即将来临的",
-        "def": "about to happen or occur very soon",
-        "ex": "Scientists warned the public about the impending storm."
+        "mean": "迫在眉睫的 / 隐隐出现的",
+        "def": "appearing as a vague form, especially one that is large or threatening",
+        "ex": "The nation faced a looming shortage of skilled labor in the technology sector."
       },
       {
-        "w": "gravitate",
-        "ipa": "/ˈɡrævɪteɪt/",
-        "pos": "v.",
-        "mean": "倾向于，受到吸引",
-        "def": "to be drawn or attracted to a person, place, or thing",
-        "ex": "Investors tend to gravitate toward stable assets during market downturns."
-      },
-      {
-        "w": "dispatches",
-        "ipa": "/dɪˈspætʃɪz/",
-        "pos": "n.",
-        "mean": "新闻电讯，报道",
-        "def": "official messages or news reports sent with speed",
-        "ex": "The war correspondent sent daily dispatches from the front line."
-      },
-      {
-        "w": "rectify",
-        "ipa": "/ˈrektɪfaɪ/",
-        "pos": "v.",
-        "mean": "纠正，修复",
-        "def": "to put right or correct a mistake or problem",
-        "ex": "The management took swift action to rectify the technical error."
-      },
-      {
-        "w": "remediation",
-        "ipa": "/rɪˌmiːdiˈeɪʃn/",
-        "pos": "n.",
-        "mean": "补救，纠正",
-        "def": "the act of correcting or remedying something",
-        "ex": "Prompt environmental remediation was required to clean the polluted river."
-      },
-      {
-        "w": "complacent",
-        "ipa": "/kəmˈpleɪsnt/",
+        "w": "vigilant",
+        "ipa": "/ˈvɪdʒ.əl.ənt/",
         "pos": "adj.",
-        "mean": "自满的，盲目乐观的",
-        "def": "showing smug satisfaction with oneself or one's achievements",
-        "ex": "Companies must not become complacent despite recent record profits."
+        "mean": "警惕的 / 警觉的",
+        "def": "keeping careful watch for possible danger or difficulties",
+        "ex": "Security personnel must remain vigilant against potential cyber threats."
       },
       {
-        "w": "vigilance",
-        "ipa": "/ˈvɪdʒɪləns/",
+        "w": "complacency",
+        "ipa": "/kəmˈpleɪ.sən.si/",
         "pos": "n.",
-        "mean": "警惕，警戒",
-        "def": "the action or state of keeping careful watch for possible danger",
-        "ex": "Constant vigilance is necessary to maintain high cybersecurity standards."
+        "mean": "自满 / 盲目乐观",
+        "def": "a feeling of smug or uncritical satisfaction with oneself or one's achievements",
+        "ex": "Strong financial quarterly results should not lead to business complacency."
+      },
+      {
+        "w": "wane",
+        "ipa": "/weɪn/",
+        "pos": "v.",
+        "mean": "衰减 / 减弱",
+        "def": "to decrease in vigor, power, or extent",
+        "ex": "Public enthusiasm for the costly infrastructure project began to wane after several delays."
+      },
+      {
+        "w": "paranoia",
+        "ipa": "/ˌpær.əˈnɔɪ.ə/",
+        "pos": "n.",
+        "mean": "多疑 / 偏执狂",
+        "def": "unjustified suspicion and mistrust of others",
+        "ex": "A degree of institutional paranoia helps companies prepare for unexpected market disruptions."
+      },
+      {
+        "w": "catalyst",
+        "ipa": "/ˈkæt̬.əl.ɪst/",
+        "pos": "n.",
+        "mean": "催化剂 / 促成因素",
+        "def": "a person or thing that precipitates an event or change",
+        "ex": "The crisis acted as a catalyst for sweeping regulatory reforms in the banking industry."
       }
     ],
     "gems": [
       {
-        "s": "Optimistic commentary may bolster public morale, but it rarely compels powerful institutions to rectify hidden flaws.",
-        "why": "This sentence contrasts two outcomes using a neat coordination ('may bolster... but it rarely compels'), vividly highlighting the pragmatic purpose of critical journalism. 这句话通过对比结构（“可能会鼓舞士气，但很少能促使……”），生动地突出了批判性新闻的实用主义目的。"
+        "s": "Journalism is not meant to be a comfort blanket; it is an early-warning system.",
+        "why": "This sentence uses a clear metaphor to contrast passive reassurance with proactive surveillance, vividly defining the core duty of press reporting. 句子运用鲜明的隐喻，将消极的安慰与积极的警示进行对比，生动地界定了新闻报道的核心职责。"
       },
       {
-        "s": "A purely cheerful press would yield a complacent electorate, blind to structural defects until collapse becomes inevitable.",
-        "why": "The sentence employs conditional phrasing combined with descriptive apposition ('blind to...') to forcefully argue against naive media coverage. 该句使用条件表达结合形容词同位语（“盲目于……”），有力地反驳了过于天真的媒体报道。"
+        "s": "Bad news, though unpleasant to consume, remains an indispensable catalyst for genuine social improvement.",
+        "why": "The author uses a concessive clause inserted between the subject and verb to deliver a balanced argument that validates reader discomfort while asserting the necessity of critical journalism. 作者在主语和动词之间插入了让步状语，既认可了读者的不适感，又有力地论证了批判性新闻报道的必要性。"
       }
     ]
   }
